@@ -1,0 +1,202 @@
+{
+  "disclaimer": "General preparedness reference guidance adapted from public disaster-risk frameworks (UNDRR Sendai Principles, NDMA Community Preparedness Guidelines, IFRC/Red Cross Ready Guidelines). Not a substitute for official real-time meteorological forecasts or local civil-defense evacuation orders.",
+  "actions": [
+    {
+      "id": "PREP-FLD-01",
+      "disaster_type": "Flood",
+      "min_risk_tier": "Moderate",
+      "category": "Infrastructure & Drainage",
+      "priority": "High",
+      "title": "Clear Stormwater Drains, Culverts, and Outfall Channels",
+      "description": "Remove silt, solid waste, and debris from local storm drains, canal choke points, and check-valves prior to peak wet windows.",
+      "trigger_conditions": [
+        "low_drainage",
+        "high_floodplain_exposure",
+        "high_rainfall_accumulation"
+      ],
+      "action_steps": [
+        "Audit known waterlogging bottlenecks and culvert inlets in low-elevation wards.",
+        "Pre-position portable dewatering pumps at chronic basement/underpass depressions.",
+        "Verify backflow preventers on tidal or creek-facing outfalls."
+      ],
+      "source_reference": "NDMA Urban Flood Management & UNDRR Local Drainage Resilience Checklist"
+    },
+    {
+      "id": "PREP-FLD-02",
+      "disaster_type": "Flood",
+      "min_risk_tier": "Elevated",
+      "category": "Evacuation & Shelter",
+      "priority": "Critical",
+      "title": "Pre-Stage Emergency Shelters and Elevation Staging Zones",
+      "description": "Confirm capacity, clean water, backup power, and accessible routes to high-ground shelters before river stages crest.",
+      "trigger_conditions": [
+        "low_shelter_capacity",
+        "high_floodplain_exposure",
+        "high_river_stage"
+      ],
+      "action_steps": [
+        "Inspect designated schools/community halls for dry-floor elevation, sanitation, and backup generators.",
+        "Publish ward-level safe walking routes avoiding low bridges and submerged underpasses.",
+        "Pre-position rescue boats, life jackets, and emergency lighting in floodplain wards."
+      ],
+      "source_reference": "IFRC Community Flood Evacuation & Shelter Standards"
+    },
+    {
+      "id": "PREP-FLD-03",
+      "disaster_type": "Flood",
+      "min_risk_tier": "Low",
+      "category": "Community & Vulnerable Groups",
+      "priority": "Medium",
+      "title": "Household Document Waterproofing and Vulnerable-Resident Registry",
+      "description": "Prepare household emergency kits and verify contact/transport plans for elderly, disabled, and transit-dependent residents.",
+      "trigger_conditions": [
+        "high_vulnerable_pop",
+        "high_housing_vulnerability"
+      ],
+      "action_steps": [
+        "Update ward-level assistance lists for elderly, medically fragile, and mobility-limited households.",
+        "Advise residents to store identity/medical documents in waterproof pouches above expected flood lines.",
+        "Verify battery-powered radio and offline emergency contact trees."
+      ],
+      "source_reference": "Red Cross Household & Inclusive Flood Preparedness Guide"
+    },
+    {
+      "id": "PREP-CYC-01",
+      "disaster_type": "Cyclone",
+      "min_risk_tier": "Moderate",
+      "category": "Structural & Coastal Readiness",
+      "priority": "High",
+      "title": "Secure Roofs, Loose Signage, and Coastal Embankment Weak Points",
+      "description": "Inspect fragile roofing, coastal bunds, overhead power corridors, and marine mooring before cyclone season windows.",
+      "trigger_conditions": [
+        "coastal_exposure",
+        "high_housing_vulnerability",
+        "high_wind_anomaly"
+      ],
+      "action_steps": [
+        "Reinforce corrugated/non-engineered roofs and prune overhanging trees near power lines.",
+        "Inspect coastal embankments and sandbag reserves at tidal breach points.",
+        "Notify small-craft/fishing cooperatives regarding seasonal cyclone readiness protocols."
+      ],
+      "source_reference": "NDMA National Cyclone Risk Mitigation Guidelines"
+    },
+    {
+      "id": "PREP-CYC-02",
+      "disaster_type": "Cyclone",
+      "min_risk_tier": "Elevated",
+      "category": "Evacuation & Shelter",
+      "priority": "Critical",
+      "title": "Activate Multi-Hazard Cyclone Shelters and Surge-Zone Evacuation Drills",
+      "description": "Ensure cyclone shelters have 72-hour potable water, dry rations, medical kits, and surge-safe access roads.",
+      "trigger_conditions": [
+        "coastal_exposure",
+        "low_shelter_capacity",
+        "pressure_drop_anomaly"
+      ],
+      "action_steps": [
+        "Stockpile 72-hour drinking water, non-perishable food, ORS, and essential chronic medications.",
+        "Test backup generators, satellite/VHF communications, and shelter capacity sign-in logs.",
+        "Map households within 2 km of shoreline or estuarine creeks for priority pre-landfall transport."
+      ],
+      "source_reference": "WMO / UNDRR Coastal Storm Surge & Cyclone Shelter Protocol"
+    },
+    {
+      "id": "PREP-HEAT-01",
+      "disaster_type": "Heatwave",
+      "min_risk_tier": "Moderate",
+      "category": "Public Health & Cooling",
+      "priority": "High",
+      "title": "Establish Shaded Cooling Centers and Hydration Distribution Points",
+      "description": "Open daytime cooling spaces in high-density wards and distribute ORS/potable water at transit hubs and outdoor work sites.",
+      "trigger_conditions": [
+        "high_temperature_anomaly",
+        "high_population_density",
+        "high_vulnerable_pop"
+      ],
+      "action_steps": [
+        "Designate air-conditioned or shaded public halls as midday cooling centers with free drinking water.",
+        "Issue advisory guidance to shift heavy outdoor labor away from 11:00\u201316:00 peak solar hours.",
+        "Pre-stock Oral Rehydration Salts (ORS) and ice packs at primary health clinics."
+      ],
+      "source_reference": "WHO / NDMA Heatwave Action Plan Reference Framework"
+    },
+    {
+      "id": "PREP-HEAT-02",
+      "disaster_type": "Heatwave",
+      "min_risk_tier": "Elevated",
+      "category": "Community & Vulnerable Groups",
+      "priority": "Critical",
+      "title": "Targeted Check-Ins for Elderly, Informal Housing, and Grid Resilience",
+      "description": "Monitor vulnerable residents in heat-retaining housing and prepare backup power for critical cooling and health facilities.",
+      "trigger_conditions": [
+        "high_housing_vulnerability",
+        "high_vulnerable_pop",
+        "low_soil_moisture"
+      ],
+      "action_steps": [
+        "Conduct daily community health worker check-ins for isolated elderly and chronic-illness patients.",
+        "Promote low-cost passive cooling (cool-roof white paint, wet curtains, cross-ventilation).",
+        "Coordinate with local utilities to protect hospital and water-pumping feeders during peak afternoon loads."
+      ],
+      "source_reference": "IFRC Urban Heat Action & Vulnerable Population Guidance"
+    },
+    {
+      "id": "PREP-LND-01",
+      "disaster_type": "Landslide",
+      "min_risk_tier": "Moderate",
+      "category": "Slope & Drainage Stabilization",
+      "priority": "High",
+      "title": "Inspect Hillside Catchwater Drains, Retaining Walls, and Tension Cracks",
+      "description": "Maintain hill-slope surface drainage to prevent pore-water pressure buildup in steep or fractured terrain.",
+      "trigger_conditions": [
+        "steep_terrain",
+        "high_soil_moisture",
+        "high_rainfall_accumulation"
+      ],
+      "action_steps": [
+        "Clear blocked hillside catchwater drains and weep holes in masonry retaining walls.",
+        "Conduct visual inspections for new tension cracks, tilted trees, or muddy spring seepage.",
+        "Pre-position earth-moving equipment near critical ghat/ridge road corridors."
+      ],
+      "source_reference": "NDMA Landslide Risk Management & Slope Monitoring Guidelines"
+    },
+    {
+      "id": "PREP-LND-02",
+      "disaster_type": "Landslide",
+      "min_risk_tier": "Elevated",
+      "category": "Evacuation & Access",
+      "priority": "Critical",
+      "title": "Identify Safe Ridge Assembly Points and Alternate Supply Corridors",
+      "description": "Plan temporary relocation away from toe-slopes and debris-flow gullies during multi-day saturation spells.",
+      "trigger_conditions": [
+        "steep_terrain",
+        "high_housing_vulnerability",
+        "high_rainfall_accumulation"
+      ],
+      "action_steps": [
+        "Mark high-risk toe-slope structures and seasonal gully crossings for precautionary night relocation.",
+        "Stockpile 7-day food, medical supplies, and fuel in hill stations prone to road isolation.",
+        "Establish community spotter protocols to monitor rainfall thresholds and alert local authorities."
+      ],
+      "source_reference": "UNDRR Mountain Community Slope Hazard Readiness Reference"
+    },
+    {
+      "id": "PREP-DATA-01",
+      "disaster_type": "General",
+      "min_risk_tier": "Low",
+      "category": "Data & Monitoring",
+      "priority": "High",
+      "title": "Bridge Environmental Sensor Gaps and Verify Official Warning Channels",
+      "description": "Where historical or weather station coverage is incomplete, pair local manual observations with official meteorological bulletins.",
+      "trigger_conditions": [
+        "incomplete_data"
+      ],
+      "action_steps": [
+        "Restore or supplement missing rain-gauge, barometric, and soil-moisture sensors.",
+        "Maintain manual community rain-gauge logs and river staff-gauge readings during outages.",
+        "Subscribe directly to official national meteorological service (e.g., IMD/NOAA/local EOC) advisories before operational decisions."
+      ],
+      "source_reference": "WMO Multi-Hazard Early Warning Systems (MHEWS) Checklist"
+    }
+  ]
+}

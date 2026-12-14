@@ -1,0 +1,974 @@
+event_id,date,location_id,event_type,severity_level,severity_score,affected_population,economic_impact_usd_thousands,duration_days,primary_trigger,notes
+UEI-EM-DAT-FL-1926-0001,1926-07-19,LOC-13,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Bengal
+UEI-EM-DAT-FL-1928-0001,1928-10-19,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Godavari, Vizagapatnam"
+UEI-EM-DAT-FL-1950-0001,1950-07-11,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Saurashtra
+UEI-EM-DAT-FL-1956-0001,1956-08-01,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Gujarat, Saurashtra, Kutch"
+UEI-EM-DAT-FL-1956-0002,1956-09-09,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Bihar, Uttar Pradesh"
+UEI-EM-DAT-FL-1957-0001,1957-09-09,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Madya Pradesh, Uttar Pradesh"
+UEI-EM-DAT-FL-1958-0001,1958-11-15,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Madras city
+UEI-EM-DAT-FL-1959-0001,1959-07-04,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Kutch
+UEI-EM-DAT-FL-1960-0001,1960-11-10,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Maduri, Madras City"
+UEI-EM-DAT-FL-1961-0003,1961-10-09,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Uttar Pradesh
+UEI-EM-DAT-FL-1964-0001,1964-07-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Assam, Bihar, Punjab"
+UEI-EM-DAT-FL-1964-0002,1964-10-15,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Andhra Pradesh
+UEI-EM-DAT-FL-1966-0001,1966-06-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Manipur, Assam"
+UEI-EM-DAT-FL-1968-0001,1968-06-12,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Assam
+UEI-EM-DAT-FL-1968-0002,1968-07-15,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,"(Month-level historical date) [EM-DAT] (1) Rajasthan, Gujarat - (2) North-East, West Bengal, Assam"
+UEI-EM-DAT-FL-1970-0002,1970-09-02,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Gujarat, Orissa states"
+UEI-EM-DAT-FL-1971-0003,1971-06-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Brahmaputra, Dhemaji, North Lakhimpur, Jorhat, Tezpur sub-divisions"
+UEI-EM-DAT-FL-1971-0002,1971-09-09,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Uttar Pradesh
+UEI-EM-DAT-FL-1975-0001,1975-07-15,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Northwest, Bihar"
+UEI-EM-DAT-FL-1977-0002,1977-10-15,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Tamil Nadu
+UEI-EM-DAT-FL-1978-0002,1978-09-15,LOC-13,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] West Bengal
+UEI-EM-DAT-FL-1979-0004,1979-08-25,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Uttar Pradesh, Bihar, West Bengal"
+UEI-EM-DAT-FL-1979-0002,1979-10-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Assam
+UEI-EM-DAT-FL-1979-0003,1979-11-15,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Tamil Nadu
+UEI-EM-DAT-FL-1980-0001,1980-07-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Assam
+UEI-EM-DAT-FL-1980-0002,1980-07-15,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Gujarat
+UEI-EM-DAT-FL-1980-0003,1980-08-15,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Uttar Pradesh, Bihar, Gujarat, Kerala, Haryana"
+UEI-EM-DAT-FL-1980-0004,1980-09-15,LOC-10,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Orissa
+UEI-EM-DAT-FL-1983-0001,1983-07-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Upper Assama, Central Sikkim"
+UEI-EM-DAT-FL-1983-0003,1983-12-15,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Tamil Nadu
+UEI-EM-DAT-FL-1984-0002,1984-06-25,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] West Bengal, Uttar Pradesh, Assam, Bihar"
+UEI-EM-DAT-FL-1984-0004,1984-08-15,LOC-10,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] W Bengal, Uttar Pradesh & Orissa"
+UEI-EM-DAT-FL-1985-0001,1985-06-15,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Punjab (Western)
+UEI-EM-DAT-FL-1985-0002,1985-06-15,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Uttar Pradesh,  West Bengal, Punjab (North, North-West, East India)"
+UEI-DFO-FL-1985-0001,1985-06-23,LOC-02,Flood,Moderate,6.3,25000,8524.0,4,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1985-0005,1985-06-23,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Kerala, Assam, Bombay, Karnataka, Goa states"
+UEI-DFO-FL-1985-0002,1985-07-18,LOC-05,Flood,High,7.0,85000,22060.0,12,Heavy rain,[DFO]
+UEI-DFO-FL-1985-0003,1985-09-13,LOC-11,Flood,Critical,9.8,152000,38144.0,32,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1985-0004,1985-09-15,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"(Month-level historical date) [EM-DAT] Uttar Pradesh, Bihar"
+UEI-DFO-FL-1985-0004,1985-10-18,LOC-10,Cyclone,Critical,8.9,150000,37272.0,2,Tropical cyclone,[DFO]
+UEI-EM-DAT-FL-1985-0003,1985-11-12,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Tamil Nadu
+UEI-DFO-FL-1986-0001,1986-06-15,LOC-08,Flood,High,7.0,3040000,672160.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1986-0002,1986-08-15,LOC-09,Flood,Moderate,6.8,3000000,663264.0,7,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1986-0001,1986-08-15,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,(Month-level historical date) [EM-DAT] Andhra Pradesh
+UEI-DFO-FL-1986-0003,1986-09-22,LOC-13,Flood,Moderate,5.9,700000,156832.0,18,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1987-0003,1987-07-09,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Andhra Pradesh
+UEI-EM-DAT-FL-1987-0001,1987-08-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"(Month-level historical date) [EM-DAT] Assam, Bihar, West Bengal"
+UEI-EM-DAT-FL-1987-0004,1987-09-18,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Uttar Pradesh
+UEI-DFO-FL-1988-0005,1988-02-08,LOC-09,Flood,Moderate,5.9,12500,5582.0,45,Heavy rain,[DFO]
+UEI-DFO-FL-1988-0008,1988-03-10,LOC-03,Flood,Moderate,5.7,10260,4993.2,31,Heavy rain,[DFO]
+UEI-DFO-FL-1988-0003,1988-04-07,LOC-11,Flood,Critical,9.8,500000,114704.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1988-0001,1988-05-23,LOC-04,Flood,Moderate,6.1,43000,12388.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1988-0001,1988-06-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"(Month-level historical date) [EM-DAT] Bihar, West Bengal, Assam"
+UEI-DFO-FL-1988-0002,1988-06-21,LOC-14,Flood,Moderate,5.8,2000000,442784.0,23,Heavy rain,[DFO]
+UEI-DFO-FL-1988-0004,1988-07-14,LOC-03,Flood,Moderate,6.3,25000,8524.0,13,Heavy rain,[DFO]
+UEI-DFO-FL-1988-0007,1988-08-10,LOC-05,Flood,Critical,9.8,1250000,279704.0,43,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1988-0003,1988-08-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Uttar Pradesh, Assam, Bihar, West Bengal, Arunachal Pradesh"
+UEI-DFO-FL-1988-0006,1988-08-23,LOC-08,Flood,High,7.0,219000,51540.0,23,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1988-0002,1988-09-22,LOC-05,Flood,Moderate,6.2,11160,5431.2,17,Riverine flood,"[EM-DAT] Punjab, Himachal Pradesh, Haryana, Jamuu and Kashmir, Delhi"
+UEI-DFO-FL-1989-0003,1989-03-09,LOC-11,Flood,Moderate,5.6,10080,4905.6,45,Heavy rain,[DFO]
+UEI-DFO-FL-1989-0002,1989-05-07,LOC-04,Flood,Critical,8.8,32000,11264.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1989-0001,1989-07-22,LOC-02,Flood,High,7.0,195000,46260.0,9,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1989-0001,1989-07-28,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Maharashtra, Andhra Pradesh, Gujarat"
+UEI-EM-DAT-FL-1989-0002,1989-08-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"(Month-level historical date) [EM-DAT] Assam, Arunachal Pradesh, Manipur, Mizorem"
+UEI-DFO-FL-1990-0004,1990-03-07,LOC-11,Flood,High,7.0,106250,26735.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1990-0001,1990-03-21,LOC-06,Flood,Moderate,5.6,10080,4905.6,1,Torrential rain,[DFO]
+UEI-EM-DAT-FL-1990-0001,1990-03-21,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,"[EM-DAT] Jammu, Kargil district (Kashmir)"
+UEI-DFO-FL-1990-0002,1990-05-13,LOC-09,Cyclone,High,7.0,470000,106760.0,45,Tropical cyclone,[DFO]
+UEI-DFO-FL-1990-0003,1990-06-13,LOC-14,Flood,Critical,8.7,15659,7621.0,5,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1990-0004,1990-06-13,LOC-03,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,[EM-DAT] Bombay (Assam state)
+UEI-DFO-FL-1990-0005,1990-08-13,LOC-11,Flood,Moderate,5.6,10080,4905.6,1,Heavy rain,[DFO]
+UEI-DFO-FL-1990-0006,1990-08-19,LOC-03,Flood,Moderate,5.9,12500,5582.0,6,Monsoonal rain,[DFO]
+UEI-DFO-FL-1990-0007,1990-10-17,LOC-04,Flood,Moderate,5.6,10080,4905.6,1,Heavy rain,[DFO]
+UEI-DFO-FL-1990-0008,1990-10-24,LOC-01,Flood,Moderate,5.9,11000,5252.0,4,Monsoonal rain,[DFO]
+UEI-DFO-FL-1991-0007,1991-01-09,LOC-08,Flood,Moderate,5.5,87500,21890.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1991-0003,1991-05-07,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Coastal flood,"[EM-DAT] Assam, Tripura, Arunachal, Mizorem"
+UEI-EM-DAT-FL-1991-0005,1991-06-01,LOC-01,Flood,Moderate,6.2,11160,5431.2,38,Riverine flood,[EM-DAT] Kerala state
+UEI-EM-DAT-FL-1991-0002,1991-06-10,LOC-01,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,"[EM-DAT] Bombay, Kerala, Gujarat"
+UEI-DFO-FL-1991-0001,1991-07-05,LOC-04,Cyclone,Moderate,5.6,25000,8188.0,45,Tropical cyclone,[DFO]
+UEI-DFO-FL-1991-0003,1991-07-13,LOC-14,Flood,Moderate,5.7,400000,90736.0,6,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1991-0001,1991-07-13,LOC-04,Flood,Moderate,5.9,10620,5168.4,6,Coastal flood,"[EM-DAT] Assam, Meghalaya states"
+UEI-DFO-FL-1991-0004,1991-07-29,LOC-09,Flood,High,7.0,125000,30860.0,2,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1991-0006,1991-07-30,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Andhra Pradesh, Maharashtra, Orissa, Gujarat, Madhya Pradesh"
+UEI-DFO-FL-1991-0005,1991-08-14,LOC-10,Flood,Moderate,5.6,10080,4905.6,4,Heavy rain,[DFO]
+UEI-DFO-FL-1991-0006,1991-08-15,LOC-11,Flood,Moderate,6.2,22000,7816.0,14,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1991-0007,1991-08-15,LOC-05,Flood,Moderate,6.2,11160,5431.2,14,Riverine flood,"[EM-DAT] Haryana, Uttar Pradesh, Himachal Pradesh, Bihar states"
+UEI-DFO-FL-1991-0008,1991-09-14,LOC-13,Flood,Moderate,5.7,10260,4993.2,1,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1991-0008,1991-09-14,LOC-13,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] West Bengal state
+UEI-DFO-FL-1991-0002,1991-10-06,LOC-02,Flood,Critical,9.1,300000,70368.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1991-0004,1991-10-30,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Near Thondebhavi (Karnataka)
+UEI-DFO-FL-1991-0009,1991-11-13,LOC-07,Flood,Moderate,6.2,85000,21676.0,5,Heavy rain,[DFO]
+UEI-DFO-FL-1992-0004,1992-01-08,LOC-11,Flood,Moderate,5.8,10440,5080.8,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1992-0001,1992-06-15,LOC-02,Flood,Moderate,6.2,22500,7926.0,38,Monsoonal rain,[DFO]
+UEI-DFO-FL-1992-0003,1992-07-08,LOC-10,Flood,Moderate,5.6,10080,4905.6,19,Monsoonal rain,[DFO]
+UEI-DFO-FL-1992-0002,1992-07-20,LOC-14,Flood,Moderate,5.5,9900,4818.0,45,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1992-0003,1992-07-26,LOC-10,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,[EM-DAT] Orissa state
+UEI-EM-DAT-FL-1992-0001,1992-09-08,LOC-11,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,"[EM-DAT] Uttar Pradesh, Jammu, Madhya Pradesh"
+UEI-EM-DAT-FL-1992-0005,1992-09-15,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"(Month-level historical date) [EM-DAT] Banda, Allahbad, Kanpur (Uttar Pradesh)"
+UEI-EM-DAT-FL-1992-0002,1992-10-08,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Vamanapuram, Amravilla (Trivadrum district, Kerala state)"
+UEI-EM-DAT-FL-1992-0004,1992-11-10,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Tamil Nadu, Kerala, Karnataka, Andhra Pradesh states"
+UEI-DFO-FL-1992-0005,1992-11-20,LOC-07,Cyclone,Critical,9.8,65750,19169.0,20,Tropical cyclone,[DFO]
+UEI-DFO-FL-1993-0001,1993-04-06,LOC-04,Flood,High,7.0,950000,212360.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1993-0006,1993-04-12,LOC-07,Cyclone,Moderate,6.1,45000,12828.0,45,Tropical cyclone,[DFO]
+UEI-EM-DAT-FL-1993-0004,1993-05-15,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"(Month-level historical date) [EM-DAT] Tripura, Karamganj (Assam)"
+UEI-EM-DAT-FL-1993-0001,1993-07-08,LOC-03,Flood,Moderate,6.2,11160,5431.2,23,Monsoonal heavy rainfall,"[EM-DAT] Punjab, Haryana, Himachal Pradesh,  Gujarat, Jammu and Kashmir, Rajasthan, Madhya Pradesh, Chandigarh, Assam  states"
+UEI-EM-DAT-FL-1993-0005,1993-07-15,LOC-05,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,(Month-level historical date) [EM-DAT] Himachal Pradesh
+UEI-DFO-FL-1993-0002,1993-08-07,LOC-04,Flood,Critical,9.8,9370926,2066307.7,6,Monsoonal rain,[DFO]
+UEI-DFO-FL-1993-0003,1993-09-09,LOC-11,Flood,High,7.0,58000,16120.0,8,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1993-0003,1993-09-09,LOC-11,Flood,Moderate,6.0,10800,5256.0,8,Riverine flood,[EM-DAT] Uttar Pradesh
+UEI-DFO-FL-1993-0005,1993-10-11,LOC-01,Flood,Moderate,6.3,23750,8249.0,34,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1993-0002,1993-10-11,LOC-02,Flood,Moderate,6.2,11160,5431.2,10,Flash flood,[EM-DAT] Karnataka state
+UEI-DFO-FL-1993-0004,1993-10-21,LOC-02,Flood,Moderate,5.8,40000,11584.0,21,Torrential rain,[DFO]
+UEI-DFO-FL-1994-0001,1994-01-07,LOC-03,Flood,High,7.0,800000,179360.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1994-0006,1994-02-09,LOC-09,Flood,Moderate,5.7,10260,4993.2,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1994-0008,1994-02-09,LOC-10,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1994-0002,1994-03-07,LOC-05,Flood,Moderate,6.0,15000,6180.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1994-0003,1994-04-08,LOC-11,Flood,Moderate,5.9,13250,5747.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1994-0010,1994-04-11,LOC-09,Cyclone,High,7.0,57500,16010.0,45,Tropical cyclone,[DFO]
+UEI-DFO-FL-1994-0007,1994-05-09,LOC-05,Flood,Moderate,5.7,10260,4993.2,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1994-0001,1994-05-15,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Assam, Arunachal Pradesh, Jammu and Kashmir, Himachal, Punjab, Uttar Pradesh, Goa, Kerala, Gujarat states"
+UEI-DFO-FL-1994-0004,1994-08-08,LOC-05,Flood,Moderate,5.6,10080,4905.6,45,Torrential rain,[DFO]
+UEI-EM-DAT-FL-1994-0002,1994-08-17,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] New Delhi
+UEI-DFO-FL-1994-0005,1994-08-20,LOC-05,Flood,Moderate,5.6,10080,4905.6,3,Torrential rain,[DFO]
+UEI-DFO-FL-1994-0009,1994-10-27,LOC-01,Cyclone,Moderate,5.8,10440,5080.8,4,Tropical cyclone,[DFO]
+UEI-DFO-FL-1995-0003,1995-01-09,LOC-12,Flood,High,7.0,2000000,443360.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1995-0001,1995-02-06,LOC-04,Flood,Moderate,5.8,10440,5080.8,28,Heavy rain,[DFO]
+UEI-DFO-FL-1995-0005,1995-02-10,LOC-13,Flood,Moderate,6.7,510000,115416.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1995-0004,1995-05-09,LOC-04,Flood,Moderate,5.8,10440,5080.8,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1995-0002,1995-06-20,LOC-04,Flood,Moderate,5.6,1000000,222688.0,3,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1995-0001,1995-09-01,LOC-03,Flood,Moderate,6.2,11160,5431.2,19,Riverine flood,"[EM-DAT] Bihar, Haryana, Punjab, Rajasthan, Himachal Pradesh, Jammu and Kasmir, Uttar Pradesh, West Bengal, Maharashtra states"
+UEI-DFO-FL-1995-0006,1995-10-20,LOC-09,Cyclone,Moderate,6.3,23500,8194.0,3,Tropical cyclone,[DFO]
+UEI-EM-DAT-FL-1995-0003,1995-10-23,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Andhra Pradesh
+UEI-DFO-FL-1996-0005,1996-06-11,LOC-09,Cyclone,Critical,9.8,625000,142204.0,45,Tropical Cyclone,[DFO]
+UEI-DFO-FL-1996-0001,1996-06-30,LOC-12,Flood,Moderate,6.0,20000,7280.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1996-0004,1996-07-10,LOC-04,Flood,Moderate,6.2,11160,5431.2,14,Riverine flood,"[EM-DAT] West Bengal, Arunachal Pradesh, Assam"
+UEI-EM-DAT-FL-1996-0002,1996-07-11,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Uttar Pradesh
+UEI-DFO-FL-1996-0003,1996-07-17,LOC-08,Flood,Moderate,6.1,4000000,882928.0,45,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1996-0006,1996-07-17,LOC-08,Flood,Moderate,6.2,11160,5431.2,24,Riverine flood,"[EM-DAT] Kishanganj, Darbhanga, Sitamarhi, Saharsa districts (Bihar state)"
+UEI-DFO-FL-1996-0002,1996-07-24,LOC-14,Flood,Moderate,6.2,3000000,662976.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1996-0001,1996-08-23,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] Jammu & Kashmir state
+UEI-EM-DAT-FL-1996-0005,1996-08-25,LOC-01,Flood,Moderate,6.0,10800,5256.0,7,Monsoonal heavy rainfall,"[EM-DAT] Bihar, Assam, Gujarat, Haryana, Kerala, Rajasthan, Uttar Pradesh"
+UEI-DFO-FL-1996-0004,1996-10-21,LOC-09,Flood,High,7.0,100000,25360.0,4,Heavy Rain,[DFO]
+UEI-EM-DAT-FL-1996-0003,1996-10-21,LOC-01,Flood,Moderate,5.7,10260,4993.2,4,Riverine flood,"[EM-DAT] Tamil Nadu, Andhra Pradesh, Kerala, Karnataka states"
+UEI-DFO-FL-1997-0001,1997-01-08,LOC-08,Flood,Moderate,5.7,100000,24736.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1997-0009,1997-04-12,LOC-07,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1997-0004,1997-05-07,LOC-01,Flood,Moderate,6.3,25000,8524.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1997-0005,1997-05-07,LOC-04,Flood,Moderate,6.3,24250,8359.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-1997-0003,1997-06-22,LOC-03,Flood,High,7.0,68250,18375.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1997-0004,1997-06-22,LOC-03,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,"[EM-DAT] Mehsana, Gandhi Nagar, Ahmedabad, Kheda, Sabarkanda, Vadodra, Banaskanda, Surender Nagar districts (Gujarat state)"
+UEI-DFO-FL-1997-0002,1997-08-08,LOC-05,Flood,High,7.0,50000,14360.0,6,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1997-0001,1997-08-08,LOC-05,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,"[EM-DAT] Chandigarh, Chirgaon, Himalayan state of Himachal Pradesh"
+UEI-DFO-FL-1997-0007,1997-08-19,LOC-03,Flood,Moderate,5.9,12500,5582.0,5,Monsoonal rain,[DFO]
+UEI-DFO-FL-1997-0006,1997-08-22,LOC-06,Flood,Moderate,5.7,10260,4993.2,4,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-1997-0002,1997-08-22,LOC-13,Flood,Moderate,5.5,9900,4818.0,1,Coastal flood,[EM-DAT] Coastal districts of West Bengal  (no better info)
+UEI-EM-DAT-FL-1997-0003,1997-09-15,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Gujarat, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Maharashtra, Madyha Pradesh, Orissa, Punjab, Rajasthan, Sikkim, Uttar Pradesh, West Bengal states"
+UEI-DFO-FL-1997-0008,1997-09-19,LOC-09,Cyclone,Moderate,5.8,20000,7184.0,5,Tropical cyclone,[DFO]
+UEI-EM-DAT-FL-1997-0006,1997-09-19,LOC-09,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,[EM-DAT] Guntoor (Guntur) and Prakasham districts (Andhra Pradesh)
+UEI-DFO-FL-1998-0003,1998-01-10,LOC-09,Flood,High,7.0,80000,20960.0,45,Heavy rain,[DFO]
+UEI-EM-DAT-FL-1998-0001,1998-08-15,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Assam, Arunachal, Bihar, Kerala, Meghalaya, Punjab, Sikkim, Uttar Pradesh, West Bengal states"
+UEI-DFO-FL-1998-0002,1998-09-16,LOC-03,Flood,Moderate,5.6,50000,13688.0,2,"Dam/Levy, break or release",[DFO]
+UEI-EM-DAT-FL-1998-0002,1998-09-16,LOC-03,Flood,Moderate,5.6,10080,4905.6,2,Flash flood,"[EM-DAT] Gujarat, Maharashtra states"
+UEI-EM-DAT-FL-1998-0003,1998-09-20,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Andhra Pradesh, Hyderabad"
+UEI-EM-DAT-FL-1999-0001,1999-07-11,LOC-01,Flood,Moderate,6.2,11160,5431.2,23,Riverine flood,"[EM-DAT] Assam, Bihar, Gujarat, Karnataka, Kerala, Tripura, West Bengal, Arunachal Pradesh, Punjab"
+UEI-EM-DAT-FL-1999-0002,1999-09-15,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Uttar Pradesh, Bihar, West Bengal, Madhya Prasdeh, Delhi"
+UEI-DFO-FL-1999-0001,1999-09-24,LOC-13,Flood,Moderate,5.9,11250,5307.0,5,Torrential rain,[DFO]
+UEI-DFO-FL-1999-0002,1999-10-29,LOC-10,Cyclone,Critical,9.8,10000000,2204704.0,43,Tropical cyclone,[DFO]
+UEI-DFO-FL-2000-0006,2000-01-09,LOC-09,Flood,Moderate,5.8,10440,5080.8,45,Heavy rain,[DFO]
+UEI-DFO-FL-2000-0003,2000-02-08,LOC-14,Flood,High,7.0,10504000,2314240.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2000-0002,2000-04-08,LOC-05,Flood,Moderate,6.7,35000,10916.0,45,Torrential rain,[DFO]
+UEI-EM-DAT-FL-2000-0001,2000-06-10,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,"[EM-DAT] Yingkiang,Tuting villages (Upper Siang (70051) district, Arunachal Pradesh province), Along, Boleng villages (70054 district, Arunachal Pradesh province), Pasighat, Sika-bamin, Komlighat, Raneghat (70041 district, Arunachal Pradesh province), Tezu, Mahadevpur villages (L"
+UEI-DFO-FL-2000-0001,2000-06-16,LOC-14,Flood,Critical,8.8,50000,15224.0,45,"Dam/Levy, break or release",[DFO]
+UEI-EM-DAT-FL-2000-0002,2000-07-15,LOC-14,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,"(Month-level historical date) [EM-DAT] East Siang, 70041, West Siang, 70054, Upper Siang (70051), 70045, 70050, Lower Dibang Valley districts (Arunachal Pradesh province)"
+UEI-DFO-FL-2000-0008,2000-07-17,LOC-02,Flood,Moderate,6.7,35000,10916.0,13,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2000-0003,2000-08-02,LOC-01,Flood,Moderate,6.2,11160,5431.2,28,Riverine flood,"[EM-DAT] Katihar, Sitamarhi districts (Bihar province), Kinnaur district (Himachal Pradesh province), Bankura, Barddhaman, Birbhum, Haora, Hugli, Maldah, Murshidabad, Nadia, North 24 Parganas, West Midnapore districts (West Bengal province), Pithoragarh, Naini Tal districts (Utta"
+UEI-DFO-FL-2000-0004,2000-08-23,LOC-09,Flood,Critical,9.8,3000000,664704.0,8,Torrential rain,[DFO]
+UEI-EM-DAT-FL-2000-0004,2000-08-23,LOC-08,Flood,Moderate,6.0,10800,5256.0,8,Flash flood,"[EM-DAT] Adilabad, Cuddapah, East Godavari, Guntur, Hyderabad, Karimnagar, Khammam, Krishna, Kurnool, Mahbubnagar, Medak, Nalgonda, Nellore, Nizamabad, Prakasam, Rangareddi, Vishakhapatnam, Warangal, West Godavari districts (Andhra Pradesh province)"
+UEI-DFO-FL-2000-0005,2000-08-29,LOC-11,Flood,High,7.0,144500,35150.0,16,Monsoonal rain,[DFO]
+UEI-DFO-FL-2000-0007,2000-09-18,LOC-13,Flood,Critical,9.8,24000000,5284704.0,33,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2000-0005,2000-09-18,LOC-08,Flood,Moderate,6.2,11160,5431.2,33,Riverine flood,"[EM-DAT] Birbhum, Bardhaman, Murshidabad, Maldah districts (West Bengal province), Dumka, Sahibganj, Deoghar districts (Jharkhand province), Banka, Bhagalpur, Munger, Sheikhpura districts (Bihar province)"
+UEI-EM-DAT-FL-2000-0006,2000-10-19,LOC-13,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,[EM-DAT] North 24 Parganas district (West Bengal province)
+UEI-DFO-FL-2001-0009,2001-02-10,LOC-09,Flood,Moderate,5.6,10080,4905.6,45,Torrential rain,[DFO]
+UEI-DFO-FL-2001-0003,2001-04-07,LOC-01,Flood,Moderate,6.2,40000,11776.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2001-0001,2001-05-06,LOC-04,Flood,Moderate,5.6,800000,178688.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2001-0001,2001-06-05,LOC-04,Flood,Moderate,6.2,11160,5431.2,17,Riverine flood,"[EM-DAT] Silchar city (Cachar district, Assam province), Patharkandi village (Karimganj district, Assam province), West Tripura district (Tripura province)"
+UEI-EM-DAT-FL-2001-0003,2001-06-15,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Hosdurg borough (Kanhangad city, Kasaragod district, Kerala province), Vertak Nagar area (Thane district, Maharashtra province), Bhandup area (Mumbai Suburban district, Maharashtra province)"
+UEI-DFO-FL-2001-0002,2001-06-20,LOC-03,Flood,Moderate,5.7,10260,4993.2,1,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2001-0004,2001-07-04,LOC-01,Flood,Moderate,6.2,11160,5431.2,12,Riverine flood,"[EM-DAT] Idukki, Kottayam, Pattanamtitta, Kollam, Alappuzha districts (Kerala province)"
+UEI-EM-DAT-FL-2001-0002,2001-07-08,LOC-08,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,"[EM-DAT] Marshagal, Mahakalpada villages (Kendrapara district, Orissa province), Kakatpur, Astaranga, Kanas, Delanga villages (Puri district, Orissa province), Banki, Kantapada villages (Cuttack district, Orissa province), Balipatna villages (Khordha district, Orissa province), A"
+UEI-DFO-FL-2001-0008,2001-07-09,LOC-08,Flood,Moderate,6.7,36500,11246.0,45,Heavy rain,[DFO]
+UEI-DFO-FL-2001-0005,2001-07-16,LOC-05,Flood,Moderate,5.7,10260,4993.2,1,Torrential rain,[DFO]
+UEI-DFO-FL-2001-0004,2001-08-07,LOC-10,Flood,Critical,9.3,2000000,444464.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2001-0006,2001-08-14,LOC-05,Flood,Moderate,5.6,10080,4905.6,1,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2001-0005,2001-08-15,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"(Month-level historical date) [EM-DAT] Aurangabad, Bhojpur, Gopalganj, Jehanabad, Muzaffarpur, Nalanda, Pashchim Champaran, Patna, Purba Champaran, Rohtas, Saran, Sitamarhi, Siwan, Vaishali districts (Bihar province)"
+UEI-EM-DAT-FL-2001-0006,2001-08-15,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,(Month-level historical date) [EM-DAT] Delhi province
+UEI-DFO-FL-2001-0007,2001-08-20,LOC-11,Flood,Moderate,6.0,300000,68880.0,45,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2001-0007,2001-08-20,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Gopalganj, Purba Champaran, Pashchim Champaran, Muzaffarpur, Vaishali, Saran districts (Bihar province)"
+UEI-EM-DAT-FL-2001-0009,2001-09-07,LOC-08,Flood,Moderate,6.2,11160,5431.2,17,Monsoonal heavy rainfall,"[EM-DAT] Saran, Gopalganj districts (Bihar province)"
+UEI-EM-DAT-FL-2001-0008,2001-09-15,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,"(Month-level historical date) [EM-DAT] Saran, Gopalganj, Purba Champaran, Madhubani districts (Bihar province), Uttar Pradesh province"
+UEI-DFO-FL-2001-0010,2001-10-16,LOC-07,Flood,Moderate,6.7,50000,14216.0,5,Heavy rain,[DFO]
+UEI-DFO-FL-2002-0001,2002-02-02,LOC-01,Flood,Moderate,5.6,10080,4905.6,45,Heavy rain,[DFO]
+UEI-DFO-FL-2002-0004,2002-03-07,LOC-03,Flood,Moderate,6.9,42250,12607.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2002-0007,2002-03-09,LOC-03,Flood,Moderate,5.7,10260,4993.2,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2002-0009,2002-04-11,LOC-07,Flood,Moderate,5.7,10260,4993.2,45,Heavy rain,[DFO]
+UEI-DFO-FL-2002-0002,2002-06-16,LOC-14,Flood,Moderate,5.5,25000,8140.0,6,Monsoonal rain,[DFO]
+UEI-DFO-FL-2002-0005,2002-06-21,LOC-04,Flood,High,7.0,15000000,3303360.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2002-0001,2002-06-21,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Barpeta, Bongaigaon, Cachar, Darrang, Dhemaji, Dhuburi, Dibrugarh, Goalpara, Golaghat, Jorhat, Kamrup, Karimganj, Kokrajhar, Lakhimpur, Marigaon, Nagaon, Nalbari, Sibsagar, Sonitpur, Tinsukia districts (Assam province), Araria, Begusarai, Bhagalpur, Darbhanga, Gopalganj,"
+UEI-DFO-FL-2002-0003,2002-06-25,LOC-13,Flood,Moderate,5.5,11000,5060.0,1,"Dam/Levy, break or release",[DFO]
+UEI-EM-DAT-FL-2002-0002,2002-08-11,LOC-04,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,"[EM-DAT] Tehri Garhwal district (Uttaranchal province), Bihar, Assam, Manipur provinces"
+UEI-DFO-FL-2002-0006,2002-08-13,LOC-05,Flood,Moderate,5.8,10440,5080.8,45,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2002-0003,2002-08-20,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Balaghat district (Madhya Pradesh province)
+UEI-EM-DAT-FL-2002-0004,2002-09-03,LOC-03,Flood,Moderate,5.6,10080,4905.6,3,Riverine flood,"[EM-DAT] Bharuch district (Gujarat province), Jalgaon, Nasik districts (Maharashtra province)"
+UEI-EM-DAT-FL-2002-0006,2002-10-01,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Chennai, Coimbatore, Cuddalore districts (Tamil Nadu province"
+UEI-DFO-FL-2002-0008,2002-10-10,LOC-02,Flood,Moderate,5.6,10080,4905.6,6,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2002-0005,2002-10-10,LOC-01,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,"[EM-DAT] Kannur, Kasaragod, Kozhikode, Malappuram, Thiruvananthapuram districts (Kerala province)"
+UEI-DFO-FL-2003-0003,2003-02-08,LOC-03,Flood,Moderate,5.5,14000,5720.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2003-0004,2003-03-08,LOC-09,Flood,High,7.0,14000,6440.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2003-0001,2003-06-11,LOC-04,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Assam, Bihar, Tripura, West Bengal provinces"
+UEI-DFO-FL-2003-0002,2003-06-20,LOC-03,Flood,Moderate,5.5,9900,4818.0,6,Monsoonal rain,[DFO]
+UEI-DFO-FL-2003-0001,2003-06-21,LOC-02,Flood,Moderate,5.5,9900,4818.0,3,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2003-0002,2003-07-15,LOC-03,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Khavda, Banni, Natkharana, Lakhpat villages (Kachchh district, Gujarat province)"
+UEI-EM-DAT-FL-2003-0004,2003-07-16,LOC-05,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,[EM-DAT] Kullu district (Himachal Pradesh province)
+UEI-EM-DAT-FL-2003-0005,2003-08-07,LOC-05,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,"[EM-DAT] Solang village (Kullu district, Himachal Pradesh)"
+UEI-DFO-FL-2003-0005,2003-08-27,LOC-10,Flood,Moderate,6.1,3000000,662928.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2003-0003,2003-08-27,LOC-10,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Cuttack, Jagatsinghpur, Kendrapara, Jajpur, Puri, Bolangir, Sonepur, Kalahandi, Rayagada, Gajapati, Baragarh, Koraput, Nayagarh, Ganjam, Angul districts (Orissa province)"
+UEI-EM-DAT-FL-2003-0006,2003-09-10,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Uttar Pradesh province
+UEI-DFO-FL-2004-0003,2004-01-08,LOC-03,Flood,High,7.0,100000,25360.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2004-0003,2004-06-09,LOC-01,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,"[EM-DAT] Wayanad, Kozhikode, Kannur, Kasaragod districts (Kerala province)"
+UEI-DFO-FL-2004-0002,2004-06-20,LOC-08,Flood,Critical,9.8,40000000,8804704.0,20,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2004-0002,2004-06-20,LOC-03,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Darbhanga, Madhubani, Sitamarhi, Banka, Bhagalpur, Muzaffarpur, Sheohar districts (Bihar province), West Tripura, South Tripura districts (Tripura province), Kamrup, Nalbari, Darrang, Sonitpur, Dhemaji, Lakhimpur districts (Assam province), Gujarat, Jammu and Kashmir pro"
+UEI-DFO-FL-2004-0004,2004-07-10,LOC-04,Flood,High,7.0,100000,25360.0,45,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2004-0006,2004-08-01,LOC-03,Flood,Moderate,6.2,11160,5431.2,38,Riverine flood,"[EM-DAT] Uttarakhand, Gujarat, Maharashtra, Punjab, Haryana, Rajasthan provinces"
+UEI-DFO-FL-2004-0001,2004-09-06,LOC-02,Flood,Moderate,5.9,11250,5307.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2004-0004,2004-09-20,LOC-05,Flood,Moderate,5.6,10080,4905.6,2,Flash flood,"[EM-DAT] Uttar Pradesh, Himachal Pradesh provinces"
+UEI-EM-DAT-FL-2004-0005,2004-10-07,LOC-04,Flood,Moderate,6.2,11160,5431.2,11,Flash flood,"[EM-DAT] Goalpara district (Assam province), Meghalaya, Arunachal Pradesh, West Bengal provinces"
+UEI-DFO-FL-2005-0004,2005-02-07,LOC-11,Flood,Moderate,6.0,49000,13660.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2005-0003,2005-03-07,LOC-10,Flood,Moderate,5.5,140000,33440.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2005-0008,2005-03-08,LOC-10,Flood,Moderate,5.6,344857,78556.5,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2005-0006,2005-05-08,LOC-03,Flood,High,7.0,246750,57645.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2005-0011,2005-05-10,LOC-11,Flood,Moderate,5.7,10260,4993.2,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2005-0001,2005-06-26,LOC-05,Flood,Moderate,5.5,9900,4818.0,3,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2005-0004,2005-06-26,LOC-05,Flood,Moderate,5.6,10080,4905.6,3,Riverine flood,"[EM-DAT] Sangla, Kalpa, Yangthang, Sumdo, Khab, Karcham, Leo, Akpa, Kharo villages (Kinnaur district, Himachal Pradesh province), Rampur Bushahr village (Shimla district, Himachal Pradesh province), Kullu, Bilaspur, Mandi districts (Himachal Pradesh)"
+UEI-DFO-FL-2005-0002,2005-06-28,LOC-03,Flood,Critical,9.8,500000,114704.0,17,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2005-0002,2005-06-28,LOC-03,Flood,Moderate,6.2,11160,5431.2,17,Riverine flood,"[EM-DAT] Surat, Valsad, Navsari, Bharuch, Vadodara, Surendranagar, The Dangs, Ahmedabad, Anand, Kheda, Amreli, Bhavnagar, Junagadh, Rajkot, Narmada, Jamnagar, Gandhinagar, Sabarkantha districts (Gujarat province)"
+UEI-EM-DAT-FL-2005-0006,2005-07-02,LOC-11,Flood,Moderate,6.2,11160,5431.2,13,Riverine flood,"[EM-DAT] Ashoknagar, Chhatarpur, Damoh, Jabalpur, Katni, Narsinghpur, Panna, Rewa, Sagar, Satna districts (Madhya Pradesh province)"
+UEI-EM-DAT-FL-2005-0017,2005-07-05,LOC-05,Flood,Moderate,6.2,11160,5431.2,40,Riverine flood,"[EM-DAT] Himachal Pradesh, Punjab, Jammu and Kashmir, Haryana provinces"
+UEI-DFO-FL-2005-0005,2005-07-07,LOC-08,Flood,Moderate,5.8,3000000,662784.0,20,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2005-0005,2005-07-07,LOC-04,Flood,Moderate,6.2,11160,5431.2,21,Riverine flood,"[EM-DAT] Yingkiong village (Upper Siang (70051) district, Arunachal Pradesh province), Seppa village (East Kameng (70040) district, Arunachal Pradesh province), Anini village (70050 district, Arunachal Pradesh province), Dibrugarh, Sonitpur, Sibsagar, Dhemaji, Tinsukia, Karimganj"
+UEI-EM-DAT-FL-2005-0003,2005-07-09,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Digras, Nandgavan villages (Yavatmal district, Maharashtra province)"
+UEI-EM-DAT-FL-2005-0007,2005-07-10,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Adilabad, Hyderabad, Karimnagar, Khammam, Mahbubnagar, Medak, Nalgonda, Nizamabad, Rangareddi, Warangal, East Godavari, Guntur, Krishna, Nellore, Prakasam, Srikakulam, Vishakhapatnam, Vizianagaram, West Godavari districts (Andhra Pradesh province)"
+UEI-DFO-FL-2005-0007,2005-07-23,LOC-09,Flood,Moderate,6.5,100000,25120.0,24,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2005-0010,2005-07-23,LOC-02,Flood,Moderate,6.2,11160,5431.2,24,Riverine flood,"[EM-DAT] Karnataka, Andhra Pradesh provinces"
+UEI-EM-DAT-FL-2005-0008,2005-07-24,LOC-02,Flood,Moderate,6.2,11160,5431.2,12,Riverine flood,"[EM-DAT] Gujarat, Madhya Pradesh, Maharashtra, Goa, Orissa, Karnataka, Himachal Pradesh, Jammu and Kashmir provinces"
+UEI-DFO-FL-2005-0009,2005-08-26,LOC-08,Flood,Moderate,5.7,10260,4993.2,4,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2005-0009,2005-08-26,LOC-11,Flood,Moderate,5.6,10080,4905.6,2,Flash flood,[EM-DAT] Azamgarh district (Uttar Pradesh province)
+UEI-DFO-FL-2005-0014,2005-09-12,LOC-07,Flood,High,7.0,300000,69360.0,42,Monsoonal rain,[DFO]
+UEI-DFO-FL-2005-0010,2005-09-14,LOC-10,Flood,Moderate,6.2,550000,123976.0,16,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2005-0012,2005-09-14,LOC-03,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,"[EM-DAT] Raj Nandgaon, Durg districts (Chhattisgarh province), Baleshwar, Bhadrak, Jajpur districts (Orissa province), Bhandara, Gondiya, Nagpur districts (Maharashtra province), Balaghat, Katni, Jabalpur, Seoni districts (Madhya Pradesh province)"
+UEI-EM-DAT-FL-2005-0011,2005-09-16,LOC-05,Flood,Moderate,5.6,10080,4905.6,3,Riverine flood,"[EM-DAT] Himachal Pradesh, Uttar Pradesh, Uttarakhand provinces"
+UEI-DFO-FL-2005-0012,2005-09-22,LOC-03,Flood,Moderate,5.6,10080,4905.6,45,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2005-0014,2005-09-22,LOC-03,Flood,Moderate,6.2,11160,5431.2,19,Riverine flood,"[EM-DAT] Surat, Vadodara, Bhavnagar, Panch Mahals, Narmada districts (Gujarat province)"
+UEI-DFO-FL-2005-0013,2005-10-21,LOC-13,Flood,Moderate,5.6,3000000,662688.0,7,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2005-0013,2005-10-21,LOC-10,Flood,Moderate,5.6,10080,4905.6,3,Riverine flood,"[EM-DAT] East Midnapore, South 24 Parganas, Barddhaman, Nadia districts (West Bengal province), Baleshwar district (Orissa province)"
+UEI-EM-DAT-FL-2005-0015,2005-10-23,LOC-02,Flood,Moderate,6.2,11160,5431.2,21,Riverine flood,"[EM-DAT] Salem, Namakkal, Karur, Erode, Tiruchchirappalli, Vellore, Perambalur, Nagapattinam, Kanniyakumari, Dharmapuri, Madurai, Villupuram, Chennai, Cuddalore districts (Tamil Nadu province), Karaikal district (Puducherry province), Bangalore Rural, Bangalore Urban, Mysore dist"
+UEI-EM-DAT-FL-2005-0016,2005-12-02,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Tamil Nadu province
+UEI-DFO-FL-2006-0010,2006-01-08,LOC-09,Flood,High,7.0,2000000,443360.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2006-0003,2006-02-06,LOC-01,Flood,Critical,8.8,15840,7708.8,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2006-0006,2006-03-07,LOC-10,Flood,Moderate,5.8,10440,5080.8,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2006-0007,2006-03-07,LOC-03,Flood,Moderate,5.6,10080,4905.6,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2006-0005,2006-03-08,LOC-08,Flood,Moderate,6.8,40000,12064.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2006-0016,2006-03-09,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Madhya Pradesh, Maharashtra, Rajasthan provinces"
+UEI-DFO-FL-2006-0002,2006-04-06,LOC-03,Flood,Moderate,5.8,10440,5080.8,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2006-0008,2006-04-07,LOC-03,Flood,Moderate,5.7,10260,4993.2,45,Heavy rain,[DFO]
+UEI-DFO-FL-2006-0011,2006-04-09,LOC-11,Flood,Moderate,5.8,50000,13784.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2006-0014,2006-04-11,LOC-07,Flood,Moderate,5.9,225000,52332.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2006-0001,2006-04-15,LOC-09,Flood,Moderate,5.7,10260,4993.2,3,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2006-0001,2006-04-15,LOC-09,Flood,Moderate,5.6,10080,4905.6,3,Flash flood,"[EM-DAT] Adilabad, Hyderabad, Karimnagar, Khammam, Mahbubnagar, Medak, Nalgonda, Nizamabad, Rangareddi, Warangal, Srikakulam, Krishna districts (Andhra Pradesh province)"
+UEI-DFO-FL-2006-0013,2006-05-10,LOC-10,Flood,High,7.0,62500,17110.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2006-0003,2006-05-25,LOC-01,Flood,Moderate,6.0,10800,5256.0,8,Riverine flood,[EM-DAT] Kerala province
+UEI-DFO-FL-2006-0004,2006-05-31,LOC-14,Flood,Moderate,5.7,600000,134736.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2006-0002,2006-05-31,LOC-14,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Assam, Tripura provinces"
+UEI-EM-DAT-FL-2006-0004,2006-05-31,LOC-03,Flood,Moderate,5.7,10260,4993.2,4,Riverine flood,"[EM-DAT] Maharashtra, Gujarat provinces"
+UEI-EM-DAT-FL-2006-0005,2006-06-24,LOC-08,Flood,Moderate,5.6,10080,4905.6,3,Riverine flood,"[EM-DAT] Ballia, Chandauli districts (Uttar Pradesh province)"
+UEI-EM-DAT-FL-2006-0007,2006-07-03,LOC-10,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,"[EM-DAT] Gajapati, Rayagada districts (Orissa province)"
+UEI-EM-DAT-FL-2006-0006,2006-07-04,LOC-03,Flood,Moderate,5.6,10080,4905.6,3,Riverine flood,"[EM-DAT] Navsari, The Dangs districts (Gujarat)"
+UEI-EM-DAT-FL-2006-0008,2006-07-24,LOC-06,Flood,Moderate,6.2,11160,5431.2,29,Riverine flood,[EM-DAT] Jammu and Kashmir provinces
+UEI-DFO-FL-2006-0009,2006-07-28,LOC-03,Flood,Critical,9.8,140000,35504.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2006-0009,2006-07-28,LOC-03,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Andhra Pradesh, Gujarat, Maharashtra, Chhattisgarh, Rajasthan, Madhya Pradesh, Orissa, Karnataka provinces"
+UEI-EM-DAT-FL-2006-0015,2006-08-01,LOC-09,Flood,Moderate,6.2,11160,5431.2,40,Riverine flood,"[EM-DAT] Orissa, Andhra Pradesh, Chhattisgarh provinces"
+UEI-EM-DAT-FL-2006-0010,2006-08-15,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,(Month-level historical date) [EM-DAT] Gujarat province
+UEI-EM-DAT-FL-2006-0011,2006-08-18,LOC-12,Flood,Moderate,6.2,11160,5431.2,15,Riverine flood,"[EM-DAT] Barmer, Jaisalmer, Kota, Udaipur districts (Rajasthan province)"
+UEI-EM-DAT-FL-2006-0013,2006-08-29,LOC-11,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,"[EM-DAT] Balrampur, Bahraich, Lakhimpur Kheri, Shravasti, Gonda, Bara Banki districts (Uttar Pradesh province)"
+UEI-DFO-FL-2006-0012,2006-08-31,LOC-06,Flood,Moderate,5.8,10440,5080.8,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2006-0012,2006-08-31,LOC-06,Flood,Moderate,6.2,11160,5431.2,11,Flash flood,[EM-DAT] Jammu and Kashmir provinces
+UEI-EM-DAT-FL-2006-0017,2006-10-01,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,[EM-DAT] Madhya Pradesh province
+UEI-EM-DAT-FL-2006-0014,2006-10-26,LOC-07,Flood,Moderate,6.1,10980,5343.6,9,Riverine flood,"[EM-DAT] Tamil Nadu, Andhra Pradesh provinces"
+UEI-DFO-FL-2007-0005,2007-01-07,LOC-03,Flood,Moderate,6.0,15500,6290.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2007-0006,2007-01-07,LOC-03,Flood,High,7.0,63000,17220.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2007-0016,2007-01-11,LOC-07,Flood,Moderate,5.7,50000,13736.0,45,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2007-0016,2007-02-11,LOC-06,Flood,Moderate,5.8,10440,5080.8,5,Monsoonal heavy rainfall,"[EM-DAT] Rajasthan, Uttar Pradesh, Madhya Pradesh, Jammu and Kashmir provinces"
+UEI-DFO-FL-2007-0007,2007-03-07,LOC-13,Flood,Critical,8.5,3000000,664080.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2007-0010,2007-03-08,LOC-10,Flood,Moderate,5.6,20000,7088.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2007-0001,2007-03-20,LOC-06,Flood,Moderate,5.6,10080,4905.6,11,Heavy rain,[DFO]
+UEI-DFO-FL-2007-0003,2007-04-07,LOC-02,Flood,Moderate,6.6,200000,47168.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2007-0002,2007-06-18,LOC-14,Flood,Moderate,5.6,200000,46688.0,8,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2007-0001,2007-06-18,LOC-14,Flood,Moderate,6.0,10800,5256.0,8,Riverine flood,"[EM-DAT] Lakhimpur, Dhemaji, Cachar, Karimganj, Hailakandi, Darrang, Dibrugarh districts (Assam province)"
+UEI-EM-DAT-FL-2007-0005,2007-06-22,LOC-02,Flood,Moderate,6.2,11160,5431.2,12,Flash flood,"[EM-DAT] Kurnool, Mahbubnagar, Guntur, Prakasam, East Godavari, West Godavari, Anantapur, Cuddapah districts (Andhra Pradesh province), Thrissur district (Kerala province), Belgaum, Bijapur, Bagalkot, Kodagu, Hassan, Mysore districts (Karnataka province), Mumbai City, Pune distri"
+UEI-DFO-FL-2007-0004,2007-06-30,LOC-09,Flood,Moderate,5.7,50000,13736.0,13,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2007-0004,2007-06-30,LOC-09,Flood,Moderate,6.2,11160,5431.2,13,Riverine flood,"[EM-DAT] Raipur, Bilaspur, Mahasamund, Durg districts (Chhattisgarh province)"
+UEI-EM-DAT-FL-2007-0002,2007-07-01,LOC-03,Flood,Moderate,6.2,11160,5431.2,12,Riverine flood,"[EM-DAT] Junagadh district (Daman and Diu province), Amreli, Bhavnagar, Jamnagar, Junagadh, Porbandar, Rajkot, Surendranagar districts (Gujarat province), Rajasthan, Madhya Pradesh"
+UEI-EM-DAT-FL-2007-0003,2007-07-01,LOC-03,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,"[EM-DAT] Amravati, Mumbai City, Mumbai Suburban, Raigarh, Ratnagiri, Sindhudurg, Thane districts (Maharashtra province)"
+UEI-EM-DAT-FL-2007-0007,2007-07-03,LOC-13,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Bihar, Uttar Pradesh, Assam, Orissa, West Bengal provinces"
+UEI-DFO-FL-2007-0013,2007-07-10,LOC-09,Flood,Moderate,6.3,23500,8194.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2007-0014,2007-07-12,LOC-14,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Assam, Arunachal Pradesh, Meghalaya, Manipur provinces"
+UEI-DFO-FL-2007-0009,2007-07-16,LOC-01,Flood,Moderate,5.9,35000,10532.0,4,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2007-0015,2007-07-16,LOC-01,Flood,Moderate,5.7,10260,4993.2,4,Riverine flood,[EM-DAT] Kerala province
+UEI-EM-DAT-FL-2007-0006,2007-07-21,LOC-04,Flood,Moderate,6.2,11160,5431.2,13,Riverine flood,"[EM-DAT] Udaipur, Amarpur cities (South Tripura district, Tripura province), Sonamura citiy (West Tripura district, Tripura province)"
+UEI-EM-DAT-FL-2007-0013,2007-08-03,LOC-10,Flood,Moderate,6.2,11160,5431.2,24,Riverine flood,"[EM-DAT] Cuttack, Puri, Khordha, Jajpur, Jagatsinghpur districts (Orissa province)"
+UEI-DFO-FL-2007-0011,2007-08-08,LOC-03,Flood,Moderate,5.6,10080,4905.6,7,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2007-0009,2007-08-08,LOC-03,Flood,Moderate,6.0,10800,5256.0,7,Riverine flood,[EM-DAT] Gujarat province
+UEI-DFO-FL-2007-0014,2007-08-10,LOC-10,Flood,Moderate,6.2,400000,90976.0,44,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2007-0008,2007-08-12,LOC-05,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,[EM-DAT] Himachal Pradesh province
+UEI-DFO-FL-2007-0012,2007-08-17,LOC-05,Flood,Moderate,6.1,19000,7108.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2007-0011,2007-09-16,LOC-09,Flood,Moderate,6.2,11160,5431.2,21,Riverine flood,"[EM-DAT] Kurnool, Cuddapah, Warangal, Nalgonda, Karimnagar, Mahbubnagar, Anantapur, Nellore, Krishna districts (Andhra Pradesh province), Gadag district (Karnataka province)"
+UEI-EM-DAT-FL-2007-0010,2007-09-22,LOC-10,Flood,Moderate,6.2,11160,5431.2,11,Coastal flood,"[EM-DAT] Baleshwar, Kendrapara, Bhadrak, Jagatsinghpur, Jajpur, Mayurbhanj, Khordha, Cuttack, Puri, Kandhamal districts (Orissa province), Kolkata, South 24 Parganas, East Midnapore, West Midnapore, Hughli districts (West Bengal province)"
+UEI-DFO-FL-2007-0008,2007-10-10,LOC-14,Flood,Moderate,6.3,11100000,2445024.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2007-0015,2007-10-17,LOC-14,Flood,High,7.0,30000,9960.0,7,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2007-0012,2007-10-27,LOC-07,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,"[EM-DAT] Andhra Pradesh, Tamil Nadu province"
+UEI-DFO-FL-2008-0001,2008-03-20,LOC-01,Flood,Moderate,5.8,10440,5080.8,7,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2008-0001,2008-03-20,LOC-01,Flood,Moderate,6.0,10800,5256.0,8,Monsoonal heavy rainfall,"[EM-DAT] Tamil Nadu, Karnataka provinces"
+UEI-DFO-FL-2008-0004,2008-05-07,LOC-04,Flood,Critical,8.5,87500,23330.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2008-0006,2008-05-08,LOC-09,Flood,High,7.6,18500,7718.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2008-0002,2008-05-24,LOC-14,Flood,Moderate,5.5,9900,4818.0,4,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2008-0002,2008-06-11,LOC-04,Flood,Moderate,6.2,11160,5431.2,40,Flash flood,"[EM-DAT] Lakhimpu, Dhemaji, Sonitpur districts (Assam province), West Bengal, Orissa, Bihar, Gujarat, Goa, Haryana, Kerala, Karnataka, Maharastra, Madhya Pradesh, Punjab, Rajasthan, Uttar Pradesh, Tamil Nadu, Arunachal Pradesh, Uttarakhand, Jharkhand provinces"
+UEI-EM-DAT-FL-2008-0003,2008-07-05,LOC-01,Flood,Moderate,6.1,10980,5343.6,9,Riverine flood,"[EM-DAT] Assam, Bihar, Gujarat, Goa, Haryana, Jharkhand, Kerala, Karnataka, Maharashtra, Madhya Pradesh, Punjab, Orissa, Rajasthan, Uttarakhand, Uttar Pradesh, Tamil Nadu, West Bengal provinces"
+UEI-DFO-FL-2008-0005,2008-07-20,LOC-04,Flood,Critical,9.7,225000,54156.0,19,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2008-0008,2008-07-20,LOC-04,Flood,Moderate,6.2,11160,5431.2,19,Riverine flood,"[EM-DAT] Lakhimpur, Jorhat districts (Assam province), Uttar Pradesh, Bihar provinces"
+UEI-DFO-FL-2008-0007,2008-08-09,LOC-14,Flood,Critical,8.5,1000000,224080.0,22,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2008-0006,2008-08-30,LOC-04,Flood,Moderate,6.1,10980,5343.6,9,Riverine flood,"[EM-DAT] Muzaffarpur, Supaul, Patna, Katihar, Nalanda, Araria, Pashchim Champaran, Sheikhpura, Saharsa, Purnia, Saran, Begusarai, Bhagalpur, Madhepura, Vaishali, Khagaria districts (Bihar province), Assam province"
+UEI-EM-DAT-FL-2008-0004,2008-09-05,LOC-09,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,"[EM-DAT] Khammam, West Godavari, Krishna, Guntur districts (Andhra Pradesh province)"
+UEI-EM-DAT-FL-2008-0005,2008-09-14,LOC-05,Flood,Moderate,6.0,10800,5256.0,7,Riverine flood,"[EM-DAT] Orissa, Uttar Pradesh, Himachal Pradesh provinces"
+UEI-DFO-FL-2008-0008,2008-09-22,LOC-10,Flood,Critical,9.8,600000,136704.0,7,"Dam/Levy, break or release",[DFO]
+UEI-EM-DAT-FL-2008-0007,2008-11-27,LOC-07,Flood,Moderate,6.0,10800,5256.0,7,Flash flood,"[EM-DAT] Thiruvallur, Thoothukudi, Villupuram, Ramanathapuram, Tirunelveli Kattabo, Pudukkottai, Kanniyakumari, Nagapattinam, Cuddalore, Chennai districts (Tamil Nadu province), Puducherry, Karaikal districts (Puducherry province)"
+UEI-DFO-FL-2009-0001,2009-01-07,LOC-10,Flood,Moderate,5.5,500000,112640.0,45,Heavy Rain,[DFO]
+UEI-DFO-FL-2009-0004,2009-01-08,LOC-08,Flood,High,7.0,12600,6132.0,45,"Dam/Levy, break or release",[DFO]
+UEI-DFO-FL-2009-0003,2009-03-07,LOC-14,Flood,Moderate,5.5,9900,4818.0,45,Torrential rain,[DFO]
+UEI-DFO-FL-2009-0009,2009-03-11,LOC-01,Flood,High,7.6,17500,7498.0,45,Torrential rain,[DFO]
+UEI-DFO-FL-2009-0007,2009-06-09,LOC-13,Flood,Critical,8.5,37000,12220.0,45,"Dam/Levy, break or release",[DFO]
+UEI-EM-DAT-FL-2009-0002,2009-07-15,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"(Month-level historical date) [EM-DAT] Bihar, Orissa, West Bengal, Assam, Kerala, Gujarat, Karnataka provinces"
+UEI-DFO-FL-2009-0002,2009-07-17,LOC-02,Flood,Moderate,5.5,9900,4818.0,45,Heavy Rain,[DFO]
+UEI-EM-DAT-FL-2009-0001,2009-07-29,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,[EM-DAT] Delhi province
+UEI-DFO-FL-2009-0005,2009-08-15,LOC-11,Flood,Moderate,5.6,1000000,222688.0,12,"Dam/Levy, break or release",[DFO]
+UEI-DFO-FL-2009-0006,2009-08-18,LOC-14,Flood,Moderate,5.5,300000,68640.0,9,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2009-0006,2009-08-26,LOC-08,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,"[EM-DAT] Darbhanga, Purnia, Sitamarhi, Saharsa, Madhubani districts (Bihar province)"
+UEI-DFO-FL-2009-0008,2009-09-25,LOC-09,Flood,Critical,9.8,75750,21369.0,45,Heavy Rain,[DFO]
+UEI-EM-DAT-FL-2009-0003,2009-09-25,LOC-09,Flood,Moderate,6.2,11160,5431.2,17,Riverine flood,"[EM-DAT] Belgaum, Gulbarga, Bijapur, Raichur, Dharwad, Bagalkot, Bellary, Koppal, Haveri, Bidar, Gadag, Davanegere, Uttar Kannand, Dakshin Kannad districts (Karnataka province), Kurnool, Mahbubnagar, Karimnagar, Anantapur, Krishna, Cuddapah, Guntur, Khammam, Nalgonda districts (A"
+UEI-EM-DAT-FL-2009-0005,2009-11-03,LOC-01,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,"[EM-DAT] Ooty, Coonoor cities (Nilgiris district, Tamil Nadu)"
+UEI-DFO-FL-2010-0009,2010-01-09,LOC-09,Flood,High,7.0,78000,20520.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2010-0001,2010-03-24,LOC-14,Flood,Moderate,5.5,9900,4818.0,2,Monsoonal rain,[DFO]
+UEI-DFO-FL-2010-0002,2010-04-18,LOC-04,Flood,Critical,8.5,15300,7446.0,3,Heavy Rain,[DFO]
+UEI-DFO-FL-2010-0005,2010-05-07,LOC-05,Flood,Moderate,6.3,523000,118084.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2010-0008,2010-05-09,LOC-12,Flood,Moderate,5.5,12500,5390.0,45,Torrential rain,[DFO]
+UEI-DFO-FL-2010-0010,2010-05-09,LOC-04,Flood,High,7.0,30000,9960.0,45,Torrential rain,[DFO]
+UEI-DFO-FL-2010-0003,2010-05-15,LOC-14,Flood,High,7.0,12600,6132.0,42,Monsoonal rain,[DFO]
+UEI-DFO-FL-2010-0004,2010-05-18,LOC-09,Flood,Moderate,5.7,50000,13736.0,6,Heavy rain,[DFO]
+UEI-EM-DAT-FL-2010-0002,2010-05-18,LOC-09,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,[EM-DAT] Andhra Pradesh province
+UEI-DFO-FL-2010-0007,2010-06-08,LOC-06,Flood,High,8.2,37500,12186.0,45,Torrential rain,[DFO]
+UEI-EM-DAT-FL-2010-0001,2010-07-05,LOC-05,Flood,Moderate,6.2,11160,5431.2,10,Riverine flood,"[EM-DAT] Ambala, Kurukshetra districts (Haryana province), Punjab, Kerala provinces"
+UEI-DFO-FL-2010-0013,2010-07-12,LOC-01,Flood,High,8.4,42500,13382.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2010-0003,2010-07-13,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Delhi province
+UEI-DFO-FL-2010-0006,2010-07-14,LOC-08,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2010-0004,2010-08-06,LOC-06,Flood,Moderate,5.6,10080,4905.6,2,Flash flood,"[EM-DAT] Leh, Cholglamsar villages (72785 district, Jammu and Kashmir province)"
+UEI-EM-DAT-FL-2010-0005,2010-09-05,LOC-04,Flood,Moderate,6.2,11160,5431.2,12,Riverine flood,[EM-DAT] Lakhimpur district (Assam province)
+UEI-EM-DAT-FL-2010-0007,2010-09-09,LOC-12,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Punjab, Haryana, Uttar Pradesh provinces"
+UEI-DFO-FL-2010-0011,2010-09-18,LOC-11,Flood,High,7.7,22000,8536.0,12,Monsoonal rain,[DFO]
+UEI-DFO-FL-2010-0012,2010-09-18,LOC-08,Flood,Moderate,5.5,9900,4818.0,2,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2010-0006,2010-09-18,LOC-11,Flood,Moderate,6.2,11160,5431.2,12,Riverine flood,"[EM-DAT] Almora, Naini Tal districts (Uttarakhand province), Bihar, Uttar Pradesh provinces"
+UEI-EM-DAT-FL-2010-0008,2010-11-15,LOC-01,Flood,Moderate,6.2,11160,5431.2,22,Riverine flood,"[EM-DAT] Chennai, Cuddalore, Nagapattinam, Pudukottai, Ramanthapuram, Thanjavur, Thiruvallur, Villupuram, Thoothukudi, Tirunelveli Kattabo districts (Tamil Nadu province)"
+UEI-DFO-FL-2011-0001,2011-01-06,LOC-01,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2011-0003,2011-01-07,LOC-08,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2011-0004,2011-01-07,LOC-14,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2011-0007,2011-02-10,LOC-08,Flood,Critical,9.8,70000,20104.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2011-0010,2011-02-10,LOC-10,Flood,High,7.3,15000,6804.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2011-0007,2011-06-15,LOC-05,Flood,Moderate,6.2,11160,5431.2,31,Riverine flood,"[EM-DAT] Uttar Pradesh, Uttarakhand province"
+UEI-DFO-FL-2011-0002,2011-06-18,LOC-10,Flood,Moderate,5.5,9900,4818.0,3,Torrential rain,[DFO]
+UEI-DFO-FL-2011-0005,2011-07-23,LOC-11,Flood,High,7.2,200000,47456.0,45,"Dam/Levy, break or release",[DFO]
+UEI-EM-DAT-FL-2011-0005,2011-07-23,LOC-11,Flood,Moderate,6.2,11160,5431.2,17,Riverine flood,"[EM-DAT] Gonda, Balrampur, Faizabad, Bara Banki districts (Uttar Pradesh province), Rajasthan province"
+UEI-DFO-FL-2011-0008,2011-08-09,LOC-04,Flood,High,7.1,12780,6219.6,7,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2011-0001,2011-08-10,LOC-13,Flood,Moderate,6.2,11160,5431.2,34,Riverine flood,[EM-DAT] West Bengal province
+UEI-EM-DAT-FL-2011-0003,2011-08-15,LOC-04,Flood,Moderate,6.2,11160,5431.2,24,Riverine flood,"[EM-DAT] Dhemaji district (Assam province), East Garo Hills, South Garo Hills, West Garo Hills districts (Meghalaya province)"
+UEI-EM-DAT-FL-2011-0004,2011-08-15,LOC-08,Flood,Moderate,6.2,11160,5431.2,45,Riverine flood,"[EM-DAT] Barpeta, Bongaigaon, Darrang, Dhemaji, Dhuburi, Golaghat, Jorhat, Karbi Anglong, Sibsagar, Lakhimpur, Nagaon, Sonitpur districts, (Assam province), Begusarai, Bhagalpur, Bhojpur, Buxar, Gopalganj, Katihar, Khagaria, Kishanganj, Lakhisarai, Madhubani, Madhepura, Muzaffarp"
+UEI-DFO-FL-2011-0009,2011-08-25,LOC-03,Flood,High,7.0,12600,6132.0,19,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2011-0006,2011-09-05,LOC-10,Flood,Moderate,6.2,11160,5431.2,10,Riverine flood,[EM-DAT] Orissa province
+UEI-DFO-FL-2011-0006,2011-09-13,LOC-13,Flood,Critical,8.9,700000,158272.0,26,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2011-0002,2011-09-23,LOC-10,Flood,Moderate,6.2,11160,5431.2,30,Riverine flood,"[EM-DAT] Angul, Baleshwar, Baragarh, Bhadrak, Boudh, Cuttack, Deogarh, Dhenkanal, Jajpur, Jagatsinghpur, Jharsuguda, Kendrapara, Khordha, Mayurbhanj, Nayagarh, Nuapada, Puri, Sambalpur districts (Orissa province)"
+UEI-DFO-FL-2012-0004,2012-03-08,LOC-10,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2012-0002,2012-04-07,LOC-08,Flood,Moderate,5.6,10080,4905.6,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2012-0003,2012-04-08,LOC-05,Flood,High,7.2,12960,6307.2,45,Torrential rain,[DFO]
+UEI-DFO-FL-2012-0008,2012-04-11,LOC-07,Cyclone,Critical,8.8,70000,19624.0,45,Tropical cyclone,[DFO]
+UEI-DFO-FL-2012-0001,2012-06-06,LOC-04,Flood,High,7.9,400000,91792.0,40,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2012-0001,2012-06-26,LOC-04,Flood,Moderate,6.2,11160,5431.2,17,Riverine flood,"[EM-DAT] Anjaw (70044), Lohit, Changlang, 70045, 70050, Lower Dibang Valley, East Siang, Upper Siang (70051) districts (Arunachal Pradesh province), Assam province"
+UEI-EM-DAT-FL-2012-0003,2012-08-04,LOC-05,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,"[EM-DAT] Palchan village (Kullu district, Himachal Pradesh province), Uttarkashi, Rudra Prayag, Chamoli districts (Uttarakhand province), Moradabad district (Uttar Pradesh province), Kathua village (72780 district, Jammu and Kashmir province)"
+UEI-DFO-FL-2012-0005,2012-08-16,LOC-10,Flood,Moderate,5.5,9900,4818.0,4,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2012-0002,2012-08-21,LOC-12,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,"[EM-DAT] Jaipur, Dhaulpur, Dausa, Tonk, Jhunjhunun, Sikar, Hanumangarh, Bikaner districts (Rajasthan province), Anjaw (70044), 70045, 70050, Lower Dibang Valley, Upper Siang (70051) districts (Arunachal Pradesh province)"
+UEI-DFO-FL-2012-0006,2012-09-16,LOC-05,Flood,Critical,8.9,16020,7796.4,2,Torrential rain,[DFO]
+UEI-EM-DAT-FL-2012-0004,2012-09-16,LOC-05,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,"[EM-DAT] Rudra Prayag, Bageshwar districts (Uttarakhand province)"
+UEI-DFO-FL-2012-0007,2012-09-19,LOC-14,Flood,Critical,8.7,2000000,444176.0,26,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2012-0005,2012-09-19,LOC-14,Flood,Moderate,5.7,10260,4993.2,4,Riverine flood,"[EM-DAT] Barpeta, Bongaigaon, Darrang, Dhemaji, Dhuburi, Dibrugarh, Goalpara, Golaghat, Jorhat, Kamrup, Lakhimpur, Marigaon, Nagaon, Nalbari, Papum Pare, Sibsagar, Sonitpur, Tinsukia districts (Assam province), Bhagalpur, Darbhanga, Katihar, Khagaria, Muzaffarpur, Patna, Siwan, S"
+UEI-IMD-FL-2013-0077,2013-01-07,LOC-01,Landslide,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Wayanad. Mananthavady Tehsil: i) Landslides reported. ii) One house partially damaged. iii) One well caved in. iv) Many bamboo grooves, rubber trees uprooted causing traffic disruption. v) Niravill bridge submerged. vi) Mainly tribal people and farmers affected. vii) Pollam"
+UEI-IMD-FL-2013-0005,2013-01-08,LOC-09,Flood,Moderate,6.9,12420,6044.4,45,Heavy rains,"[IMD] East Godavari, Khammam, Nalgonda and Warangal. 1 Aug.: 1.5 lakh coal production loss in Adilabad. 3 Aug.: 140 villages submerged in Khammam and East Godavari. 4 Aug.: 68 villages submerged"
+UEI-IMD-FL-2013-0029,2013-01-08,LOC-10,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Korba and Raipur. i) Trees/poles uprooted disrupting rail/road traffic. ii) Roads and houses submerged
+UEI-IMD-FL-2013-0044,2013-01-08,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains (Cloud burst),[IMD] Kargil. i) Number of persons trapped in flash flood. ii) NH SRN-Leh washed away
+UEI-IMD-FL-2013-0059,2013-01-08,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Kodagu. One person died
+UEI-IMD-FL-2013-0084,2013-01-08,LOC-01,Flood,Moderate,6.2,11160,5431.2,31,Heavy rains,"[IMD] Wayanad. Taruvana town: i) Thousands of paddy, banana, arecanut, coconut, rubber plantations submerged and damaged. ii) 841.30 ha. of crops damaged. iii) 4 houses partially damaged. Kalpetta town: i) 17 houses completely while 14 houses partially damaged. ii) 361 families s"
+UEI-IMD-FL-2013-0106,2013-01-08,LOC-03,Flood,High,7.4,13320,6482.4,45,Heavy rains,"[IMD] Amaravati, Chandrapur, Nagpur, Wardha and Yavatmal. i) Low lying areas and crop land inundated. ii) Railway tracks, vehicles, roads inundated. iii) About 5.42 lakh hectares of land of standing crops washed away in Nagpur district. iv) About 2.5 lakh hectares of crops damage"
+UEI-IMD-FL-2013-0088,2013-01-09,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Idukki. i) 15 acres of paddy fields washed away in Mangad. ii) Loss of worth lakh rupees reported
+UEI-IMD-FL-2013-0069,2013-02-06,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Thiruvananthapuram.. i) Extensive damage to banana, rubber, coconut reported. ii) Few houses partially damaged"
+UEI-IMD-FL-2013-0055,2013-02-07,LOC-02,Flood,High,7.1,12780,6219.6,45,Heavy rains,"[IMD] Belgaum, Dakshina Kannada, Honavar and Kodagu. i) Low lying areas flooded. ii) Trees/electricity poles uprooted causing disruption in road traffic and power communication"
+UEI-IMD-FL-2013-0036,2013-02-08,LOC-05,Landslide,High,7.0,12600,6132.0,45,Heavy rains,"[IMD] Chamba, Mandi, Kangra, Parts of Lahul & Spitti and Shimla. i) Damage to more than 60 roads and 50 army quarters reported due to landslides in Kangra. ii) Number of kachcha houses and electric poles washed away"
+UEI-IMD-FL-2013-0085,2013-02-08,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Thiruvananthapuram. Kilimanoor, Kallara, Pangode and Chirayankeezhu towns: i) Several rubber, banana, coconut and agricultural crops damaged. ii) Several trees uprooted damaging houses. 60 houses damaged partially in Neyyattinkkara, Nedumangad and Chirayankeezhu tehsils. ii"
+UEI-IMD-FL-2013-0112,2013-02-08,LOC-10,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Bhadrak. 2 persons died
+UEI-IMD-FL-2013-0051,2013-02-10,LOC-08,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Ranchi. i) Few kachcha houses collapsed. ii) Many trees uprooted disrupting power and road communication
+UEI-IMD-FL-2013-0116,2013-02-16,LOC-12,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains,"[IMD] Banswara, Dholpur and Sawai  Madhopur. 3 person died"
+UEI-IMD-FL-2013-0096,2013-02-23,LOC-03,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,"[IMD] Wardha. Damage to oranges, mosambi, wheat, gram, chilly and vegetables in some hectares of area reported"
+UEI-IMD-FL-2013-0067,2013-03-05,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Wayanad. i) Damage to thousands of banana, rubber and mango plantations reported. ii) Number of villages inundated"
+UEI-IMD-FL-2013-0103,2013-03-07,LOC-03,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,[IMD] Raigad and Ratnagiri. i) Low lying areas flooded. ii) Trees/poles uprooted causing vehicular and traffic disruption
+UEI-IMD-FL-2013-0064,2013-03-26,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Thiruvananthapuram. i) Low lying areas submerged. ii) Number of electric poles/trees uprooted causing traffic and vehicular disruption. iii) Heavy damage to Govt. Ayurveda Hospital and post office buildings reported
+UEI-IMD-FL-2013-0065,2013-03-29,LOC-01,Flood,Moderate,5.6,10080,4905.6,2,Heavy rains,[IMD] Wayanad. i) Thousands of Banana plantations and other crops uprooted. ii) Loss worth lakhs rupees reported
+UEI-IMD-FL-2013-0092,2013-04-07,LOC-11,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,[IMD] Indore. One girl drowned in manholes and 2 others swept away
+UEI-IMD-FL-2013-0086,2013-04-08,LOC-01,Landslide,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Alappuzha, Ernakulam and Idukki,. Alappuzha: i) One house washed away and several houses inundated. ii) About 1.8 lakh people shifted to 183 relief camps. iii) Damage to 1600 acres of agricultural crops reported. Ernakulam: i) Kothamangalam town and Kochi airport runway flo"
+UEI-IMD-FL-2013-0097,2013-04-17,LOC-03,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,"[IMD] Jalgaon. Banana, cotton and jawar plantations damaged"
+UEI-IMD-FL-2013-0098,2013-04-23,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Nagpur. About 50,000 sacks of soya and wheat grains affected"
+UEI-IMD-FL-2013-0066,2013-04-26,LOC-01,Flood,Moderate,5.6,10080,4905.6,2,Heavy rains,"[IMD] Wayanad. i) Acres of banana plantations, paddy and vegetables damaged. ii) Damage to several houses reported. iii) Trees uprooted causing disruption in road traffic and power supply reported"
+UEI-IMD-FL-2013-0068,2013-05-05,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Thiruvananthapuram. i) Several villages inundated. ii) Few houses damaged. iii) Many trees including rubber plantations uprooted. iv) Mango orchards completely damaged. v) Cattle sheds inundated. vi) Loss worth 3.5 crore rupees reported
+UEI-IMD-FL-2013-0053,2013-05-06,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Belgaum. One woman died as a tree fell on her
+UEI-IMD-FL-2013-0014,2013-05-07,LOC-04,Landslide,Moderate,6.2,11160,5431.2,45,Flood (Brahmaputra and tributaries),"[IMD] Bongaigaon, Chirang, Dhemaji, Golaghat, Jorhat, Kamrup, Lakhimpur, Morigaon, Nagaon, Sibsagar, and Tinsukia. i) About 1,16, 176 people of 550 villages badly affected. ii) Damage to cropland of area 8812.63 hectares reported. iii) Landslide reported on 12 Jul. causing hundre"
+UEI-IMD-FL-2013-0078,2013-05-07,LOC-01,Landslide,Moderate,6.7,12060,5869.2,45,Heavy rains,[IMD] Idukki and Thiruvananthapuram. Cheruthoni town in Idukki: i) Landslide reported. ii) 5 acres of standing crops washed away. Thiruvananthapuram: i) A tree fell over a house damaging it in Killimanoor town. ii) A tree fell over electric cable lines disrupting power supply. ii
+UEI-IMD-FL-2013-0060,2013-05-08,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Udupi. One woman died due to wall collapse
+UEI-IMD-FL-2013-0011,2013-05-16,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Parts of Assam. i) Damage to about 50 acres of cultivated land reported. ii) More than 20 villages affected
+UEI-IMD-FL-2013-0040,2013-05-26,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Baramulla. One girl swept away in Qazipora area of Rafiabad
+UEI-IMD-FL-2013-0021,2013-05-27,LOC-08,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,"[IMD] Nalanda, Nawada and Patna. i) Damage to crops reported. ii) Trees/poles uprooted"
+UEI-IMD-FL-2013-0012,2013-05-29,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Golaghat and Kamrup. i) About 15,000 people of 60 villages badly affected. ii) About 550 hectares of cropland affected"
+UEI-IMD-FL-2013-0041,2013-05-29,LOC-06,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains (Cloud burst),[IMD] Anantanag. One person died in forest area of Dooru
+UEI-IMD-FL-2013-0052,2013-05-31,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Bangalore Urban. One died due to wall collapse
+UEI-IMD-FL-2013-0033,2013-06-07,LOC-05,Landslide,Moderate,6.5,11700,5694.0,30,Heavy rains,"[IMD] Kangra, Mandi, Sirmaur and Una. i) Landslides reported. ii) Nearly 60 roads including Chandigarh-Manali road blocked. iii) Power generation in NAPHTHA -Jakhri power project affected"
+UEI-IMD-FL-2013-0020,2013-06-10,LOC-04,Flood,Moderate,5.8,10440,5080.8,1,Heavy Rains,[IMD] Kamrup. One person died due to landslide
+UEI-EM-DAT-FL-2013-0001,2013-06-12,LOC-05,Flood,Moderate,6.2,11160,5431.2,15,Riverine flood,"[EM-DAT] Uttarakhand, Himachal Pradesh, Uttar Pradesh, Bihar, Karnataka, Kerala, Gujarat, West Bengal provinces"
+UEI-IMD-FL-2013-0001,2013-06-14,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Adilabad, Karimnagar and Warangal. Damage to 3 houses reported"
+UEI-IMD-FL-2013-0132,2013-06-14,LOC-05,Landslide,High,7.9,1250000,278792.0,4,"Heavy to very rainfall/flash floods (Saraswati and Mandakini Rivers and its tributaries triggered by very heavy rainfall and lake burst), cloudburst on Jun16 &17 Jun, massive lands","[IMD] 12 out of 13 districts affected badly and worst affected Chamoli, Pithoragarh, Rudraprayag and Uttarkashi districts.. i) More than thousands of pilgrims of Char Dham on the Gangotri and Yamunotri routes, Hemkund, Roopkunda and tourists/trakers of Valley of flowers stranded."
+UEI-IMD-FL-2013-0071,2013-06-16,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Wayanad. About 20,500 banana plantations damaged"
+UEI-IMD-FL-2013-0101,2013-06-16,LOC-03,Flood,Moderate,6.4,11520,5606.4,2,Heavy rains,[IMD] Pune and Thane. i) Low lying areas flooded. ii) Trees/poles uprooted causing vehicular and traffic disruption
+UEI-IMD-FL-2013-0134,2013-06-16,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Delhi. One person swept away in Yamuna river
+UEI-IMD-FL-2013-0032,2013-06-17,LOC-05,Flood,Moderate,5.9,10620,5168.4,6,Heavy rains,"[IMD] Kinnaur. i) Extensive damage to apple plants in Ropa valley belt reported. ii) Damage to green peas fields, wheat and barley crops reported. iii) Damage to NH-22 reported. iv) More than 250 meters of road vanished at different spots. v) Irrigation channels breached. vi) Num"
+UEI-IMD-FL-2013-0073,2013-06-17,LOC-01,Landslide,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Kasaragod. Landslide reported
+UEI-IMD-FL-2013-0126,2013-06-17,LOC-11,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Muzaffar Nagar. i) Several trees/electric poles uprooted causing traffic disruption. ii) Roof of some houses blown away
+UEI-IMD-FL-2013-0022,2013-06-18,LOC-08,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Muzaffarpur. One woman died and 6 others injured due to house collapse
+UEI-IMD-FL-2013-0030,2013-06-18,LOC-03,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains,[IMD] Dahod. 3 persons died in Garbada tehsil due to house collapse
+UEI-IMD-FL-2013-0054,2013-06-18,LOC-02,Flood,High,7.2,12960,6307.2,45,Heavy rains,[IMD] Dakshina Kannada. i) Low lying areas flooded. ii) Trees/electricity poles uprooted causing disruption in road traffic and power communication
+UEI-DFO-FL-2013-0002,2013-06-18,LOC-10,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-IMD-FL-2013-0127,2013-06-19,LOC-11,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Barabanki and Bahraich. 2 person died
+UEI-IMD-FL-2013-0102,2013-06-22,LOC-03,Flood,Moderate,6.5,11700,5694.0,6,Flood,"[IMD] Akola, Amaravati, Bhandara, Buldhana, Chandrapur, Gondia, Nagpur, Wardha,Washim and Yavatmal. i) Extensive damage to the standing and paddy crops reported. ii) Bridges washed away and many huts submerged. iii)About 50 houses and 3 cattle sheds damaged"
+UEI-DFO-FL-2013-0003,2013-06-23,LOC-14,Flood,Critical,9.2,2000000,444416.0,22,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2013-0003,2013-06-23,LOC-14,Flood,Moderate,6.2,11160,5431.2,22,Monsoonal heavy rainfall,"[EM-DAT] Dhemaji, Tinsukia, Nagaon, Golaghat, Jorhat, Kamrup, Karimganj, Lakhimpur, Morigaon, Sibsaga, Bongaigaon, Kokrajhar districts (Assam province)"
+UEI-IMD-FL-2013-0074,2013-06-24,LOC-01,Flood,Moderate,5.6,10080,4905.6,3,Heavy rains,"[IMD] Kasaragod and Wayanad. i) About 40 houses partially damaged. ii) About 590 people shifted to relief camps. iii) 6 wells collapsed causing a loss of worth Rs. 47,000/-only. iv) Extensive damage to agricultural crops reported. v) Dried bamboo plantations fell across NH roads "
+UEI-IMD-FL-2013-0075,2013-06-25,LOC-01,Flood,Moderate,6.3,11340,5518.8,4,Heavy rains,"[IMD] Idukki, Ernakulam, Kollam, Kozhikode,Palakkad and Pathanamthitta. Ernakulam: i) 16 houses fully and 326 houses partially damaged. ii) About 1360 people shifted to the relief camps. iii) 68.7 hectares of agricultural land submerged. iv) Loss of worth Rs. 5.37 crores reported"
+UEI-IMD-FL-2013-0128,2013-06-25,LOC-11,Flood,High,7.0,12600,6132.0,5,Heavy rains,"[IMD] Faizabad, Gonda and sitapur. i) Damage to some houses reported. ii) Low lying areas flooded. iii) Road/rail traffic disrupted"
+UEI-IMD-FL-2013-0010,2013-06-26,LOC-14,Flood,Moderate,5.6,10080,4905.6,3,Heavy rains,"[IMD] Changlang, Dibang Valley, Lohit and Upper Subansiri. i) Extensive damage to standing crops  reported. ii) About 50 houses inundated and few washed away. iii) Sipo and Sikut Hydroproject affected"
+UEI-IMD-FL-2013-0013,2013-06-26,LOC-04,Flood,Moderate,5.7,10260,4993.2,4,Heavy rains,"[IMD] Dhemaji, Golaghat, Jorhat, Morigaon, Kamrup, Lakhimpur, Sibsagar and Tinsukia.. i) More than 40,000 people of 125 villages in Dhemaji district affected. ii) About 2,000 hectares of crop land affected"
+UEI-IMD-FL-2013-0072,2013-06-26,LOC-01,Flood,High,7.1,12780,6219.6,45,Heavy rains,"[IMD] Thiruvananthapuram.. i) About 3,000 houses partially and 500 completely damaged. ii) Extensive damage to the banana, rubber, bamboo, coconut plantations reported. iii) Several roads/canals/houses flooded. iv) More than 500 people shifted to the relief camps. v) Extensive da"
+UEI-IMD-FL-2013-0091,2013-06-26,LOC-11,Flood,Moderate,6.4,11520,5606.4,1,Heavy rains,"[IMD] Betul, Rajgarh, Sagar, Sehore and Ujjain. Trees/poles uprooted disrupting electricity/ telephone services"
+UEI-IMD-FL-2013-0076,2013-06-27,LOC-01,Flood,Moderate,6.6,11880,5781.6,2,Heavy rains,[IMD] Alappuzha. i) 33 houses fully and 633 houses partially damaged causing a loss of worth Rs. 88.89 lakhs. ii) Alappuzha-Changanacherry road inundated causing traffic disruption. iii) About 15 villages inundated. iv) Few houses washed away. v) About 4.5 lakh people shifted in 
+UEI-DFO-FL-2013-0001,2013-06-27,LOC-05,Flood,Critical,8.5,1437000,320220.0,45,Monsoonal rain,[DFO]
+UEI-IMD-FL-2013-0099,2013-07-06,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,"[IMD] Pune. One woman along with her daughter swept away at Shindewadi, Katraj"
+UEI-IMD-FL-2013-0024,2013-07-08,LOC-08,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,[IMD] Bhojpur and Monghyr. i) Trees/poles uprooted. ii) Rail/road/air traffic disrupted. iii) Roads and houses submerged
+UEI-IMD-FL-2013-0019,2013-07-09,LOC-04,Flood,Moderate,6.2,11160,5431.2,31,Flash flood (Brahmaputra and Dibru rivers),"[IMD] Bongaigaon, Dhemaji, Dibrugarh, Jorhat, Lakhimpur, Nagaon, Nalbari, Sonitpur, Sibsagar and Tinsukia. i) The worst affected area in Dibrugarh: Larua Mouza area 48 villages, 50 villages in Kalakhowa and Madhupur areas. ii) Dibru Saikhowa National Park affected for a week in T"
+UEI-EM-DAT-FL-2013-0002,2013-07-09,LOC-11,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Sultanpur, Sitapur, Rae Bareli, Bara Banki, Faizabad, Gorakhpur, Basti, Kushinagar, Bahraich, Gonda, Shravasti districts (Uttar Pradesh province)"
+UEI-IMD-FL-2013-0027,2013-07-13,LOC-10,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Bilaspur. i) Low lying areas flooded. ii) Road traffic disrupted
+UEI-IMD-FL-2013-0080,2013-07-13,LOC-01,Flood,Moderate,6.8,12240,5956.8,45,Heavy rains,"[IMD] Alappuzha, Ernakulam, Kollam and Kottayam. Alappuzha: i) Coconut, banana plantations, tapioca, vegetables damaged. ii) 15,000 houses inundated. iii) About one lakh people shifted in relief camps"
+UEI-IMD-FL-2013-0093,2013-07-13,LOC-11,Flood,Moderate,6.8,12240,5956.8,3,Heavy rains,[IMD] Betul and Harda. Low lying areas and crop land inundated
+UEI-IMD-FL-2013-0104,2013-07-14,LOC-03,Flood,High,7.5,13500,6570.0,5,Flood,"[IMD] Amaravati, Chandrapur, Gondia,Nagpur, Wardha, Washim and Yavatmal. i) About 330 houses fully and 2000 kachcha houses partially damaged. ii) Extensive damage to the soyabean, cotton, tur, rice in thousands of hectares reported. iii) Many areas submerged. iv) Number of famili"
+UEI-IMD-FL-2013-0023,2013-07-15,LOC-08,Flood,High,7.8,14040,6832.8,45,Heavy rains,"[IMD] Araria, Katihar, Kishanganj, Madhepura, Purnea and Supaul. i) Damage to crops reported. ii) Trees/poles uprooted. iii) Rail/road/air traffic disrupted. iv) Roads and houses submerged"
+UEI-IMD-FL-2013-0056,2013-07-15,LOC-02,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Bellary and Shimoga. 2 persons washed away
+UEI-IMD-FL-2013-0129,2013-07-15,LOC-11,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Faizabad. One person died and 2 others injured
+UEI-IMD-FL-2013-0003,2013-07-16,LOC-09,Flood,Moderate,6.4,11520,5606.4,9,Heavy rains,"[IMD] Adilabad, Khammam , Warangal and West Godavari. i) Damage to 3 lakhs acres and 69,000 ha. of crop land reported. ii) About 1.10 lakh tones of coal production submerged. iii) More than 250 houses damaged in Adilabad, East & West Godavari, Khammam and Waranga. iv) About 1,475"
+UEI-IMD-FL-2013-0034,2013-07-16,LOC-05,Landslide,Moderate,6.0,10800,5256.0,4,Heavy rains,"[IMD] Mandi, Hamirpur, Kangra, Shimla, Sirmaur and Una. i) Landslides reported. ii) Damage to crops reported. iii) Nahan-Panota and Mandi-Pathankot highway blocked. iv) Jogindernagar-Pathankot railway service blocked due to landslides"
+UEI-IMD-FL-2013-0015,2013-07-19,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rains,[IMD] Dibrugarh. i) About 8 houses washed away. ii) Many hectares of cropland affected at Sassani and Mancotta Khanikar mouza area
+UEI-IMD-FL-2013-0081,2013-07-19,LOC-01,Flood,Moderate,6.0,10800,5256.0,7,Heavy rains,"[IMD] Thiruvananthapuram. i) 40 houses damaged.  ii) Crops and rubber, banana plantations damaged. iii) Jack, teak and coconut trees uprooted. iv) Loss of worth one lakh rupees reported"
+UEI-IMD-FL-2013-0042,2013-07-20,LOC-06,Flood,Moderate,6.2,11160,5431.2,1,Heavy Rains,"[IMD] Jammu, Kathua and Samba. About a dozen houses collapsed and caused damage to many other houses"
+UEI-IMD-FL-2013-0057,2013-07-20,LOC-02,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Davanagere. 2 persons died
+UEI-IMD-FL-2013-0082,2013-07-23,LOC-01,Flood,Moderate,6.2,11160,5431.2,1,Heavy rains,[IMD] Ernakulam. 4 persons died and 2 others injured in a landslide
+UEI-IMD-FL-2013-0035,2013-07-24,LOC-05,Landslide,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Mandi, Kangra, Kullu, Shimla, Sirmaur and Una. More than 60 roads closed due to flooding and landslides"
+UEI-IMD-FL-2013-0105,2013-07-24,LOC-03,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Buldhana. Damage to Kharif crops reported in some villages
+UEI-IMD-FL-2013-0058,2013-07-25,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Uttara Kannada. One person washed away
+UEI-IMD-FL-2013-0130,2013-07-26,LOC-11,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Balrampur. 2 person died
+UEI-IMD-FL-2013-0083,2013-07-29,LOC-01,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Pathanamthitta. One person died
+UEI-IMD-FL-2013-0028,2013-07-30,LOC-10,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,"[IMD] Durg, Janjgir-Champa, Raigarh, Raipur and Rajnandgaon. i) Extensive damage to crops reported. ii) About 300 kachcha houses collapsed. iii) About 40 villages in Janjgir-Champa flooded. iv) Many villages of other districts inundated. v) Many streets, bridges and approach road"
+UEI-IMD-FL-2013-0043,2013-07-30,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains (Cloud burst),[IMD] Anantanag. i) Paddy fields spread over hundred acres of land submerged. ii) Damage to some houses reported in Doodu- madhama village
+UEI-IMD-FL-2013-0004,2013-07-31,LOC-09,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Adilabad. 2 persons died
+UEI-IMD-FL-2013-0070,2013-08-06,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Thiruvananthapuram and Thrissur. Thiruvananthapuram: i) Several crops submerged. ii) About 300 houses submerged and more than 100 houses damaged. iii) Around 150 people shifted relief camps. iv) Several trees uprooted and fell over several buildings, houses, roads causing d"
+UEI-IMD-FL-2013-0117,2013-08-06,LOC-12,Flood,Moderate,6.4,11520,5606.4,1,Heavy rains,"[IMD] Kota, Tonk and Udaipur. Road traffic/ electricity/ telecommunication services disrupted"
+UEI-IMD-FL-2013-0016,2013-08-13,LOC-04,Flood,Moderate,6.2,11160,5431.2,45,Heavy Rains,[IMD] Goalpara and Jorhat. i) Damage to about 2300 hectares of cropland in 17 villages reported. ii) Extensive damage to paddy and vegetables reported. iii) Rail/road/air traffic disrupted. iv) Roads and houses flooded
+UEI-IMD-FL-2013-0037,2013-08-13,LOC-05,Landslide,Moderate,6.7,12060,5869.2,6,Heavy rains,"[IMD] Chamba, Hamirpur, Kangra, Kullu, Mandi and Sirmaur. i) Landslides reported. ii) One bridge and many houses, roads damaged/ washed away. iii) Damage to railway track reported in Kangra"
+UEI-IMD-FL-2013-0046,2013-08-14,LOC-06,Flood,Moderate,6.6,11880,5781.6,1,Heavy rains,[IMD] Poonch and Ramban. Lanslide reported in Panthal in Ramban
+UEI-IMD-FL-2013-0006,2013-08-16,LOC-09,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,"[IMD] Khammam, Nalgonda and Prakasam. i) 85 villages submerged. ii) Damage to crops in 10,000 hectares area in Nalgonda and 2,500 acres crops in Prakasam reported"
+UEI-IMD-FL-2013-0087,2013-08-16,LOC-01,Landslide,Moderate,6.2,11160,5431.2,45,Heavy rains,[IMD] Wayanad. i) Landslide reported. ii) Acres of paddy fields damaged. iii) Thalasserry-Mananthavady road completely damaged disrupting vehicular traffic
+UEI-IMD-FL-2013-0131,2013-08-17,LOC-11,Flood,Moderate,6.7,12060,5869.2,1,Heavy rains,[IMD] Kannauj. i) Damage to some houses reported. ii) Low lying areas flooded. iii) Road/rail traffic disrupted
+UEI-IMD-FL-2013-0017,2013-08-18,LOC-04,Flood,Moderate,6.3,11340,5518.8,1,Heavy Rains,[IMD] Sibsagar. i) Damage to standing crops reported. ii) Rail/road/air traffic disrupted
+UEI-IMD-FL-2013-0025,2013-08-18,LOC-08,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Bhagalpur. 2 persons died
+UEI-IMD-FL-2013-0047,2013-08-19,LOC-06,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,"[IMD] Baramulla and Pulwama. Some government buildings damaged due to heavy rains in Tral town, Pulwama"
+UEI-IMD-FL-2013-0050,2013-08-19,LOC-08,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Deoghar. 2 persons died
+UEI-EM-DAT-FL-2013-0004,2013-08-22,LOC-04,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,"[EM-DAT] Bhopal, Hoshangabad, Seoni, Narsinghpur, Jabalpur districts (Madhya Pradesh province), Uttar Pradesh, Assam provinces"
+UEI-IMD-FL-2013-0094,2013-08-23,LOC-11,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] sehore. i) Damage to few houses reported. ii) More than 100 villages submerged. iii) Low lying areas inundated
+UEI-IMD-FL-2013-0114,2013-08-23,LOC-10,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Bhadrak. One person died
+UEI-IMD-FL-2013-0026,2013-08-26,LOC-08,Flood,Moderate,6.2,11160,5431.2,2,Heavy rains,"[IMD] Gopalganj, Samastipur, Saran and Vaishali. i) Extensive damage to the banana plantations and crops reported. ii) Few houses washed away"
+UEI-IMD-FL-2013-0018,2013-08-29,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rains,[IMD] Golaghat. i) Some vital portions of irrigation project washed away. ii) Rail/road/air traffic disrupted. iii) Roads and houses flooded
+UEI-IMD-FL-2013-0062,2013-09-03,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Wayand. i) Around 10,000 banana, coconut, arecanut plantations damaged. ii) Damage to crops worth lakhs rupees reported"
+UEI-IMD-FL-2013-0100,2013-09-06,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Mumbai. i) Low lying areas flooded. ii) Trees/poles uprooted causing vehicular and traffic disruption
+UEI-IMD-FL-2013-0045,2013-09-08,LOC-06,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,"[IMD] Jammu, Kathua and Samba. Damage to some houses reported"
+UEI-IMD-FL-2013-0038,2013-09-09,LOC-05,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Shimla. One child died and other injured due to landslide
+UEI-IMD-FL-2013-0048,2013-09-09,LOC-06,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Rajouri. 2 children died due to house collapse
+UEI-IMD-FL-2013-0007,2013-09-13,LOC-09,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Guntur and Kadapa. i) Damage to 350 houses reported. ii) 2580 acres of crops damaged. iii) 4500 acres paddy crops damaged in Guntur
+UEI-IMD-FL-2013-0049,2013-09-13,LOC-06,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains (Cloud burst),[IMD] Shopian. One person died and other injured in Haapat Nar Keller area
+UEI-IMD-FL-2013-0039,2013-09-15,LOC-05,Flood,Moderate,5.5,9900,4818.0,1,Moderate,"[IMD] Bilaspur, Kangra, Shimla, Sirmaur and Una. i) Extensive damage to maize crop reported. ii) Many trees and about 200 electric poles uprooted disrupting power/electricity supply"
+UEI-IMD-FL-2013-0115,2013-09-16,LOC-10,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Cuttack. One person died
+UEI-IMD-FL-2013-0090,2013-09-17,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Thiruvananthapuram. i) In Venjaranmood village, a tree fell and broke 11KV electric line causing traffic disruption. ii) Some vehicles damaged"
+UEI-IMD-FL-2013-0107,2013-09-19,LOC-03,Flood,Moderate,6.2,11160,5431.2,1,Heavy rains,[IMD] Pune. Road traffic/ electricity/ telecommunication services disrupted
+UEI-IMD-FL-2013-0061,2013-09-20,LOC-02,Flood,High,7.5,13500,6570.0,45,Heavy rains,"[IMD] Banglore Urban, Belgaum, Bidar, Davanagere, Gadag, Gulbarga, Koppal, Raichur and Tumkur. 9 persons died due to wall collapse and 10 others washed away"
+UEI-IMD-FL-2013-0031,2013-09-26,LOC-03,Flood,High,7.1,12780,6219.6,6,Heavy rains,"[IMD] Most parts of Gujarat. i) Low lying areas flooded. ii) About 50,000 people shifted to safer places. iii) Rail/road traffic disrupted"
+UEI-IMD-FL-2013-0108,2013-09-26,LOC-03,Flood,Moderate,6.5,11700,5694.0,1,Heavy rains,[IMD] Nandurbar. 8 persons died and few others injured due to massive landslide
+UEI-IMD-FL-2013-0113,2013-10-08,LOC-10,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Koraput. 2 persons died
+UEI-DFO-FL-2013-0005,2013-10-11,LOC-08,Flood,High,7.1,12780,6219.6,45,Heavy Rain,[DFO]
+UEI-IMD-FL-2013-0008,2013-10-14,LOC-09,Flood,Moderate,6.2,11160,5431.2,28,Heavy rains,"[IMD] Srikakulam, Visakhapatnam and Vizianagaram. i) 5,233 hectare agricultural crops, 7,000 hectares horticultural crops damaged. ii) 1,720 houses damaged. iii) 70 km. roads damaged. iv) Damage to 3,602 boats & nets reported"
+UEI-DFO-FL-2013-0004,2013-10-14,LOC-10,Cyclone,Critical,8.7,250000,59176.0,45,Tropical cyclone,[DFO]
+UEI-IMD-FL-2013-0120,2013-10-15,LOC-07,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Coimbatore and Cuddalore. 2 persons died due to wall collapse
+UEI-IMD-FL-2013-0009,2013-10-20,LOC-09,Flood,High,7.8,14040,6832.8,8,Heavy rains,"[IMD] East Godavari, Kadapa, Karimnagar, Krishna, Kurnool, Mahboobnagar, Nalgonda, Hyderabad, Prakasam, Visakhapatnam, Warangal and West Godavari. i) About 48,434 houses damaged. ii) Agricultural loss 11.37 hectares reported. iii) 1721 boats and 3366 nets damaged. iv) Damage to 4"
+UEI-IMD-FL-2013-0121,2013-10-20,LOC-07,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Coimbatore and Tiruvannamalai. One person died due to wall collapse and other washed away
+UEI-EM-DAT-FL-2013-0005,2013-10-21,LOC-09,Flood,Moderate,5.8,10440,5080.8,5,Riverine flood,"[EM-DAT] Orissa, Andhra Pradesh, West Bengal provinces"
+UEI-IMD-FL-2013-0095,2013-11-02,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Jalgaon and Nanded. Damage to wheat, banana, pappya, chilly crops reported"
+UEI-IMD-FL-2013-0110,2013-11-05,LOC-04,Flood,Moderate,6.8,12240,5956.8,1,Heavy rains,[IMD] Aizwal. Damage to some buildings reported
+UEI-IMD-FL-2013-0118,2013-11-06,LOC-12,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Jaipur. one person died
+UEI-IMD-FL-2013-0079,2013-11-07,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Wayanad. Mananthavady Tehsil: 1,90,000 banana plantations damaged. 8 hectares of ginger, 5 hectares of yam, 1118 arecanut trees, 336 rubber trees, 1.5 acres of paddy damaged causing Rs.2 crores worth loss reported"
+UEI-IMD-FL-2013-0119,2013-11-09,LOC-07,Flood,Moderate,6.2,11160,5431.2,1,Heavy rains,[IMD] Chennai and Tiruvallur. i) Several trees/electric poles uprooted causing traffic disruption. ii) Roof of some houses blown away
+UEI-IMD-FL-2013-0109,2013-11-10,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Jalgaon. i) Low lying areas flooded. ii) Trees/poles uprooted causing vehicular and traffic disruption
+UEI-IMD-FL-2013-0122,2013-11-16,LOC-07,Flood,Moderate,6.6,11880,5781.6,1,Heavy rains,"[IMD] Cuddalore, Dharamapuri, Kanyakumari, Nagapattinam, Thanjavur, Thiruvarur and  Villupuram. i) About 35 houses fully and 150 houses partially damaged. ii) Damage to banana plantations reported. iii) About 100 electric poles damaged in Sirkazhi town. iv) Roof of a school build"
+UEI-IMD-FL-2013-0123,2013-11-25,LOC-07,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains,[IMD] Pudukkottai. 3 person died
+UEI-IMD-FL-2013-0135,2013-11-25,LOC-07,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains,[IMD] Puducherry. 3 persons died due to wall collapse
+UEI-IMD-FL-2013-0063,2013-12-03,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Kannur. Damage to farm equipments of worth 12 lakhs rupees reported
+UEI-IMD-FL-2013-0125,2013-12-06,LOC-11,Flood,Moderate,6.6,11880,5781.6,1,Heavy rains,[IMD] Kannauj. i) Low lying areas and crop land inundated. ii) Several trees/electric poles uprooted causing traffic disruption. iii) Roof of some houses blown away
+UEI-IMD-FL-2013-0002,2013-12-07,LOC-09,Flood,Moderate,6.6,11880,5781.6,1,Heavy rains,"[IMD] Adilabad, Karimnagar, Khammam, Hyderabad and Visakhapatnam. i) Trees/poles uprooted. ii) Rail/road/air traffic disrupted. iii) Roads and houses submerged"
+UEI-IMD-FL-2013-0111,2013-12-07,LOC-04,Landslide,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Kohima. i) Landslides disrupt vehicular movement on NH-29. ii) A large number of vehicles were stranded on NH-29 near Phesama village
+UEI-IMD-FL-2013-0089,2013-12-09,LOC-01,Landslide,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Wayanad. i) Padumutty bridge collapsed. ii) 2 houses damaged partially. iii) Several houses inundated. iv) Landslide reported. v) People shifted to safer places
+UEI-IMD-FL-2013-0124,2013-12-13,LOC-07,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,"[IMD] Nagapattinam. About 6,000 acres of paddy crops damaged"
+UEI-IMD-FL-2014-0032,2014-01-08,LOC-02,Flood,High,7.2,12960,6307.2,45,Heavy rains,"[IMD] Chickmagalur, Dakshina Kannada, Dharwad, Raichur and Uttara Kannada.. One person swept away in Koppa Tehsil, 4 persons died due to wall collapse in Karkala & Hubli Tehsil, other swept away in Krishna river in Devadurga Tehsil and 2 persons swept away in Honavar and Joida Te"
+UEI-IMD-FL-2014-0085,2014-01-08,LOC-01,Flood,High,7.6,13680,6657.6,45,Heavy rains,"[IMD] Alappuzha, Kannur, Kasaragod, Kozhikode, Kottayam, Malappuram,   Palakkad, Pathanamthitta,  Thrissur Thiruvananthapuram  and Wayanad"
+UEI-IMD-FL-2014-0034,2014-01-09,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,"[IMD] Chitradurga. i) 12,310 houses damaged. ii) Crops in 0.228 m. ha. damaged"
+UEI-IMD-FL-2014-0087,2014-01-09,LOC-01,Landslide,Moderate,6.2,11160,5431.2,45,Heavy rains,[IMD] Thiruvananthapuram. i) Damage to the crops reported. ii) Landslides reported. iii) Damage to few houses and some structures reported. iv)House- hold electric appliances damaged. v)About 50 families shifted to safer places. vi)One well caved in at Vengaranmood village
+UEI-IMD-FL-2014-0037,2014-01-10,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Tumkur. One man died due to house collapse
+UEI-IMD-FL-2014-0020,2014-01-22,LOC-06,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Udhampur. 2 persons buried alive in a house collapse in Kud area
+UEI-IMD-FL-2014-0001,2014-02-05,LOC-09,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Adilabad, Karimnagar, Khammam, Krishna, Kurnool, Medak, Mahaboobnagar, Nalgonda, Nizamabad, Ranagareddy, Warangal and WestGodavari. i) Damage to crops in 2,037 hectares reported. ii) Damage to horticulture in 36,380 hectares reported. iii) Damage to 86 houses reported"
+UEI-IMD-FL-2014-0028,2014-02-06,LOC-02,Flood,High,7.0,12600,6132.0,45,Heavy rains,"[IMD] Bellary, Gadag and Koppal. One woman died due to house collapse in Sandur Tehsil. One boy died in Gadag city and 3 others died when a tree and electric pole fell on them in Ganavathy town resp"
+UEI-IMD-FL-2014-0023,2014-02-09,LOC-06,Landslide,High,7.7,50000,14696.0,1,"Flood (Jehlum,Chenab, Tawi)","[IMD] Most parts of Jammu & Kashmir (Worst affected districts Anantanag, Budgaum, Baramulla, Ganderbal, Kulgam, Poonch, Pulwama, Rajouri, Reasi and Srinagar.. i) Extensive damage to agricultural land and infrastructure reported. ii) River Jhelum had breached embankments in severa"
+UEI-IMD-FL-2014-0035,2014-02-09,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Gulbarga. One man swept away in canal in Sedam Tehsil
+UEI-IMD-FL-2014-0047,2014-03-03,LOC-03,Flood,Moderate,6.2,11160,5431.2,31,Heavy rains,[IMD] Washim. Extensive damage to the gram crops reported
+UEI-IMD-FL-2014-0080,2014-03-05,LOC-01,Flood,High,7.3,13140,6394.8,45,Heavy rains,"[IMD] Alappuzha, Ernakulam, Kozhikode, Malappuram  Thrissur, Thiruvananthapuram and Wayanad. Thiruvananthapuram: Varkala town: i) Damage to crops reported. ii) Many electric cable lines and about 15 electric posts damaged. Low tension wires broke causing disruption in power suppl"
+UEI-IMD-FL-2014-0061,2014-03-08,LOC-10,Flood,High,7.9,14220,6920.4,45,"Flood (Baitrani, Budhaba langa, Subarnarekha and Mahanadi)","[IMD] Most parts of Odisha (worst affected Bhadrak, Cuttack, Jagatsinghpur, Jajpur, Jharsuguda, Kendrapada, Khurda and Puri). i) Damage to the crops in 3,67,691 ha. area affected. ii) Damage to the 45,953 houses reported. iii)Across 23 districts near about 830 villages marooned. "
+UEI-IMD-FL-2014-0065,2014-03-08,LOC-12,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,[IMD] Hanumangarh. 2 persons died due to roof collapse in Sotigaon
+UEI-IMD-FL-2014-0042,2014-03-25,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Wayanad. More than 1,000 banana and tapioca plantations uprooted causing damage worth rupees 4 lakhs reported"
+UEI-IMD-FL-2014-0030,2014-04-07,LOC-02,Flood,Moderate,6.9,12420,6044.4,45,Heavy rains,"[IMD] Banglore Rural, Gadag, Haveri and Kolar. 4 persons died due to house collapse and other swept away"
+UEI-IMD-FL-2014-0063,2014-04-09,LOC-06,Flood,High,7.6,13680,6657.6,45,Heavy rain,"[IMD] Amritsar, Fazilka and Gurdaspur. Low lying villages inundated"
+UEI-IMD-FL-2014-0043,2014-04-16,LOC-01,Flood,High,7.1,12780,6219.6,45,Heavy rains,"[IMD] Alappuzha, Kasaragod, Kozhikode, Thiruvananthapuram, Thrissur and Wayanad. i) Thousands of banana, rubber and betel-leaves plantations and crops in Neyyattinkara & Katakkada Tehsils damaged. ii) Several electric and electronic equipments damaged. iii) Damage worth rupees la"
+UEI-IMD-FL-2014-0044,2014-04-19,LOC-01,Flood,Moderate,6.2,11160,5431.2,11,Heavy rains,"[IMD] Thiruvananthapuram and Wayanad. i) About 10,000 banana plantations in more than 3 acres of land damaged. Jackfruit and mango trees uprooted. ii) Acres of banana, tapioca and coconut plantations damaged. iii)About 100 houses completely and 400 partially damaged. iv)About 160"
+UEI-IMD-FL-2014-0049,2014-04-19,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Buldhana, Pune and Washim. Damage to the corn, peanut and awla crops reported"
+UEI-IMD-FL-2014-0054,2014-05-08,LOC-03,Landslide,High,7.7,36000,11616.0,1,Heavy rains,"[IMD] Pune (Malin village, Ambegaon Taluka). Most of the houses of the village were hit by the landslide"
+UEI-IMD-FL-2014-0055,2014-05-08,LOC-03,Landslide,Moderate,6.8,12240,5956.8,31,Heavy rains,"[IMD] Bhandara, Gondia and Ratnagiri. Landslides reported in Khed taluka and Poladpur-Mahabaleshwar road. Bhandara, Gondia i) 7 houses completely and 100 houses partially damaged. ii) 33 cattle sheds damaged"
+UEI-IMD-FL-2014-0062,2014-05-09,LOC-10,Flood,Moderate,6.8,12240,5956.8,45,Heavy rain,"[IMD] Boudh, Gajapati, Khandhamal, Nayagarh and Subarnapur. 3 persons died"
+UEI-IMD-FL-2014-0067,2014-05-09,LOC-12,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,[IMD] Sri Ganganagar. 2 persons died
+UEI-IMD-FL-2014-0038,2014-05-10,LOC-02,Flood,Moderate,6.9,12420,6044.4,45,Heavy rains,"[IMD] Bengalur Urban, Chikmagalur and Dharwad. One girl and 2 women swept away in a canal in Bilekalli and Yegati village, other died due to house collapse in Begaluru city while one person died when a sheet of the bus stand roof fell on him in Navalgund town resp"
+UEI-IMD-FL-2014-0027,2014-05-19,LOC-02,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,[IMD] Chamarajnagar and Shimoga. 5 persons including one woman died due to house collapse
+UEI-IMD-FL-2014-0070,2014-05-21,LOC-07,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,"[IMD] Coimbatore and Krishnagiri. Krishnagiri: i) About 2,000 plantations and many trees uprooted. ii) Several houses and huts damaged"
+UEI-IMD-FL-2014-0058,2014-05-27,LOC-10,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Balangir and Nayapara. One person died and other injured
+UEI-IMD-FL-2014-0069,2014-06-05,LOC-07,Flood,Moderate,6.9,12420,6044.4,45,Heavy rain,"[IMD] Kanniyakumari, Madurai, Nilgiris and Theni. Kanniyakumari: One child washed away. Madurai: One girl died and 2 others injured due to wall collapse. Nilgiris: 2 women died and other injured due to tree fell on them"
+UEI-IMD-FL-2014-0081,2014-06-06,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Wayanad. About 2000 banana plantations uprooted
+UEI-IMD-FL-2014-0018,2014-06-08,LOC-05,Landslide,Moderate,6.9,12420,6044.4,45,Heavy rains,"[IMD] Bilaspur and Mandi. i) Damage to the crops reported. ii) Landslides reported. iii) NH-72 , Kangra ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“Chadigarh and Dharamsala ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ Hosiarpur roads blocked due to landslide"
+UEI-IMD-FL-2014-0002,2014-06-09,LOC-09,Flood,Moderate,6.9,12420,6044.4,45,Heavy rains,"[IMD] East & West Godavari and Srikakulam. Extensive damage to crops in 12,667 hectares reported"
+UEI-IMD-FL-2014-0073,2014-06-09,LOC-09,Flood,Moderate,6.9,12420,6044.4,45,Heavy rain,"[IMD] Adilabad, Khammam, Karimnagar and Warangal. i) Exrensive damage to crops in 11,777 hectares reported. ii) Damage to about 963 houses reported"
+UEI-IMD-FL-2014-0082,2014-06-14,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,[IMD] Thiruvananthapuram. i) Damage to 12 houses reported. ii) People shifted to relief camps
+UEI-IMD-FL-2014-0075,2014-06-19,LOC-04,Flood,Moderate,5.9,10620,5168.4,6,Heavy rain,[IMD] Parts of Tripura. 400 families rendered homeless
+UEI-IMD-FL-2014-0083,2014-06-21,LOC-01,Landslide,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Idukki. i) Landslide damaged the iron bridge on national highway. ii) Low lying areas and few houses inundated
+UEI-IMD-FL-2014-0004,2014-06-22,LOC-04,Landslide,Moderate,6.9,12420,6044.4,6,Flood (Brahmaputra and its tributories),"[IMD] Darrang, Kamrup (Metro),Lakhimpur, Sonitpur and Udalguri. i) Damage to standing crops reported. ii) About 24,393 people affected of 43 villages affected. iii) Landslide reported"
+UEI-DFO-FL-2014-0001,2014-06-23,LOC-14,Flood,Moderate,5.5,10000,4840.0,2,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2014-0001,2014-06-26,LOC-04,Flood,Moderate,5.6,10080,4905.6,2,Riverine flood,[EM-DAT] Assam province
+UEI-IMD-FL-2014-0029,2014-06-28,LOC-02,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Banglore & Gadag. 2 women died due to house collapse
+UEI-IMD-FL-2014-0041,2014-07-03,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,[IMD] Wayanad. i) One house damaged completely. ii) More than 100 banana plants uprooted in Athiyoor colony. iii)Several bamboo trees uprooted and fell across the National Highway leading to traffic disruption
+UEI-IMD-FL-2014-0051,2014-07-13,LOC-03,Flood,Moderate,6.2,11160,5431.2,1,Heavy rains,"[IMD] Mumbai. One person died due to roof fell in Colaba, 3 others due to wall collapse in Shiwadi and Malad"
+UEI-IMD-FL-2014-0006,2014-07-14,LOC-04,Flood,Moderate,6.1,10980,5343.6,5,Heavy rains,[IMD] Sonitpur. i) About 10 villages affected.ii) Standing crops in 100 hectares damaged.iii) Due to beach embankment flash flood occurredin Gohpur Town causing extensive damage on19 Jul
+UEI-IMD-FL-2014-0016,2014-07-15,LOC-05,Landslide,Moderate,6.0,10800,5256.0,3,Heavy rains,"[IMD] Kangra, Kullu, Mandi and Sirmaur and Una (Himachal Pradesh). i) Damage to the crops reported. ii) Power generations shut down in Kullu. iii) Landslides reported at various places including Kumarhatti-Nahan NH"
+UEI-IMD-FL-2014-0045,2014-07-15,LOC-11,Flood,Moderate,6.4,11520,5606.4,1,Heavy rains,[IMD] Burhanpur and Vidisha. 7 boys died due to wall collapse in Daulatpur area and 9 others injured while other died in Vidisha
+UEI-IMD-FL-2014-0084,2014-07-15,LOC-01,Flood,High,7.3,13140,6394.8,45,Heavy rains,"[IMD] Kannur, Kasaragod, Kozhikode, Malappuram and Wayanad"
+UEI-EM-DAT-FL-2014-0002,2014-07-16,LOC-05,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,"[EM-DAT] Uttarakhand, Himachal Pradesh provinces"
+UEI-IMD-FL-2014-0059,2014-07-19,LOC-10,Flood,High,7.0,12600,6132.0,5,Heavy rain,"[IMD] Balasore, Bhadrak, Bargarh, Jajpur, Kalahandi, Keonjhar, Khurda, Mayurbhanj, Nuapada and Sundergarh. i) Damage to the crops in 11,000 ha. cropland reported. ii) Baitarani river breached its embankment. iii) Damage to many houses reported. iv)About 10,000 people were evacuat"
+UEI-IMD-FL-2014-0046,2014-07-20,LOC-11,Flood,High,7.1,12780,6219.6,5,Heavy rains,"[IMD] Betul, Harda, Hoshangabad, Indore, Khargone and Raisen. Damage to the standing crops reported. More than 1200 villages affected"
+UEI-DFO-FL-2014-0002,2014-07-20,LOC-10,Flood,Moderate,5.5,15000,5940.0,9,Monsoonal rain,[DFO]
+UEI-IMD-FL-2014-0013,2014-07-22,LOC-10,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains,[IMD] Bilaspur and Durg. About 250 villages affected badly
+UEI-IMD-FL-2014-0007,2014-07-23,LOC-04,Flood,High,7.2,12960,6307.2,7,Flood (Singra and Soansiri rivers),"[IMD] Cachar, Lakhimpur and Sonitpur. i) Extensive damage to the standing crops reported. ii) About 25,000 people of 1200 villages affected. iii) NH-52 beached at the two places"
+UEI-IMD-FL-2014-0017,2014-07-23,LOC-05,Landslide,Moderate,6.6,11880,5781.6,7,Heavy rains,"[IMD] Kangra, Kullu, Mandi and Shimla. i) Landslides reported at many places. ii) Damage to the crops and apple orchards reported"
+UEI-IMD-FL-2014-0052,2014-07-23,LOC-03,Flood,Moderate,6.1,10980,5343.6,5,Heavy rains,[IMD] Nagpur (Maharashtra). i) Many areas flooded. ii) An electric substation damaged
+UEI-IMD-FL-2014-0021,2014-07-24,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Jammu. i) Damage to the standing crops reported. ii) Many houses, shops and structures damaged"
+UEI-IMD-FL-2014-0060,2014-07-27,LOC-10,Flood,Moderate,6.3,11340,5518.8,3,Heavy rain,"[IMD] Bargarh, Balangir, Boudh, Kandhamal, Koraput and Nayagarh. i) Extensive damage to the crops reported. ii) Damage to many houses reported"
+UEI-IMD-FL-2014-0077,2014-07-27,LOC-05,Flood,Moderate,6.4,11520,5606.4,1,Heavy rain,[IMD] Pithoragarh. 6 persons died in a landslide in Pangla village
+UEI-IMD-FL-2014-0064,2014-07-29,LOC-12,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Bhilwara. One woman died in Mankadigaon
+UEI-IMD-FL-2014-0014,2014-07-30,LOC-10,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Jagadalpur. Normal life paralysed
+UEI-IMD-FL-2014-0022,2014-07-31,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Pulwama. A masjid, some houses and cow shed damaged in a village Gundbal"
+UEI-IMD-FL-2014-0031,2014-07-31,LOC-02,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Haveri and Uttara Kannada. One man and a girl died in house collapse in Ranebennur town and other swept away in canal in Mundagod Tehsil resp
+UEI-IMD-FL-2014-0053,2014-07-31,LOC-03,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Mumbai. One died due to landslide in Chembur
+UEI-IMD-FL-2014-0078,2014-07-31,LOC-05,Flood,Moderate,6.3,11340,5518.8,1,Heavy rain,[IMD] Tehri Garhwal. 5 persons died in a landslide in Navthana village
+UEI-IMD-FL-2014-0026,2014-08-03,LOC-02,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,[IMD] Belguam and Bijapur. Belguam : One woman died when a tree fell on her and other due to wall collapse. Bijapur: One person and a child died in Sindagi Tehsil due to wall collapse
+UEI-IMD-FL-2014-0068,2014-08-03,LOC-07,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Coimbatore Rural. One girl washed away
+UEI-EM-DAT-FL-2014-0003,2014-08-03,LOC-10,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,[EM-DAT] Orissa province
+UEI-IMD-FL-2014-0005,2014-08-07,LOC-04,Flood,Moderate,6.5,11700,5694.0,45,Heavy rains,[IMD] Dhemaji. i) Damage to standing crops reported. ii) About 900 people of 100 villages affected
+UEI-IMD-FL-2014-0056,2014-08-09,LOC-03,Flood,Moderate,6.5,11700,5694.0,31,Heavy rains,"[IMD] Chandrapur, Gadchiroli and Wardha. i) Armori village submerged. ii) Several linking roads cut off"
+UEI-DFO-FL-2014-0003,2014-08-09,LOC-11,Flood,High,7.3,13140,6394.8,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2014-0004,2014-08-09,LOC-08,Flood,High,7.0,12600,6132.0,6,Monsoonal rain,[DFO]
+UEI-DFO-FL-2014-0005,2014-08-09,LOC-14,Flood,Moderate,5.5,75000,19140.0,7,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2014-0007,2014-08-09,LOC-10,Flood,Moderate,6.0,10800,5256.0,7,Riverine flood,[EM-DAT] Odisha province
+UEI-IMD-FL-2014-0019,2014-08-13,LOC-05,Landslide,Moderate,6.7,12060,5869.2,2,Heavy rains,"[IMD] Hamirur and Mandi. i) Extensive damage to the maize and tomato crops reported. ii) Landslides reported at many places causing damages to the houses and blocking NH Shimla-Kangra, Chandigarh-Manali and Dharamshala-Hoshiarpur"
+UEI-IMD-FL-2014-0003,2014-08-14,LOC-14,Flood,Moderate,6.0,10800,5256.0,4,Heavy rains,[IMD] East Siang and Lohit. i) Extensive damage to standing crops reported. ii) A wooden bridge of Kadam river washed away disrupting communication along NH 52
+UEI-IMD-FL-2014-0010,2014-08-14,LOC-08,Flood,High,7.5,13500,6570.0,13,Flood (Gandaki and Kosi),"[IMD] Darbhanga, East Champaran, Madhubani, Muzaffarpur, Nalanda, Nawada, Saharsa, Supaul and West Champaran. i) Number of villages inundated. ii) About 4 lakh people badly affected. iii) Thousands of people shifted to the safer places. iv) Damage to many kachcha houses reported"
+UEI-IMD-FL-2014-0076,2014-08-14,LOC-11,Flood,High,8.2,20500,8446.0,13,"Flood (Ghagra, Rapti, Sarayu and Sharda)","[IMD] Most parts of Uttar Pradesh ( the worst affected districts Bahraich, Shravasti, Balrampur, Gonda, Barabanki, Lakhimpur Khiri, Sitapur, Faizabad, Basti, Sant Kabir Nagar, Azamgarh, Muzaffarnagar and Siddharth Nagar).. i) Extensive damage to the sugar cane and other crops rep"
+UEI-IMD-FL-2014-0008,2014-08-15,LOC-04,Flood,High,7.6,13680,6657.6,16,Flood (Brahmaputra and its tributories),"[IMD] Barpeta, Bongaigaon, Darrang, Dhemaji, Dhubri, Dibrugarh, Goalpara, Golaghat, Jorhat, Kamrup (Metro), Kokrajhar, Lakhimpur, Morigaon, Nagaon, Sibsagar and Sonitpur. i) Extensive damage to the crops about 73,772,03  ha. crop land affected. ii) About 16,26,304 population affe"
+UEI-EM-DAT-FL-2014-0006,2014-08-16,LOC-04,Flood,Moderate,6.2,11160,5431.2,16,Riverine flood,"[EM-DAT] Shravasti, Balrampur, Sitapur, Lakhimpur Kheri, Gonda, Bara Banki, Faizabad, Azamgarh districts (Uttar Pradesh province), Uttarakhand, Bihar, Assam provinces"
+UEI-IMD-FL-2014-0071,2014-08-22,LOC-07,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,[IMD] Erode. 2 persons died
+UEI-IMD-FL-2014-0086,2014-08-22,LOC-01,Flood,Moderate,6.3,11340,5518.8,2,Heavy rains,"[IMD] Kottayam, Pathanamthitta, Thiruvananthapuram  Wayanad"
+UEI-IMD-FL-2014-0033,2014-08-23,LOC-02,Flood,High,7.3,13140,6394.8,8,Heavy rains,"[IMD] Bidar, Bijapur, Chamarajanagar, Gadag, Gulbarga, Raichur, Tumkur and Yadgir.. 2 persons died, 6 persons swept away, 7 others died due to house collapse"
+UEI-IMD-FL-2014-0048,2014-09-03,LOC-03,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Sangli. One woman died due to wall collapse
+UEI-IMD-FL-2014-0024,2014-09-11,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains (Cloudburst),[IMD] Anantanag. Damage to the property worth lakhs of rupees reported
+UEI-IMD-FL-2014-0011,2014-09-14,LOC-08,Flood,High,7.4,13320,6482.4,6,Heavy rains,"[IMD] Banka, Begusarai, Bhagalpur, Gaya, Khagaria and Kishanganj. i) Damage to the crops reported. ii) Number of villages inundated. iii) Many people shifted to safer places. iv) Damage to many kachcha houses reported"
+UEI-EM-DAT-FL-2014-0004,2014-09-15,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,(Month-level historical date) [EM-DAT] Jammu and Kashmir provinces
+UEI-IMD-FL-2014-0009,2014-09-22,LOC-04,Flood,High,7.8,14040,6832.8,8,Flood (Brahmaputra and its tributories),"[IMD] Barpeta, Darrang, Dhemaji, Dhubri, Goalpara, Kamrup (Metro), Kokrajhar, Lakhimpur, Morigaon, Nagaon, Sonitpur and Udalguri.. i) Extensive damage to the crops about 1,60,128,34 ha. reported. ii) About 3,11,001 population affected. iii) More than 2,500 villages marooned"
+UEI-IMD-FL-2014-0057,2014-09-23,LOC-04,Landslide,High,7.7,13860,6745.2,7,Heavy rain,"[IMD] Districts of Garo hills. i) Landslides reported. ii) Many villages inundated affecting about 1 lakh people in the district. iii) Many houses washed away. iv)People shifted to safer places. v) NH-51, roads and many bridges damaged and washed away"
+UEI-IMD-FL-2014-0072,2014-09-23,LOC-07,Landslide,Moderate,6.0,10800,5256.0,1,Heavy rain,"[IMD] Dindigul, Erode and Virudhunagar. 12 houses damaged due to landslide in Kodaikanal"
+UEI-IMD-FL-2014-0036,2014-09-24,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Bellary. One man died due to house collapse in Kampli town
+UEI-DFO-FL-2014-0006,2014-09-24,LOC-04,Flood,High,7.5,30000,10200.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2014-0005,2014-09-24,LOC-04,Flood,Moderate,6.2,11160,5431.2,17,Riverine flood,"[EM-DAT] Tura village (West Garo Hills district, Meghalaya province), Goalpara, Kamrup districts (Assam province)"
+UEI-IMD-FL-2014-0088,2014-09-26,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Thiruvananthapuram. Damage to banana, tapioca, vegetable crops reported"
+UEI-IMD-FL-2014-0050,2014-10-06,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Ahmednagar. 2 persons died due to wall collapse
+UEI-IMD-FL-2014-0015,2014-10-13,LOC-10,Flood,Moderate,6.4,11520,5606.4,2,Heavy rains,"[IMD] Bastar, Durg, Mahasamund, Mungeli, Jagadalpur, Raipur and Surguja. i) Damage to several houses reported. ii) Trees/electric poles uprooted. iii) Normal life paralysed"
+UEI-IMD-FL-2014-0012,2014-10-14,LOC-08,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,"[IMD] Madhubani, Muzaffarpur, Sheohar and Sitamarhi. Damage to several houses reported"
+UEI-IMD-FL-2014-0025,2014-10-14,LOC-08,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,[IMD] Parts of Jharkhand. About 300 houses damaged. Many people shifted to safer places
+UEI-DFO-FL-2014-0008,2014-10-22,LOC-01,Flood,Moderate,5.5,9900,4818.0,5,Monsoonal rain,[DFO]
+UEI-IMD-FL-2014-0039,2014-10-25,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Bellary. One person swept away in a canal
+UEI-IMD-FL-2014-0074,2014-10-27,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,"[IMD] Nalgonda. Damage to the paddy, cotton crops reported"
+UEI-DFO-FL-2014-0007,2014-10-27,LOC-09,Cyclone,High,7.3,13140,6394.8,45,Tropical cyclone,[DFO]
+UEI-IMD-FL-2014-0040,2014-10-28,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Bengaluru Urban. One woman died due to house collapse
+UEI-IMD-FL-2014-0066,2014-11-08,LOC-12,Flood,Moderate,6.8,12240,5956.8,1,Heavy rain,"[IMD] Ajmer, Baran, Dausa, Jaipur and Tonk. 19 persons died due to house collapse and few others swept away"
+UEI-IMD-FL-2014-0079,2014-11-08,LOC-05,Flood,Moderate,6.3,11340,5518.8,1,Heavy rain,[IMD] Parts of Uttarakhand. 5 persons died
+UEI-IMD-FL-2015-0006,2015-01-06,LOC-04,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Barpeta, Dhemaji, Golpara. About 900 people of 135 villages affected"
+UEI-IMD-FL-2015-0017,2015-01-06,LOC-10,Flood,High,8.1,17500,7738.0,45,Heavy rains & Flash Floods (Shatrunjaya river),[IMD] Saurashtra & Kutch. i)Loss of Rs.1896.87 Crore reported.  ii) 40 lakh population affected. iii) Worst affected district was Amreli
+UEI-IMD-FL-2015-0076,2015-01-06,LOC-06,Flood,High,7.3,13140,6394.8,45,Heavy rains,"[IMD] Amritsar, Bhatinda, Barmala, Firozpur, Fazilka,  Jalandhar, Moga, Pathankot, Roopnagar, Sangrur, Sri Mukatsar Sahib, Taran-Taran. Damage to 70894 acres of crops of estimated value of Rs. 55 crore reported. ii) 31,754 populations affected. iii) Loss of estimated cost Rs.46,7"
+UEI-IMD-FL-2015-0081,2015-01-07,LOC-13,Landslide,Moderate,6.8,12240,5956.8,1,Heavy rains,[IMD] Parts of Sikkim. Landslide
+UEI-IMD-FL-2015-0104,2015-01-07,LOC-13,Flood,High,7.9,14220,6920.4,45,Heavy rains,"[IMD] Darjeeling, Kolkata. i) Damage to crops reported. ii) Damage to several houses reported. iii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply"
+UEI-IMD-FL-2015-0073,2015-01-08,LOC-10,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Keonjhar. One person died
+UEI-IMD-FL-2015-0079,2015-01-08,LOC-12,Flood,High,7.9,14220,6920.4,45,Heavy rains,"[IMD] Parts of Rajasthan. i) Damage to Wheat, Gram, Masur, Mustard etc, Rabbi crops & all types of vegetables reported. ii) Damage to several houses reported"
+UEI-IMD-FL-2015-0012,2015-01-09,LOC-04,Flood,High,7.7,13860,6745.2,45,Flood (Brahmaputra  and tributaries),"[IMD] Barpeta,Baksa,  Bongaigaon, Cachar, Darrang, Dhemaji, Dhubri, Dibrugarh, Golaghat, Goalpara Jorhat, Kamrup, Kamrup(M), Kokrajhar, Lakhimpur, Morigaon, Nagaon, Nalbari, Sivsagar, Sonitpur, and Tinsukia. i)17,67,159 population affected. ii) Extensive damage to 2080 villages f"
+UEI-IMD-FL-2015-0041,2015-01-10,LOC-02,Flood,Moderate,6.9,12420,6044.4,45,Heavy rains,"[IMD] Bagalkot, Belgaum, Bellary, Chitradurga, Davangere, Dharwad, Gulbarga, Tumkur. Damage to crops standing crops of Sugarcane, Tobacco & sowing grains of Jowar, Cotton, and Paddy crops reported. ii) Damage to several houses reported. iii)  A small bridge collapsed causing inun"
+UEI-IMD-FL-2015-0062,2015-01-11,LOC-01,Flood,Moderate,6.7,12060,5869.2,45,Heavy Rain,"[IMD] Ernakulam, Malappuram, Pathanamthitta, Thiruvananthapuram. i) Damage to Agricultural crops including Banana, Tapioca, Betelleaves, vegetables reported. ii) Several houses inundated & complete damage to 11 houses reported. iii) Many people shifted to safer places. iv) Damage"
+UEI-IMD-FL-2015-0096,2015-01-12,LOC-07,Flood,High,7.5,13500,6570.0,45,Heavy rains,[IMD] Most Parts of Tamil Nadu. i) Damage to crops reported. ii) Damage to many houses reported. iii) Several trees / electric poles uprooted causing disruption in vehicular traffic & power supply
+UEI-IMD-FL-2015-0102,2015-01-12,LOC-11,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,[IMD] South-west Uttar Pradesh. i) Damage to crops reported. ii) Damage to several houses reported
+UEI-DFO-FL-2015-0003,2015-02-06,LOC-14,Flood,High,7.0,12600,6132.0,45,Monsoonal rain,[DFO]
+UEI-IMD-FL-2015-0074,2015-02-08,LOC-10,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,"[IMD] Angul, Keonjhar. 5 persons drowned"
+UEI-IMD-FL-2015-0042,2015-02-11,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Chitradurga. 6 houses collapsed
+UEI-IMD-FL-2015-0106,2015-02-12,LOC-07,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Puducherry. 2 persons died
+UEI-IMD-FL-2015-0005,2015-02-19,LOC-04,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Parts of Assam. 2 persons died due to landslide
+UEI-IMD-FL-2015-0043,2015-03-03,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Alappuzha, Ernakulam, Kottayam, Malappuram, Thrissur,  Pathanamthitta. Damage to Paddy fields, vegetable plantations, thousands of Banana crops, Betel-leaves, Tapioca, Yam, Nutmeg Coconut trees, fruit crops etc. reported. ii) Roof of Co-operative bank building & a school bu"
+UEI-IMD-FL-2015-0018,2015-03-04,LOC-05,Flood,Moderate,6.5,11700,5694.0,31,Heavy rains,[IMD] Shimla. One woman died in Shimla due to landslide
+UEI-IMD-FL-2015-0050,2015-03-05,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Ernakulam, Idukki, Kannur, Palakkad, Thrissur, Thiruvananthapuram. i) Damage to more than 2500 Banana crops reported & severe loss to Nutmeg, Tapioca & vegetable reported. ii) Damage to more than 80 houses reported. iii) Damage to portion of a school building, portion of a "
+UEI-IMD-FL-2015-0015,2015-03-09,LOC-10,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,"[IMD] Mungeli. Several trees / electric poles uprooted causing disruption in telecommunication services, vehicular traffic & power supply"
+UEI-IMD-FL-2015-0044,2015-03-13,LOC-01,Flood,Moderate,5.7,10260,4993.2,4,Heavy rains,"[IMD] Alappuzha, Kottayam, Thrissur, Thiruvananthapuram. Damage to thousands of Banana crops, vegetable plantation & Coconut, Teak, Jackfruit, Nutmeg trees reported. ii) Damage to several houses reported. iii) Boat capsized causing damage to several fishing equipments. In Alappuz"
+UEI-IMD-FL-2015-0033,2015-03-14,LOC-02,Flood,Moderate,6.5,11700,5694.0,45,Heavy rains,"[IMD] Ballari, Dakshina Kannada, Gadag, Hassan, Uttar Kannada. i)Damage to standing crops & Mango, Banana trees reported. ii) Damage to 8 houses reported"
+UEI-IMD-FL-2015-0077,2015-03-14,LOC-12,Flood,Moderate,6.7,12060,5869.2,1,Heavy rains,"[IMD] 26 districts of Rajasthan. Extensive damage to Wheat, Gram, Masur, Mustard etc, Rabbi crops & all types of vegetables (near about 50 to 70%) for all districts reported. ii) Damage to 4964 houses reported"
+UEI-DFO-FL-2015-0001,2015-03-20,LOC-06,Flood,High,7.4,13320,6482.4,11,Heavy Rain,[DFO]
+UEI-EM-DAT-FL-2015-0001,2015-03-20,LOC-06,Flood,Moderate,6.2,11160,5431.2,11,Flash flood,"[EM-DAT] Chadoora village (72811 district, Jammu and Kashmir province)"
+UEI-IMD-FL-2015-0025,2015-03-21,LOC-06,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Pulwama. One person died & one injured due to house collapsed by landslide
+UEI-IMD-FL-2015-0045,2015-03-27,LOC-01,Flood,Moderate,5.7,10260,4993.2,4,Heavy rains,"[IMD] Alappuzha, Pathanamthitta. i) Damage to around 3500 Banana plantation uprooted. Damage to Tapioca, Bitter gaud crops & Cashew, Jackfruit, Peepal trees reported. ii) Damage to 3 acers of cultivation land & Gingily crops reported.  iii) Several road side trees uprooted causin"
+UEI-IMD-FL-2015-0026,2015-03-30,LOC-06,Flood,Moderate,6.8,12240,5956.8,1,Heavy rains,[IMD] Budgam. i) Damage to 18 houses reported.  ii) National highway remained closed
+UEI-IMD-FL-2015-0027,2015-04-04,LOC-06,Landslide,Moderate,6.9,12420,6044.4,1,Heavy rains,[IMD] Jammu & Kashmir. Massive Landslide
+UEI-IMD-FL-2015-0099,2015-04-04,LOC-11,Flood,Moderate,6.6,11880,5781.6,1,Heavy rains,"[IMD] Barabanki, Mainpuri, Sitapur. i) Damage to crops reported. ii) Damage to several houses reported"
+UEI-IMD-FL-2015-0036,2015-04-05,LOC-02,Flood,Moderate,6.7,12060,5869.2,45,Heavy rains,"[IMD] Raichur, Tumkur. Damage to Paddy crops resulting loss of lakhs of rupees reported"
+UEI-DFO-FL-2015-0007,2015-04-12,LOC-07,Cyclone,Critical,9.8,400000,92704.0,45,Tropical cyclone,[DFO]
+UEI-IMD-FL-2015-0047,2015-04-16,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Ernakulam, Idukki, Kollam, Kozhikode,  Malappuram,  Pathanamthitta, Thiruvananthapuram,Wayanad. i) Damage to more than 12,000 Banana plantation, more than 350 acres of vegetable cultivation & Teak, Rubber trees reported. ii) Damage to several houses reported.  iii) Approx R"
+UEI-IMD-FL-2015-0048,2015-04-19,LOC-01,Flood,Moderate,6.2,11160,5431.2,6,Heavy rains,"[IMD] Alappuzha, Idukki, Kasaragod, Kannur, Malappuram,  Palakkad, Pathanamthitta,  Thiruvananthapuram. Alappuzha: i) Vegetable crops e.g. Beans, Pumkin, Cucumber submerged. ii) Alappuzha ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ Kottayam Pathanamthitta road traffic disrupted iii) "
+UEI-IMD-FL-2015-0084,2015-04-21,LOC-07,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Thiruvarur. One person died & one injured due to wall collapse
+UEI-IMD-FL-2015-0035,2015-04-22,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,"[IMD] Bangalore Urban, Shimoga,  Tumkur. i) Damage to Banana, Coconut, Mango, Jackfruit trees reported. ii) Damage to several houses reported. iii) Damage worth lakhs rupees reported.  iv) Many trees / electric poles uprooted"
+UEI-IMD-FL-2015-0085,2015-04-25,LOC-07,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains,[IMD] Vellore. 3 persons died
+UEI-IMD-FL-2015-0049,2015-04-26,LOC-01,Flood,Moderate,5.7,10260,4993.2,4,Heavy rains,"[IMD] Alappuzha, Ernakulam, Kannur, Kottayam, Malappuram, Pathanamthitta Thiruvananthapuram,Wayanad. Alappuzha : i) More than 200 fishermen families affected. ii) Damage to 7 boats, nets, engine & fishing equipments in NeerkunamPounnapra coastal area reported. iii) Around 15 lakh"
+UEI-IMD-FL-2015-0082,2015-05-07,LOC-13,Landslide,High,7.2,12960,6307.2,1,Heavy rains,[IMD] Parts of Sikkim. Massive landslide
+UEI-IMD-FL-2015-0058,2015-05-09,LOC-01,Flood,Moderate,6.2,11160,5431.2,31,Heavy Rain,"[IMD] Pathanamthitta, Thiruvananthapuram. Pathanamthitta : Loss of worth Rs.3 lakhs reported as compound wall of a house collapsed. Thiruvananthapuram : i) Damage to Agricultural crops including Rubber plantation, Banana, Tapioca worth crores reported. ii) Damage to several shops"
+UEI-IMD-FL-2015-0052,2015-05-14,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Ernakulam, Idukkai, Kannur, Kasaragod, Kollam, Kozhikode, Mallapuram, Palakkad, Thrissur, Wayanad. i) Damage to Agriculture crops Banana, Rubber crops & 500 acres of Paddy fields reported. ii) Damage to several houses reported. iii) Water logging in low lying areas. iv) Los"
+UEI-IMD-FL-2015-0086,2015-05-14,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Coimbatore and Pudukkottai. 3 persons died due to house collapse
+UEI-IMD-FL-2015-0053,2015-05-15,LOC-01,Flood,High,7.0,12600,6132.0,13,Heavy rains,"[IMD] Kasaragod, Kollam, Thiruvananthapuram. Kasaragod: Worth rupees One lakh damage reported. Kollam: i) Extensive damage to Agricultural crops mainly Banana, Tapioca crops reported. ii) 6 houses inundated. iii) Low-lying areas, fields & NeduvathurPalmootti canal flooded. iv) Da"
+UEI-IMD-FL-2015-0087,2015-05-17,LOC-07,Flood,Moderate,6.7,12060,5869.2,2,Heavy rains,"[IMD] Thiruvallur, Virudhnagar. 8 persons died & 3 children washed away"
+UEI-DFO-FL-2015-0002,2015-05-17,LOC-07,Flood,Moderate,5.6,10080,4905.6,4,Torrential rain,[DFO]
+UEI-EM-DAT-FL-2015-0002,2015-05-17,LOC-07,Flood,Moderate,5.7,10260,4993.2,4,Flash flood,"[EM-DAT] Bhadrairuppu village (Virudhunagar district, Tamil Nadu province)"
+UEI-IMD-FL-2015-0037,2015-05-27,LOC-02,Flood,Moderate,6.0,10800,5256.0,4,Heavy rains,"[IMD] Bangalore Rular, Bangalore Urban, Chitradurga, Hassan. Damage to more than 3000 Banana plants, Onion crop in 40 acre land, Coconut trees, pomegranate, Betel nuts reported. ii) Damage to Rose garden causing loss of lakhs of rupees reported. iii) Damage to many houses reporte"
+UEI-IMD-FL-2015-0046,2015-06-04,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Alappuzha, Ernakulam, Palakkad, Idukki, Kollam. Damage to 250 acres of Paddy crops, 500 Banana plantation, vegetables & Gingili crops reported.  ii) Damage to worth Rs.30,000/- reported. iii) Several trees / electric poles uprooted causing disruption in vehicular traffic & "
+UEI-IMD-FL-2015-0098,2015-06-04,LOC-09,Flood,High,7.0,12600,6132.0,45,Heavy rains,"[IMD] Adilabad, Karimnagar, Khammam, Mahbubnagar, Medak, Nalgonda, Nizamabad, Rangareddy and Waranga. i) Damage to 40131.88 hectares of Agricultual crops & 35175.2 hectares of Horticulture crops reported. ii) Damage to about 286 houses reported"
+UEI-IMD-FL-2015-0028,2015-06-07,LOC-06,Flood,Moderate,5.8,10440,5080.8,1,Cloud Burst,[IMD] Pulwama. One woman died
+UEI-IMD-FL-2015-0071,2015-06-08,LOC-03,Flood,High,7.2,12960,6307.2,45,Heavy rains,"[IMD] Akola, Amravati, Chandrapur, Nagpur, Wardha. i) Wide spread damage to crops reported.  ii) Damage to many houses reported. iii) Thousands of people affected. iv) Water logging in at most places including Railway Station, Bus stand & over bridge.  v) Several trees/electric p"
+UEI-IMD-FL-2015-0054,2015-06-16,LOC-01,Flood,Moderate,6.5,11700,5694.0,45,Heavy rains,"[IMD] Alappuzha, Kannur, Kollam, Thrissur, Thiruvananthapuram. Alappuzha : i) Damage to two acres of Banana crops reported. ii) Damage to 10 houses reported. iii) 26 families of 90 persons shifted to relief camps. iv) Water supply disrupted in beach areas. Kannur : District offic"
+UEI-IMD-FL-2015-0066,2015-06-16,LOC-03,Flood,High,7.5,13500,6570.0,21,Heavy rains,"[IMD] Aurangabad, Beed, Hingoli., Jalna, Latur, Nanded, Osmanabad, Parbhani. i) Roofs of houses blown away. ii) Several trees / electric poles uprooted causing disruption in vehicular traffic & power supply"
+UEI-IMD-FL-2015-0007,2015-06-17,LOC-04,Flood,Moderate,6.8,12240,5956.8,45,Flood(Brahmaputra and tributaries),"[IMD] Baksa, Barpeta, Darrang, Dhemaji,Dibrugarh, Goalpara Jorhat,Kamrup, Kamrup (M), Lakhimpur,Morigaon, Nagaon, Nalbari,Sivsagar, Sonitpur, and Tinsukia. 3 persons died in Sonitpur & Baksa"
+UEI-IMD-FL-2015-0072,2015-06-17,LOC-04,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,[IMD] Parts of Meghalaya. 5 persons died
+UEI-IMD-FL-2015-0088,2015-06-17,LOC-07,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Chennai. One person died due to wall collapse
+UEI-IMD-FL-2015-0055,2015-06-19,LOC-01,Flood,Moderate,6.2,11160,5431.2,10,Heavy rains,"[IMD] Alappuzha, Ernakulam, Idukki, Kasaragod, Kottayam, Kozhokode, Palakkad, Pathanamthitta, Thrissur, Thiruvananthapuram, Wayanad"
+UEI-EM-DAT-FL-2015-0003,2015-06-19,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Riverine flood,"[EM-DAT] Amreli, Rajkot, Surat districts (Gujarat province), Maharashtra province"
+UEI-IMD-FL-2015-0001,2015-06-20,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] East Godavari, Srikakulam, Visakhapatnam and West Godavari. i) Damage to 2000 hectares of crops reported. ii) Inundation of low lying areas"
+UEI-IMD-FL-2015-0008,2015-06-20,LOC-04,Flood,Moderate,6.0,10800,5256.0,4,Flood (Brahmaputra  and tributaries),"[IMD] Barpeta, Dhemaji, Lakhimpur, Morigaon and Tinsukia.. i)About 27248 people of 72 villages affected.  ii) The crops about 1582 hectares of crop land affected"
+UEI-IMD-FL-2015-0019,2015-06-20,LOC-05,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains (Cloud Burst),[IMD] Chamba. i) Damage to crops due to flash floods & cloud burst reported. ii) Damage to 6 houses reported. iii) Damage to 2 power projects reported
+UEI-IMD-FL-2015-0038,2015-06-20,LOC-02,Flood,Moderate,6.8,12240,5956.8,5,Heavy rains & Flood,"[IMD] Chickmangalur, Dakshina Kannada, Hassan,  Kodagu, Shimoga. i) Damage to Betel nut crops reported. ii) Damage to many houses reported.  iii) About 400 electric poles uprooted causing disruption in power supply for a week"
+UEI-IMD-FL-2015-0089,2015-06-21,LOC-07,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Niligiris. One person died
+UEI-IMD-FL-2015-0067,2015-06-23,LOC-03,Flood,Moderate,6.4,11520,5606.4,1,Heavy rains,[IMD] a) Pune b) Nagpur. i) Several areas inundated. ii) Normal life paralyzed
+UEI-EM-DAT-FL-2015-0004,2015-06-23,LOC-13,Flood,Moderate,6.0,10800,5256.0,7,Riverine flood,"[EM-DAT] Mirik, Kalimpong, Darjeeling villages (Darjiling district, West Bengal province),"
+UEI-DFO-FL-2015-0004,2015-06-24,LOC-03,Flood,High,7.7,20250,8151.0,5,Monsoonal rain,[DFO]
+UEI-IMD-FL-2015-0034,2015-07-04,LOC-02,Flood,Moderate,6.9,12420,6044.4,45,Heavy rains,"[IMD] Ballari,  Bidar, Hassan, Kodagu, Raichur. i) Damage to Paddy crops, thousands of Banana plants, hundreds of Coconut trees & Rice bags reported ii) Damage to many houses reported. iii)  Damage to about 250 Tin-sheds reported. iv)  Many trees/electric poles uprooted"
+UEI-IMD-FL-2015-0051,2015-07-05,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,"[IMD] Kottayam, Palakkad, Thrissur. Kottayam : i) Damage to Agriculture crops reported. ii) Transformer collapsed. iii) Damage to few houses reported. iv) Damage worth Rs. 4 lakhs reported by KSEB (Kerala State Electricity Board) authorities. Palakkad & Thrissur: i) Damage to mor"
+UEI-EM-DAT-FL-2015-0006,2015-07-07,LOC-05,Flood,Moderate,5.9,10620,5168.4,6,Riverine flood,"[EM-DAT] Rajasthan, Uttar Pradesh, Jammu and Kashmir, Arunachal Pradesh, Uttarakhand, Punjab, Haryana, Himachal Pradesh provinces"
+UEI-IMD-FL-2015-0009,2015-07-14,LOC-04,Flood,Moderate,6.4,11520,5606.4,3,Flood (Brahmaputra  and tributaries),"[IMD] Parts of Assam. i) 2,89,788 population affected. ii) Extensive damage to 174 villages reported. iii) Damage to cropland of area 18060 hectares reported"
+UEI-EM-DAT-FL-2015-0009,2015-07-14,LOC-04,Flood,Moderate,5.6,10080,4905.6,2,Monsoonal heavy rainfall,"[EM-DAT] Sonitpur, Lakhimpur, Kokrajhar, Dhemaji districts (Assam province), Arunachal Pradesh province"
+UEI-DFO-FL-2015-0005,2015-07-15,LOC-11,Flood,Critical,9.8,300000,70704.0,35,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2015-0005,2015-07-15,LOC-11,Flood,Moderate,6.2,11160,5431.2,35,Riverine flood,"[EM-DAT] Kachchh, Patan, Banas Kantha districts (Gujarat province), Malda, Jalpaiguri districts (West Bengal province), Jorhat, Dhemaji, Lakhimpur, Dhuburi, Darrang, Goalpara, Karbi Anglong, Marigaon districts (Assam province), Manipur, Orissa, Rajasthan, Madhya Pradesh provinces"
+UEI-IMD-FL-2015-0021,2015-07-16,LOC-05,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains (Cloud Burst),"[IMD] Hamirpur, Kangra, Shimla Sirmaur and Solan. i)Damage to crops reported. ii) 2 trucks loaded with material washed away in Solan Dist. iii) Bridge collapsed at Sadhupul Khud in Solan Dist"
+UEI-IMD-FL-2015-0029,2015-07-16,LOC-06,Flood,High,7.3,13140,6394.8,45,Heavy rains,"[IMD] Anantnag, Ganderbal. i) Several villages washed away. ii) Damage to about 50 houses reported. iii) Extensive damage to Government owned Trout Fish Hatcheries reported"
+UEI-IMD-FL-2015-0090,2015-07-17,LOC-07,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Chennai. One person died due to wall collapse
+UEI-IMD-FL-2015-0056,2015-07-18,LOC-01,Flood,Moderate,5.6,10080,4905.6,2,Heavy Rain,[IMD] Kannur. i) Damage to 465 hectares of land & Rs. 3.76 crore of crops reported. ii) Damage to 8 houses fully & 416 houses partially reported. Property loss of Rs.97.92 lakh reported
+UEI-IMD-FL-2015-0064,2015-07-19,LOC-11,Flood,Moderate,6.8,12240,5956.8,2,Heavy rains & Floods in Kshipra river,"[IMD] Betul, Burhanpur, Harda, Indore, Khandwa Sehore, Ujjain, Vidisha. i) About 6300 people affected. ii) Railway, Bus, electricity & telephone services disrupted"
+UEI-IMD-FL-2015-0039,2015-07-20,LOC-02,Flood,High,7.3,13140,6394.8,45,Heavy rains,"[IMD] Bellary ,Dakshina Kannada, Udupi. 10 persons died"
+UEI-IMD-FL-2015-0068,2015-07-20,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Pune. 2 persons died & 3 other injured due to landslide on car on Pune Express way
+UEI-IMD-FL-2015-0105,2015-07-20,LOC-13,Flood,Moderate,6.5,11700,5694.0,4,Heavy rains,"[IMD] South 24 Paraganas, South Dinajpur. i) Damage to crops reported. ii) Damage to several houses reported"
+UEI-IMD-FL-2015-0078,2015-07-22,LOC-12,Flood,High,7.5,13500,6570.0,9,Heavy rains,"[IMD] Ajmer, Barmer, Bhilwara, Bikaner, Dholpur, Jalore, Jhalawar, Nagaur, Pali, Sirohi. Damage to 50 house in manohar Thana Tehsil of Jhalwar district reported"
+UEI-IMD-FL-2015-0014,2015-07-24,LOC-08,Flood,Moderate,6.0,10800,5256.0,1,Heavy Rains,"[IMD] Parts of Bihar. Several trees / electric poles uprooted causing disruption in telecommunication services, vehicular traffic & power supply"
+UEI-IMD-FL-2015-0030,2015-07-24,LOC-06,Flood,Moderate,6.1,10980,5343.6,1,Cloud Burst,[IMD] Jammu. Damage to several houses reported
+UEI-IMD-FL-2015-0031,2015-07-25,LOC-06,Flood,Moderate,6.6,11880,5781.6,6,Heavy Rain & Flash Flood,"[IMD] Badgam, Ganderbal, Kishtwar, Ramban. i) Damage to Agricultural land reported. ii) Damage to several Govt. buildings & residential houses reported"
+UEI-IMD-FL-2015-0022,2015-07-26,LOC-05,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains,[IMD] Shimla. 3   persons   including  2   children  died   due  to  landslide
+UEI-IMD-FL-2015-0103,2015-07-26,LOC-05,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains,[IMD] Parts of Uttarakhand. One person died
+UEI-IMD-FL-2015-0069,2015-07-28,LOC-03,Flood,Moderate,6.2,11160,5431.2,1,Heavy rains,[IMD] Mumbai. 4 persons died at Vakola Santacruz
+UEI-IMD-FL-2015-0070,2015-07-29,LOC-03,Flood,Moderate,6.5,11700,5694.0,1,Heavy rains,"[IMD] Mumbai, Mumbai Suburban, Thane. 9 persons died & 10 injured"
+UEI-IMD-FL-2015-0023,2015-08-08,LOC-05,Landslide,Moderate,6.9,12420,6044.4,45,Heavy rains (Flood in Swan river),"[IMD] Bilaspur, Chamba, Hamirpur, Kangra,  Mandi, Shimla, Sirmaur, Una. i) Damage to vegetables & Maize   crops reported. ii) A bus stand at Dharampur, Dist. Mandi inundated. iii) Several vehicles washed away in flashflood. iv) 100 shops submerged. v) Several roads including Theo"
+UEI-IMD-FL-2015-0060,2015-08-10,LOC-01,Flood,Moderate,6.2,11160,5431.2,31,Heavy Rain,"[IMD] Thiruvananthapuram. i) Damage to Agricultural crops including Rubber, Coconut trees reported. ii) Damage to more than 150 houses reported"
+UEI-IMD-FL-2015-0063,2015-08-12,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Heavy Rain,"[IMD] Alappuzha, Thiruvananthapuram. i) Damage to more than 2000 acres of Paddy cultivation and agricultural crops including Rubber, Banana, Tapioca, Yam, vegetables reported. ii) Low lying areas flooded. iii) Tones of the seeds washed away. iv) Several trees/electric poles uproo"
+UEI-IMD-FL-2015-0097,2015-08-12,LOC-07,Flood,High,7.7,13860,6745.2,45,Heavy rains,"[IMD] Most Parts of Tamil Nadu. i) Extensive damage to 25 hectares of Paddy crops reported. ii) 20,000 hectares of Cotton plants submerged. iii) Damage to 5631 huts fully & 331 huts partially reported. iv) Damage to around 25 lakh vehicles reported"
+UEI-IMD-FL-2015-0065,2015-08-13,LOC-11,Flood,Moderate,5.8,10440,5080.8,1,Flood,[IMD] Betul. One woman swept away
+UEI-DFO-FL-2015-0006,2015-08-13,LOC-14,Flood,Moderate,5.5,18000,6600.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2015-0007,2015-08-13,LOC-14,Flood,Moderate,5.9,10620,5168.4,6,Monsoonal heavy rainfall,[EM-DAT] Assam province
+UEI-IMD-FL-2015-0080,2015-08-16,LOC-12,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Pali. 2 persons died
+UEI-IMD-FL-2015-0010,2015-08-19,LOC-04,Flood,Moderate,6.7,12060,5869.2,4,Flood (Brahmaputra  and tributaries),"[IMD] Barpeta, Bongaigaon, Chirang, Darrang, Dhemaji, Dhubri, Dibrugarh, Golaghat, Goalpara Jorhat, Kamrup, Kokrajhar, Lakhimpur, Morigaon, Nagaon, Nalbari, Sivsagar, Sonitpur, and Tinsukia. i) 5,76,537 population affected. ii) Extensive damage to 1200 villages reported. iii) Dam"
+UEI-IMD-FL-2015-0024,2015-08-19,LOC-05,Landslide,Moderate,6.6,11880,5781.6,1,Heavy rains,[IMD] Kullu. Landslide
+UEI-IMD-FL-2015-0011,2015-08-25,LOC-04,Flood,Moderate,6.8,12240,5956.8,6,Flood (Brahmaputra  and tributaries),"[IMD] Barpeta, Baksa, Darrang, Dhemaji, Dhubri, Dibrugarh, Golaghat, Goalpara Jorhat, Kamrup, Kokrajhar, Lakhimpur, Morigaon, Nagaon, Nalbari, Sivsagar, Sonitpur, and Tinsukia. i) 7,35,829 population affected. ii) Extensive damage to 1597 villages reported. iii) Damage to croplan"
+UEI-EM-DAT-FL-2015-0008,2015-08-28,LOC-04,Flood,Moderate,5.6,10080,4905.6,2,Monsoonal heavy rainfall,"[EM-DAT] Dhemaji, Kokrajhar, Bongaigaon, Sonitpur, Barpeta, Goalpara, Marigaon, Cachar, Lakhimpur, Jorhat, Tinsukia, Darrang, Nalbari, Kamrup, Dibrugarh, Sibsagar districts (Assam province)"
+UEI-IMD-FL-2015-0091,2015-09-11,LOC-07,Flood,Moderate,6.7,12060,5869.2,1,Heavy rains,[IMD] Most Parts of Tamil Nadu. i) 2000 acres of Paddy fields submerged ii) Damage to 900 acres of Banana crops reported. iii) Power generation stopped as the mines flooded in Cuddalore Dist. iv) Damage to 45 thatched houses reported
+UEI-IMD-FL-2015-0075,2015-09-14,LOC-10,Flood,Moderate,6.3,11340,5518.8,2,Heavy rains & Flood,"[IMD] Koraput, Nabarangpur , Kalahandi, Kandhamal, Malkangiri. 4 persons died"
+UEI-IMD-FL-2015-0016,2015-09-18,LOC-10,Flood,Moderate,6.2,11160,5431.2,4,Heavy rains,"[IMD] Bastar, Mahasamund Raipur, Rajnandgaon. Several trees / electric poles uprooted causing disruption in telecommunication services, vehicular traffic & power supply"
+UEI-IMD-FL-2015-0013,2015-09-23,LOC-04,Flood,Moderate,5.6,10080,4905.6,2,Heavy rains,"[IMD] Dhemaji, Goalpara Kamrup and Lakhimpur. i) 23,497 population affected. ii) Extensive damage to 48 villages reported. iii) Damage to cropland of area 2383 hectares reported"
+UEI-IMD-FL-2015-0032,2015-09-23,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rain & Flash Flood,"[IMD] Anantnag, Kulgam. i) Damage to Orchards and standing crops reported. ii) Damage to a dozen houses, two school buildings and several cowsheds reported"
+UEI-IMD-FL-2015-0059,2015-09-27,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rain,"[IMD] Kannur, Wayanad. i) Damage to 3.5 acres of Paddy crops reported. ii) Loss worth lakhs of rupees reported as 2 acres of land damaged. iii) Many roads washed away"
+UEI-IMD-FL-2015-0040,2015-09-29,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,[IMD] Uttara Kannada. Damage to 200 acres of Sugarcane & 70 acres of Banana plantation reported
+UEI-IMD-FL-2015-0004,2015-10-06,LOC-14,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] Parts of Arunachal Pradesh. 2 persons died
+UEI-IMD-FL-2015-0020,2015-10-07,LOC-05,Landslide,Moderate,6.2,11160,5431.2,31,Heavy rains,"[IMD] Hamirpur, Kangra, Kullu, Mandi, Shimla and  Sirmaur. i)Power projects shut down in Shimla & Kullu Dist. ii) Air India flights cancled at Gaggal Airport. iii) Roads blocked due to landslides. iv) The Bora Bhangal valley of Kangra Dist. cut off as Hanny bridge collapsed due t"
+UEI-IMD-FL-2015-0101,2015-10-28,LOC-11,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,[IMD] West U.P. i) Damage to crops reported. ii) Damage to few houses reported
+UEI-IMD-FL-2015-0061,2015-10-30,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rain,[IMD] Thiruvananthapuram. i) Extensive damage to Agricultural crops reported. ii) About 150 houses inundated. iii) Low lying areas flooded. iv) Several trees / electric poles uprooted causing disruption in vehicular traffic & power supply
+UEI-IMD-FL-2015-0100,2015-11-07,LOC-11,Flood,High,7.4,13320,6482.4,30,Heavy rains,"[IMD] Bareilly, Budaun, Bulandshahar, Etah, Etawah, Farrukhabad, Hamirpur, Sitapur, Shahjahanpur, Unnao (U.P. i) Damage to crops reported. ii) Damage to many houses reported"
+UEI-EM-DAT-FL-2015-0010,2015-11-08,LOC-07,Flood,Moderate,6.2,11160,5431.2,26,Monsoonal heavy rainfall,"[EM-DAT] Chittoor, Cuddapah, Prakasam, Nellore districts (Andhra Pradesh province), Chennai, Cuddalore, Nagapattinam, Kancheepuram, Thiruvallur, Villupuram districts (Tamil Nadu province), Puducherry province"
+UEI-IMD-FL-2015-0092,2015-11-11,LOC-07,Flood,High,7.0,12600,6132.0,2,Heavy rains,"[IMD] Chennai, Cuddalore, Dharampuri, Erode, Niligiris, Thiruvallur, Toothukudi, Villupuram. i) Damage to more than 28 houses reported. ii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supp"
+UEI-IMD-FL-2015-0002,2015-11-15,LOC-09,Flood,High,8.1,22000,8728.0,8,Heavy rains,"[IMD] Anantapur, Chittoor, East Godavari, Krishna, Nellore, Prakasam, West Godavari, YSR Kadapa. i) Extensive damage to Agricultural crops (more than 33% area i.e. 2.18 lakh hectares reported. ii) Rs.786.68/- estimated loss. iii) Damage to 32743 houses reported. iv) 5,673 familie"
+UEI-IMD-FL-2015-0093,2015-11-18,LOC-07,Flood,High,7.5,13500,6570.0,4,Heavy rains,"[IMD] Chennai, Cuddalore, Kanchipuram, Kanyakumari, Krishnagiri, Nagapattinam, Pudukottai, Tiruneveli, Tiruvannamalai, Thiruvarur, Toothukudi, Villupuram. i) 2000 hectares of Paddy crops submerged. ii) Damage to several houses reported. iii) Several trees / electric poles uproote"
+UEI-IMD-FL-2015-0094,2015-11-23,LOC-07,Flood,High,7.2,12960,6307.2,1,Heavy rains,[IMD] Most Parts of Tamil Nadu. i) Damage to 300 houses reported. ii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply
+UEI-IMD-FL-2015-0095,2015-11-28,LOC-07,Flood,High,7.1,12780,6219.6,2,Heavy rains & Floods (Adyar river),"[IMD] Chennai, Villupuram. i) Extensive damage to 2800 hectares of Paddy field reported. ii) Damage to several houses reported. iii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply"
+UEI-IMD-FL-2015-0083,2015-12-04,LOC-07,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Virudhnagar. Damage to 30,000 tons of Mangoes reported"
+UEI-IMD-FL-2015-0057,2015-12-08,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rain,[IMD] Kannur. i) Complete damage to one house reported. ii) 2 lakhs rupees worth damage reported
+UEI-IMD-FL-2015-0003,2015-12-22,LOC-09,Landslide,Moderate,6.2,11160,5431.2,1,Heavy rains,[IMD] Vishakhapatnam. Landslips
+UEI-DFO-FL-2016-0001,2016-01-05,LOC-14,Flood,High,7.2,12960,6307.2,45,Heavy Rain,[DFO]
+UEI-IMD-FL-2016-0038,2016-01-06,LOC-03,Flood,High,8.2,20250,8391.0,45,Heavy rains & floods,"[IMD] Ahmedabad, Amreli, Bharuch, Bhavnagar, Batod, Chhota Udaiur, Devbhoomi Dwarka, Dohad, Gandhinagar, Gir Somanath,  Jamnagar, Junagadh, Kutch, Mehsana, Morbi, Navsari, Panchmahal, Patan, Rajkot, Sabarkantha, Sundarnagar, Tapi, The Dangs, Vadodara, Valsad. i) 12,121 population"
+UEI-IMD-FL-2016-0006,2016-01-07,LOC-14,Landslide,Moderate,6.6,11880,5781.6,1,Massive landslide,[IMD] West Kameng. Damage to 4 houses completely & 9 buildings partially reported
+UEI-IMD-FL-2016-0095,2016-01-07,LOC-03,Flood,High,7.3,13140,6394.8,45,Heavy rain,"[IMD] Ahmednagar, Dhule, Jalgaon, Mumbai, Nandurbar, Nashik, Pune. 11 person died"
+UEI-IMD-FL-2016-0122,2016-01-07,LOC-11,Flood,High,7.7,13860,6745.2,45,Heavy rain,"[IMD] Parts of U.P.. Damage to Mango, Maize crops reported"
+UEI-IMD-FL-2016-0019,2016-01-08,LOC-04,Flood,Moderate,6.8,12240,5956.8,45,Flood  ( Brahmaputra and tributaries,"[IMD] Barpeta, Bongaigaon, Chirang, Darrang, Dhemaji, Dhubri, Dibrugarh, Golaghat, Goalpara, Jorhat, Kabri Analong, Kamrup (M), Kokrajhar, Lakhimpur, Marigaon, Nagaon, Nalbari, Sivsagar, Sonitpur, South Kamrup, Tinsukia. i) Cropland of area 1,00,651.71 hectares affected. ii) 11,0"
+UEI-IMD-FL-2016-0044,2016-01-08,LOC-05,Flood,Moderate,6.5,11700,5694.0,31,Heavy rains,"[IMD] Chamba, Hamirpur, Kangra, Kullu, Mandi, Shimla Sirmaur, Una. i) Extensive damage to crops reported. ii) Damage to shops, houses & buildings reported. iii) Damage to bridges reported. iv) Damage to railway track reported"
+UEI-IMD-FL-2016-0101,2016-01-08,LOC-03,Flood,Moderate,6.5,11700,5694.0,1,Heavy rain,[IMD] Thane. i) Dilapidated building collapsed. ii) Water logging in low lying areas reported
+UEI-DFO-FL-2016-0004,2016-01-08,LOC-03,Flood,High,7.2,12960,6307.2,45,Monsoonal rain,[DFO]
+UEI-IMD-FL-2016-0003,2016-01-09,LOC-09,Flood,High,7.6,13680,6657.6,45,Heavy rains & floods,"[IMD] Guntur, Kurnool, Visakhapatnam, Vizianagaram. i) Damage to 49,035 hectares of crops reported. ii) Damage to 16807 houses, 17 school buildings & 48 Panchayat Raj buildings  reported. iii) Damage to 46 boats reported. iv) Damage to roads reported. v) Several trees/electric po"
+UEI-IMD-FL-2016-0021,2016-01-09,LOC-04,Flood,Moderate,6.2,11160,5431.2,45,Flood  ( Brahmaputra and tributaries,"[IMD] Dhemaji, Lakhimpur and Udalguri. i)Cropland of area 1,382.53 hectares affected. ii) 24,540 population from 32 villages affected"
+UEI-IMD-FL-2016-0030,2016-01-09,LOC-08,Flood,High,7.3,13140,6394.8,31,Floods in Ganga & tributeries,"[IMD] Begusari, Bhojpur, Samastipur, Khagaria, Vaishali. i) 37.70 lakh people affected in different parts of the state. ii) 2029 villages innundated"
+UEI-IMD-FL-2016-0119,2016-01-09,LOC-09,Flood,High,8.0,14400,7008.0,45,Heavy rain,"[IMD] Hyderbad, Kamareddy, Karimnagar, Mahbubnagar, Medak, Medchal, Nalgonda,  Nizamabad, Sangareddy, Vikarabad, Warrangal, Yadadri. i) Damage to 2.60 lakh hectares of crops reported. ii) Damage to 37991 houses  reported. iii) Damage to 644 boats & 1493 nets reported. iv) Damage "
+UEI-IMD-FL-2016-0117,2016-02-03,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,"[IMD] Karimnagar, Khammam, Nizamabad, Waranga. Damage to 2585 hectares of Maize crops, 254 hectares of Banana crops & 350 Hectares of Chilli crops reported"
+UEI-IMD-FL-2016-0032,2016-02-06,LOC-10,Flood,Moderate,6.2,11160,5431.2,29,Heavy rain,[IMD] Bastar. Pandal of Kisan Mela collapsed in Jagdalpur tehsil
+UEI-IMD-FL-2016-0082,2016-02-07,LOC-01,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rain,[IMD] Wanayad. i) Damage to 69 hectares agriculture crops reported due to which 444 farmers affected. ii) 22 houses fully & 65 partially damaged.   iii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply
+UEI-IMD-FL-2016-0034,2016-02-08,LOC-10,Flood,Moderate,5.8,10440,5080.8,1,Heavy rains & Flood in Sheonath river,"[IMD] Kanker, Rajnandgaon. 4 van with goods washed away in Rajnandgaon Dist"
+UEI-IMD-FL-2016-0089,2016-02-08,LOC-11,Flood,Moderate,6.2,11160,5431.2,1,Heavy rains,[IMD] Vidisha. 4 persons died
+UEI-IMD-FL-2016-0102,2016-02-08,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Flood in Godavari,[IMD] Nashik. 5 persons drowned
+UEI-IMD-FL-2016-0105,2016-02-10,LOC-03,Flood,High,7.0,12600,6132.0,45,Heavy rain & Flash Flood,"[IMD] Beed, Latur, Osmanabad, Nanded in Marathwada region. About 50% of the Kharif crops viz. Soya bean, Cotton, tur and Jowar were damaged. Soya bean, which is one of the major crops of Marathwada, suffered a damage of about Rs.2500 crores over an area of about 15 lakh hectares"
+UEI-IMD-FL-2016-0014,2016-03-07,LOC-04,Flood,Moderate,6.7,12060,5869.2,45,Flood  ( Brahmaputra and tributaries),"[IMD] Barpeta, Golaghat, Jorhat, Kamrup (M), Lakhimpur, Marigaon, Nagaon, Sonitpur. i) About 1,52,977 population of 294 villages in 8 districts affected.  ii) Crop land of area 26.86 hectares affected"
+UEI-IMD-FL-2016-0041,2016-03-07,LOC-05,Flood,Moderate,6.2,11160,5431.2,31,Heavy rains,"[IMD] Chamba, Kangra, Shimla"
+UEI-IMD-FL-2016-0055,2016-03-07,LOC-08,Flood,Moderate,6.7,12060,5869.2,45,Heavy rain,"[IMD] Chatra, Garhwa, Hazaribagh, Ramgarh, Ranchi (Jharkhand). i)Damage to 1008 Katcha houses reported. ii) Damage to some small bridges reported. iii) Vehicles washed away"
+UEI-IMD-FL-2016-0065,2016-03-07,LOC-02,Flood,Moderate,6.2,11160,5431.2,45,Heavy rain,"[IMD] Dakshina Kannada, Uttara Kannada. i) Damage to many houses reported. ii) Several trees uprooted"
+UEI-IMD-FL-2016-0129,2016-03-07,LOC-05,Flood,Moderate,6.9,12420,6044.4,1,Cloud Burst,"[IMD] Chamoli, Pithoragarh. i) 150 families affected. ii) 4 houses fully & 12 houses partially damaged"
+UEI-IMD-FL-2016-0056,2016-03-08,LOC-08,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,"[IMD] Ramgarh. One person died, 11 others injured & 2 cattle heads perished"
+UEI-IMD-FL-2016-0103,2016-03-08,LOC-03,Flood,High,7.0,12600,6132.0,1,Flood in Savitri River,[IMD] Raigad. 2 MSRTC (Maharashtra State Road transport Corporation) buses & several other vehicles washed away as a bridge on the Savitri River collapsed near Mahad in Raigad district of Maharashtra on Mumbai - Goa highway on 2nd August at late night
+UEI-IMD-FL-2016-0108,2016-03-08,LOC-04,Flood,Moderate,6.7,12060,5869.2,45,Heavy rain,"[IMD] Koraput, Sambalpur. 2 persons died, one in each dist"
+UEI-DFO-FL-2016-0003,2016-03-08,LOC-11,Flood,High,7.2,15000,6756.0,45,Monsoonal rain,[DFO]
+UEI-IMD-FL-2016-0031,2016-03-09,LOC-08,Flood,Moderate,6.8,12240,5956.8,1,Heavy rain,"[IMD] Begusarai , Lakhisarai, Patna, Samastipur, Saran. 41.90 lakh people affected in different parts of the state"
+UEI-IMD-FL-2016-0076,2016-04-14,LOC-01,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,[IMD] Kannur. Partial damage to one house reported
+UEI-IMD-FL-2016-0009,2016-04-21,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Flood (Janji river),[IMD] Jorhat. i) Extensive damage to huge amount of standing crops reported. ii) At least 15 villages inundated
+UEI-IMD-FL-2016-0004,2016-04-22,LOC-14,Landslide,Moderate,6.8,12240,5956.8,1,Heavy rains (Massive landslide),[IMD] Tawang. Damage to several dwelling houses reported
+UEI-EM-DAT-FL-2016-0001,2016-04-22,LOC-14,Flood,Moderate,5.6,10080,4905.6,3,Monsoonal heavy rainfall,"[EM-DAT] Arunachal Pradesh, Assam, Nagaland provinces"
+UEI-IMD-FL-2016-0005,2016-04-24,LOC-14,Flood,Moderate,5.6,10080,4905.6,3,Heavy rains,[IMD] Chanlang. 80 families rendered homeless
+UEI-IMD-FL-2016-0010,2016-04-24,LOC-04,Flood,Moderate,6.6,11880,5781.6,3,Flood  ( Brahmaputra  and tributaries),"[IMD] Cachar, Charaideo,  Dhubri, Dibrugarh, Jorhat, Lakhimpur, Sivsagar. i) About 86,905 people of 7 districts affected. ii) Damage to cropland of area 5009 hectares reported"
+UEI-IMD-FL-2016-0007,2016-05-08,LOC-14,Landslide,Moderate,6.1,10980,5343.6,1,Heavy rains (Landslide),[IMD] Tawang. 8 houses collapsed
+UEI-IMD-FL-2016-0045,2016-05-08,LOC-05,Landslide,Moderate,6.2,11160,5431.2,45,Heavy rains & Landslide,"[IMD] Bilaspur, Chamba, Hamirpur, Kangra, Kullu, Mandi, Shimla, Solan, Una. i) Extensive damage to the crops reported. ii) Damage to cow-shed, houses reported. iii) Damage to bridges reported. iv) Damage to roads & railway track reported"
+UEI-IMD-FL-2016-0052,2016-05-08,LOC-06,Landslide,Moderate,6.3,11340,5518.8,1,Heavy rains & Landslide,"[IMD] Kathua, Reasi. Total 5 persons died. 4 persons including 3 pilgrims of Mata Vaisho Devi died & 9 others injured due to landslide in Reasi Dist. While one engineer washed away in Kathua Dist"
+UEI-IMD-FL-2016-0071,2016-05-08,LOC-02,Flood,Moderate,6.5,11700,5694.0,45,Heavy rains & Floods in Krishna river,"[IMD] Bagalkot, Belgaum, Raichur, Yadgir. i) Extensive damage to standing crops of Toor, Cotton reported. ii) Several villages on Krishna river bank inundated. iii) Bridges inundated in Belgaum & Raichur Dist"
+UEI-IMD-FL-2016-0011,2016-05-17,LOC-04,Landslide,Moderate,6.6,11880,5781.6,1,Landslide,"[IMD] Halkandi, Karimganj. Landslide reported"
+UEI-IMD-FL-2016-0012,2016-05-18,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Flood (Kapili river),[IMD] Nagaon. i) Huge cropland submerged. ii) More than 20 villages inundated
+UEI-IMD-FL-2016-0023,2016-05-18,LOC-08,Flood,Moderate,6.6,11880,5781.6,1,Heavy Rain,"[IMD] Araria, Bhagalpur, Katihar, Kishanganj,  Lakhisarai, Madhepura,  Madhubani, Munger, Purnea, Supaul, Saharsa. i) Damage to standing crops reported. ii) Damage to several thatched houses reported. iii) Several trees/electric poles uprooted"
+UEI-IMD-FL-2016-0120,2016-05-18,LOC-04,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,"[IMD] North Tripura. i) About 50,000 peoples affected & shifted to relief camps. ii) The entire city Dharamnagar flooded. iii) All Offices, Schools, collages remained closed. iv) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply"
+UEI-IMD-FL-2016-0091,2016-05-21,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,"[IMD] Bhandara, Gadchiroli, Gondia. i) Damage to 568 houses reported. ii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply"
+UEI-IMD-FL-2016-0127,2016-05-22,LOC-05,Landslide,Moderate,6.6,11880,5781.6,1,Landslide,[IMD] Dehradun. 10 labourers died & 5 other injured
+UEI-IMD-FL-2016-0106,2016-05-23,LOC-04,Landslide,Moderate,6.1,10980,5343.6,1,Landslide,[IMD] Aizwal. Airport approach road National Highway -54 remained closed
+UEI-IMD-FL-2016-0128,2016-05-28,LOC-05,Flood,Moderate,6.3,11340,5518.8,1,Cloud Burst,[IMD] Tehri and Uttarkashi. 5 persons died
+UEI-IMD-FL-2016-0077,2016-05-31,LOC-01,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Kozhikode. 12 feet high compound wall collapsed
+UEI-IMD-FL-2016-0092,2016-06-06,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,[IMD] Parts of Maharashtra. 2 persons died
+UEI-IMD-FL-2016-0086,2016-06-07,LOC-11,Flood,Moderate,6.4,11520,5606.4,1,Floods & Heavy rains,"[IMD] Rewa, Sehore. 6 person died Rewa ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 5, Sehore - 1"
+UEI-IMD-FL-2016-0053,2016-06-08,LOC-06,Flood,Moderate,6.7,12060,5869.2,30,Heavy rains & Cloud brust,"[IMD] Doda, Kathua, Pulwama. Damage to several houses reported"
+UEI-IMD-FL-2016-0033,2016-06-13,LOC-10,Flood,Moderate,6.2,11160,5431.2,45,Heavy rains,[IMD] Raipur. i) Damage to houses reported. ii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply
+UEI-IMD-FL-2016-0079,2016-06-13,LOC-01,Flood,Moderate,6.9,12420,6044.4,45,Heavy rain,"[IMD] Idukki,  Kannur, Kollam, Pathanamthitta,  Thiruvananthapuram, Wayanad. Idukki  & Pathanamthitta :  15 houses completely & 128 houses partially damaged, Kannur :  730 mts. long & 71/2 feet high compound wall of a house damaged, Kollam :  i) 9 houses completely, 134 partially"
+UEI-IMD-FL-2016-0115,2016-06-13,LOC-07,Flood,Moderate,6.8,12240,5956.8,45,Flood (Kuzhithurai and Sitraru rivers),[IMD] Kanyakumari. Kulasekaram and Tiruvattar towns were inundated
+UEI-IMD-FL-2016-0040,2016-06-15,LOC-05,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] Kullu, Mandi, Solan. i) Damage to crops reported. ii) Complete damage to gate of a school & 2 cow-sheds reported. iii) National Highway remained closed"
+UEI-IMD-FL-2016-0080,2016-06-16,LOC-01,Flood,Moderate,5.6,10080,4905.6,3,Heavy rain,"[IMD] Alappuzha, Ernakulam, Idukki, Kollam, Kottayam, Malappuram, Thrissur, Thiruvananthapuram, Wayanad. Alappuzha : i) 33 houses completely, 38 partially & one Anganwadi damaged. ii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply, Er"
+UEI-IMD-FL-2016-0013,2016-06-19,LOC-04,Flood,Moderate,5.9,10620,5168.4,6,Flood  ( Brahmaputra and tributaries),"[IMD] Baska, Barpeta, Dhemaji, Lakhimpur, Sonitpur. i) About 26,111 population of 68 villages affected.  ii) Damage to cropland of area 3598.86 hectares reported"
+UEI-IMD-FL-2016-0062,2016-06-20,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Raichur. girl died
+UEI-IMD-FL-2016-0093,2016-06-20,LOC-03,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Mumbai. 22 trees uprooted causing disruption in vehicular traffic
+UEI-IMD-FL-2016-0063,2016-06-22,LOC-02,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,"[IMD] Dakshina Kannada, Udupi. 2 persons died"
+UEI-IMD-FL-2016-0094,2016-06-25,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,[IMD] Mumbai. 2 persons died
+UEI-EM-DAT-FL-2016-0002,2016-06-25,LOC-14,Flood,Moderate,5.9,10620,5168.4,6,Flash flood,"[EM-DAT] Chamoli, Pithoragahr districts (Uttarakhand province), Assam, Arunachal Pradesh provinces"
+UEI-IMD-FL-2016-0081,2016-06-26,LOC-01,Flood,Moderate,5.6,10080,4905.6,3,Heavy rain,"[IMD] Kasragod, Malappuram, Wayanad. 20 hectares of agriculture land belonging to 157 farmers damaged causing loss of worth crores. Paddy, Ginger, Banana Damage to crops reported. ii) 52 families from different areas shifted to relief camps. iii) 4 wells caved in. iv) Full damage"
+UEI-IMD-FL-2016-0064,2016-06-27,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Dakshina Kannada. man died
+UEI-DFO-FL-2016-0002,2016-06-29,LOC-14,Flood,High,7.2,12960,6307.2,45,Monsoonal rain,[DFO]
+UEI-IMD-FL-2016-0085,2016-06-30,LOC-11,Flood,Moderate,5.8,10440,5080.8,1,Floods & Heavy rains,[IMD] Bhopal. One person drown
+UEI-IMD-FL-2016-0050,2016-07-06,LOC-06,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,"[IMD] Anantnag, Bandipora. i) Extensive damage to fruits & vegetables reported.  ii) Damage to many houses & government buildings reported"
+UEI-IMD-FL-2016-0078,2016-07-06,LOC-01,Landslide,Moderate,6.5,11700,5694.0,45,"Heavy rains, flood  & Landslides","[IMD] Idukki,  Kottayam, Thiruvananthapuram, Wayanad. Idukki : Complete damage to a house reported, Kottayam :   i) One Anganvadi building collapsed in Thazhangadi.  ii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply, Thiruvananthapur"
+UEI-IMD-FL-2016-0015,2016-07-07,LOC-04,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,[IMD] Guwahati. Vehicular traffic badly affected due to water logging
+UEI-IMD-FL-2016-0087,2016-07-07,LOC-11,Flood,Moderate,6.1,10980,5343.6,1,Flood in Tamas river,"[IMD] Bhind, Panna, Rewa. i) Damage to 2 dams reported. ii) More than 50 villages in Tyonthar and Sirmaur blocks of Rewa Dist. cut off from the other parts of the state due to rising water in the river"
+UEI-EM-DAT-FL-2016-0005,2016-07-09,LOC-11,Flood,Moderate,6.2,11160,5431.2,44,Monsoonal heavy rainfall,"[EM-DAT] Bhopal, Hoshangabad, Rewa, Sagar, Shajapur, Jabalpur, Satna, Harda, Panna, Vidisha, Raisen, Mandla, Tikamgarh, Seoni, Damoh, Sehore, Agar-Malwa  districts (Madhya Pradesh province)"
+UEI-IMD-FL-2016-0016,2016-07-13,LOC-04,Flood,Moderate,6.3,11340,5518.8,5,Flood  ( Brahmaputra and tributaries),"[IMD] Golaghat, Jorhat, Lakhimpur, Marigaon, Sonitpur. i) 1,87,738 population of 310 villages affected. ii) Crop land of area 16,240.47 hectares & 815 bighas affected"
+UEI-IMD-FL-2016-0001,2016-07-14,LOC-09,Flood,Moderate,5.5,9900,4818.0,1,Heavy rains,"[IMD] East Godavari. i) Coconut Grooves, Banana plantations & Paddy fields submerged in 10 mandals of Konaseema & 6 mandals of Amalapuram. ii) People from 25 major villages affected"
+UEI-IMD-FL-2016-0017,2016-07-14,LOC-04,Landslide,Moderate,6.0,10800,5256.0,1,Landslide,[IMD] Kamrup (M). 2 persons died
+UEI-IMD-FL-2016-0067,2016-07-15,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,[IMD] Bagalkot. i) 2 villages named Mutturu & Kanankanvadi in Jamakhandi taluk submerged as water was released following heavy rains in Maharashtra & Belgaum Dist.  ii) Vegetables grown on hundreds of acers completely washed away. iii) Quarry cement factory flooded
+UEI-IMD-FL-2016-0083,2016-07-15,LOC-01,Flood,Moderate,6.5,11700,5694.0,45,Heavy Rain,"[IMD] Idukki, Kasaragod, Wanayad. i) 4 houses, shop & five storied building under construction by the wayside of Kozikode-Mysore NH_212 collapsed.  ii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply"
+UEI-IMD-FL-2016-0110,2016-07-15,LOC-12,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Jaipur. One child drowned
+UEI-DFO-FL-2016-0005,2016-07-15,LOC-08,Flood,High,8.1,377097,86849.3,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2016-0004,2016-07-15,LOC-08,Flood,Moderate,6.2,11160,5431.2,45,Monsoonal heavy rainfall,"[EM-DAT] Biha, Uttar Pradeshr province (Varanasi, Allahabad, Ghazipur, Ballia,  Banda, Jalaun, Ghaziabad, Patna, Bhagalpur, Vaishali, Buxar, Bhojpur, Sonepur, Saran, Begusarai, Samastipur, Lakhisarai, Khagaria, Munger, Nalanda, Katihar, Purnea, Katihar, Supual, Kisanganj, Madhepu"
+UEI-IMD-FL-2016-0130,2016-07-16,LOC-05,Landslide,Moderate,6.7,12060,5869.2,1,Heavy rains & Landslides,"[IMD] Dehradun, Nainital, Pauri, Tehri, Uttarkashi. i) Rishikesh-Badrinath national highway and the Rishikesh - Kedarnath National Highway between Sonprayag and Gaurikund, remained cut off.  ii) Damage to several bridges across the state reported"
+UEI-IMD-FL-2016-0042,2016-07-17,LOC-05,Flood,Moderate,6.2,11160,5431.2,45,Cloud Burst,"[IMD] Chamba, Kinnaur. i) Apple, Deodar trees uprooted causing loss of lakhs of rupees. ii) Electricity generation in BASPA hydropower project in Kinnaur Dist. stopped.  iii) Damage to many houses & small bridges reported. iv) National Highways remained closed"
+UEI-EM-DAT-FL-2016-0008,2016-07-17,LOC-04,Flood,Moderate,5.6,10080,4905.6,2,Monsoonal heavy rainfall,"[EM-DAT] Jorhat, Golaghat (Assam State)"
+UEI-IMD-FL-2016-0123,2016-07-18,LOC-11,Flood,Moderate,6.6,11880,5781.6,1,Heavy rain,"[IMD] Parts of West U.P.. Damage to Mango, Maize crops reported"
+UEI-IMD-FL-2016-0132,2016-07-20,LOC-13,Landslide,Moderate,6.1,10980,5343.6,1,Heavy rains & Landslides,[IMD] Darjeeling. 3 persons died due to landslide
+UEI-IMD-FL-2016-0018,2016-07-21,LOC-04,Flood,High,7.6,13680,6657.6,10,Flood  ( Brahmaputra and tributaries),"[IMD] Barpeta, Bongaigaon, Chirang, Darrang, Dhemaji, Dhubri, Dibrugarh, Golaghat, Goalpara, Jorhat, Kamrup, Karbi Anglong, Kokrajhar, Lakhimpur, Marigaon, Nagaon, Nalbari, Sivsagar, Sonitpur, Tinsukia. i) 18,99,470 population of 3374 villages affected.  ii) Crop land of area 2,1"
+UEI-IMD-FL-2016-0131,2016-07-21,LOC-05,Landslide,Moderate,6.7,12060,5869.2,2,Landslide,[IMD] Dehradun. 11 persons died
+UEI-IMD-FL-2016-0068,2016-07-22,LOC-02,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,"[IMD] Gulbarga, Uttar Kanada. i) Damage to standing crops reported ii) Damage to 20 irrigation pumps set reported. iii) Partial damage to 279 houses reported iv) Damage to Govt. School building reported as a huge tree fell"
+UEI-IMD-FL-2016-0043,2016-07-23,LOC-05,Landslide,Moderate,6.5,11700,5694.0,8,Heavy rains & landslide,"[IMD] Hamirpur,  Kullu, Shimla,  Sirmaur, Solan. i) Damage to crops reported. ii) Damage to many houses, Hotels reported. iii) Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply"
+UEI-IMD-FL-2016-0133,2016-07-24,LOC-13,Flood,Moderate,5.5,9900,4818.0,1,Flood,"[IMD] Alipurdusar, Cooch Behar, Darjeeling, Jalpaiguri. 58000 people affected"
+UEI-IMD-FL-2016-0024,2016-07-25,LOC-08,Flood,Moderate,6.9,12420,6044.4,2,Heavy Rain,"[IMD] Araria, Bhagalpur, Darbhanga,  Katihar, Kishanganj,  Madhepura,  Purnea, Supaul. i) Damage to crops reported. ii) 17.25 lakh population of 1448 villages affected"
+UEI-IMD-FL-2016-0116,2016-07-26,LOC-07,Flood,Moderate,6.0,10800,5256.0,1,Heavy Rains,[IMD] Krishnagiri. 2 persons died in Hosur municipal corporation in  Krishnagiri Dist
+UEI-IMD-FL-2016-0051,2016-07-27,LOC-06,Flood,Moderate,6.1,10980,5343.6,1,Flash Flood,"[IMD] Jammu, Rajouri. Damage to the public & private property reported"
+UEI-IMD-FL-2016-0099,2016-07-28,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,"[IMD] Akola, Amravati. Damage to many house"
+UEI-IMD-FL-2016-0111,2016-07-28,LOC-12,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Ganganagar. One person drowned
+UEI-EM-DAT-FL-2016-0003,2016-07-28,LOC-04,Flood,Moderate,5.6,10080,4905.6,2,Flash flood,"[EM-DAT] Lakhimpur, Golaghat, Jorhat, Barpeta, Bongaigaon, Goalpara, Dhubri, Marigaon, Darrang, Nalbari districts (Assam province)"
+UEI-IMD-FL-2016-0069,2016-07-29,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,[IMD] Banglore. i) About 3000 houses affected. ii) Damage to few cars & two-wheelers reported
+UEI-IMD-FL-2016-0100,2016-07-30,LOC-03,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,[IMD] Mumbai. i) Damage to Ground-plus-three structure building & security cabin reported. ii) A car & an auto-rickshaw damaged as tree fell on it
+UEI-IMD-FL-2016-0124,2016-07-30,LOC-11,Flood,Moderate,6.1,10980,5343.6,1,Heavy rain,"[IMD] Parts of West U.P.. Damage to Mango, Maize crops reported"
+UEI-IMD-FL-2016-0070,2016-07-31,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,[IMD] Gulbarga. i) Hundreds acres of crops washed away. ii) Damage to historic Hazrat Safdar Darga reported
+UEI-EM-DAT-FL-2016-0006,2016-08-01,LOC-03,Flood,Moderate,5.6,10080,4905.6,2,Monsoonal heavy rainfall,"[EM-DAT] Maharashtra (Nashik, Raigad (Mahad), Thane (Bhiwandi), Ratnagiri, Pune, Satara, Kolhapur), Gujarat (Valsad, Chhota Udepur (Vadodara), Navsari and Surat)"
+UEI-IMD-FL-2016-0126,2016-08-05,LOC-05,Landslide,Moderate,5.5,9900,4818.0,1,Landslide,[IMD] Chamoli. i) Damage to more than 10 houses reported. ii) Damage to more than half dozen vehicles reported
+UEI-IMD-FL-2016-0088,2016-08-07,LOC-11,Flood,High,7.3,13140,6394.8,45,Floods & Heavy rains,"[IMD] Bhopal, Damoh, Malda, Morena, Seoni. The excessive rains have affected at least 3 lakh 46 thousand people"
+UEI-IMD-FL-2016-0096,2016-08-07,LOC-03,Flood,High,7.2,12960,6307.2,45,Heavy rain,"[IMD] Chandrapur, Gadchiroli, Nandurbar. i) Damage to 200 houses reported. ii) Damage to railway track reported"
+UEI-IMD-FL-2016-0020,2016-08-13,LOC-04,Landslide,Moderate,6.0,10800,5256.0,1,Heavy rains (Landslide),[IMD] Guwahati. 2 persons died
+UEI-IMD-FL-2016-0112,2016-08-13,LOC-12,Flood,High,7.4,13320,6482.4,27,Heavy rain,"[IMD] Barmer, Jodhpur, Kota. 14 persons drowned. Barmer - 6, Jodhpur - 7,  Kota ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 1"
+UEI-IMD-FL-2016-0058,2016-08-16,LOC-08,Flood,Moderate,6.6,11880,5781.6,2,Heavy rain,"[IMD] Chatra, Garhwa, Hazaribagh, Khunti,  Ranchi. i) Damage to 4 bridges & 8 katcha houses reported. ii) 100 trees uprooted"
+UEI-IMD-FL-2016-0113,2016-08-16,LOC-12,Flood,Moderate,6.8,12240,5956.8,4,Heavy rain,"[IMD] Baran, Jhalawar, Pali. House collapsed in Baran Dist"
+UEI-IMD-FL-2016-0125,2016-08-16,LOC-11,Flood,Moderate,6.5,11700,5694.0,1,Heavy rain,[IMD] Parts of East U.P.. Damage to crops reported
+UEI-IMD-FL-2016-0026,2016-08-17,LOC-08,Flood,Moderate,6.8,12240,5956.8,4,Floods in Ganga & tributaries,"[IMD] Patna, Saran, Vaishali. i) 600 acres of Paddy crops submerged. ii) Several trees/electric poles uprooted"
+UEI-IMD-FL-2016-0047,2016-08-17,LOC-05,Flood,Moderate,6.0,10800,5256.0,1,Heavy rains,"[IMD] Shimla, Sirmaur, Solan, Una. iii) Vehicular traffic disrupted due to damage of roads"
+UEI-IMD-FL-2016-0134,2016-08-17,LOC-13,Flood,Moderate,6.1,10980,5343.6,1,Heavy rains,[IMD] Kolkata. Several trees/electric poles uprooted causing disruption in vehicular traffic & power supply
+UEI-IMD-FL-2016-0072,2016-08-18,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,[IMD] Hassan. Agricultural crops worth lakhs of rupees destroyed
+UEI-IMD-FL-2016-0035,2016-08-19,LOC-10,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains,[IMD] Surguja. Damage to vehicles reported
+UEI-IMD-FL-2016-0090,2016-08-19,LOC-11,Flood,Moderate,6.9,12420,6044.4,1,Floods & Heavy rains,"[IMD] Raisen, Rewa, Sagar, Satna, Vidisha. i) More than one lakh people affected. ii) Damage to many houses, Cow-sheds reported. iii) Bridge washed away"
+UEI-IMD-FL-2016-0059,2016-08-22,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,"[IMD] Garhwa, Hazaribagh, Khunti,  Ranchi. i) Damage to 2 bridges reported. ii) Damage to many katcha houses reported"
+UEI-IMD-FL-2016-0114,2016-08-22,LOC-12,Flood,Moderate,6.9,12420,6044.4,8,Heavy rain,"[IMD] Sawai Madhopur, Sirohi, Udaipur. A car & a loaded tempo swept away"
+UEI-IMD-FL-2016-0027,2016-08-23,LOC-08,Flood,Moderate,6.8,12240,5956.8,2,Heavy Rain & flood,[IMD] Parts of Bihar. i) Damage to Paddy crops reported. ii) Boat capsized. iii) Damage to diversion near NH-110 & road connection between Jahanabad & Arwal roads reported
+UEI-IMD-FL-2016-0135,2016-08-23,LOC-13,Flood,Moderate,6.8,12240,5956.8,6,Heavy rains & Flood in Mahananda river,"[IMD] Hooghly, Howrah. i) Extensive damage to the crops reported. ii) 5,550 families in 45 villages affected"
+UEI-IMD-FL-2016-0054,2016-08-24,LOC-06,Landslide,Moderate,6.1,10980,5343.6,1,Flash Flood in Tawi river & Landslide,"[IMD] Jammu, Reasi. Total 3 persons died. 2 persons washed away in Tawi river in Jammu Dist. One CRPF man died in Reasi Dist"
+UEI-IMD-FL-2016-0048,2016-08-25,LOC-05,Flood,Moderate,6.3,11340,5518.8,1,Heavy rains & cloud burst in Shimla.,"[IMD] Bilaspur, Chamba, Hamirpur, Kangra, Kullu, Mandi, Shimla, Sirmaur, Solan, Una. i) Damage to many apple orchards reported. ii) Several trees uprooted causing loss of lakhs of rupees"
+UEI-IMD-FL-2016-0036,2016-08-26,LOC-10,Flood,Moderate,6.7,12060,5869.2,5,Heavy rains,"[IMD] Mahasamund, Raipur. Total 6 persons died. Mahasamund - 5, Raipur 111 persons injured in Mahasamund Dist"
+UEI-IMD-FL-2016-0028,2016-08-28,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rain,[IMD] Bhagalpur. Damage to railway track in Bhagalpur Dist. reported due to which rail traffic disrupted for at least 9 hours
+UEI-IMD-FL-2016-0029,2016-08-30,LOC-08,Flood,Moderate,5.5,9900,4818.0,1,Heavy Rain & floods,[IMD] Patna. Water logging in many areas
+UEI-IMD-FL-2016-0118,2016-08-31,LOC-09,Flood,Moderate,6.4,11520,5606.4,1,Heavy rain,[IMD] Hyderabad. i) Innundation of low lying areas. ii) Damage to thousands of cars reported. iii) Water logging in most parts of city causing traffic disruption
+UEI-IMD-FL-2016-0060,2016-09-09,LOC-08,Flood,Moderate,6.5,11700,5694.0,45,Heavy rain,"[IMD] Chatra, Hazaribagh, Khunti, Ranchi. i) Damage to standing crops reported. ii) Damage to 10 mud houses reported"
+UEI-IMD-FL-2016-0061,2016-09-10,LOC-08,Flood,Moderate,5.8,10440,5080.8,1,Heavy rain,"[IMD] Chatra, Hazaribag. One bridge washed away"
+UEI-IMD-FL-2016-0022,2016-09-13,LOC-04,Flood,Moderate,5.6,10080,4905.6,3,Flood  ( Brahmaputra and tributaries,"[IMD] Cachar  and  Dhemaji. i) Cropland of area 1,804.36 hectares affected. ii) 950 population from 71 villages of 2 districts affected"
+UEI-IMD-FL-2016-0037,2016-09-13,LOC-10,Flood,Moderate,6.9,12420,6044.4,45,Heavy Rains,"[IMD] Jagdalpur, JangirChampa, Narayanpur, Rajnandgaon. 4 persons died & 6 others injured"
+UEI-IMD-FL-2016-0002,2016-09-15,LOC-09,Flood,Moderate,6.1,10980,5343.6,1,Flash flood,[IMD] Visakhapatnam. 3 persons washed away
+UEI-IMD-FL-2016-0073,2016-09-15,LOC-02,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,"[IMD] Bidar, Gulbarga, Raichur. i) Damage to 500 acres of crops reported. ii) Human life disrupted.  iii) Partial damage to more than 29 houses reported"
+UEI-IMD-FL-2016-0084,2016-09-18,LOC-01,Landslide,Moderate,6.4,11520,5606.4,1,Landslide,[IMD] Kozhikode. 6 students died
+UEI-IMD-FL-2016-0107,2016-09-18,LOC-04,Landslide,Moderate,6.3,11340,5518.8,1,Landslide,[IMD] Aizwal. Roads blocked. Traffic & power supply disrupted
+UEI-DFO-FL-2016-0006,2016-09-21,LOC-09,Flood,High,7.1,12780,6219.6,25,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2016-0007,2016-09-21,LOC-09,Flood,Moderate,6.0,10800,5256.0,8,Monsoonal heavy rainfall,"[EM-DAT] Andhra Pradesh province, Telangana"
+UEI-IMD-FL-2016-0074,2016-09-22,LOC-02,Flood,Moderate,6.0,10800,5256.0,4,Heavy rain,"[IMD] Bidar, Gulbarga, Raichur. i) Damage to 84,991 hectares standing crops reported. ii) Damage to as many as 2900 houses reported"
+UEI-IMD-FL-2016-0104,2016-09-24,LOC-03,Flood,Moderate,6.1,10980,5343.6,2,Heavy rain & Flash Flood,[IMD] Parts of Maharashtra. 2 persons died
+UEI-IMD-FL-2016-0039,2016-10-05,LOC-05,Flood,Moderate,6.3,11340,5518.8,1,Cloud Burst,"[IMD] Shimla. i) Damage to crops reported. ii) Damage to cow-shed reported.  iii) Electricity, water & Telephone services disrupted. iv) Scorpio car washed away"
+UEI-IMD-FL-2016-0046,2016-10-08,LOC-05,Flood,Moderate,6.5,11700,5694.0,45,Heavy rains,"[IMD] Bilaspur, Chamba, Hamirpur, Kangra, Kinnaur,  Kullu, Mandi. i) Partial damage to houses, cow-sheds reported. ii) Several trees uprooted & fell on vehicles causing damage"
+UEI-IMD-FL-2016-0066,2016-11-07,LOC-02,Flood,Moderate,6.5,11700,5694.0,30,Heavy rain,"[IMD] Belgaum, Chikkamagalur, Kodagu, Uttar Kanada. i) Damage of about 90 houses fully & 200 houses partially reported. ii) Several trees/electric poles uprooted causing vehicular traffic & power supply disruption"
+UEI-IMD-FL-2016-0097,2016-11-07,LOC-03,Flood,Moderate,6.5,11700,5694.0,30,Heavy rain,[IMD] Kolhapur & Konkan region. i) 31 roads including 22 main roads and 9 highways are completely under water in Kolhapur Dist.  ii) Around 80 villages lost contact from rest of the state in Konkan region
+UEI-IMD-FL-2016-0109,2016-11-07,LOC-12,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,[IMD] Baran. 10 villages from Alwar district & 36 villages from Baran districts cut off from nearby areas
+UEI-IMD-FL-2016-0008,2016-11-09,LOC-14,Flood,Moderate,6.2,11160,5431.2,30,Heavy rains & Flood in Sigin river,[IMD] Upper Subansiri. i) Damage to huge quantity of standing crops reported. ii) The entire town Daporijo inundated. iii) Commodity of Daporijo market damaged
+UEI-IMD-FL-2016-0121,2016-12-03,LOC-11,Flood,Moderate,6.3,11340,5518.8,1,Heavy rain,[IMD] Meerut. Exensive damage to building reported
+UEI-IMD-FL-2016-0049,2016-12-05,LOC-06,Flood,Moderate,6.1,10980,5343.6,1,Heavy rain,[IMD] Ramban. Damage to several houses reported
+UEI-IMD-FL-2016-0098,2016-12-07,LOC-03,Flood,Moderate,6.0,10800,5256.0,1,Heavy rain,"[IMD] Akola, Amravati, Chandrapur, Gadchiroli Yavotmal, Washim. More than 100 villages marooned"
+UEI-IMD-FL-2016-0025,2016-12-08,LOC-08,Flood,Moderate,5.8,10440,5080.8,1,Heavy Rain & floods in Punpun & Falgu river,"[IMD] Gaya, Patna. Damage to the bridge on the river Punpun near Siswa Chawak, Patna reported"
+UEI-IMD-FL-2016-0057,2016-12-08,LOC-08,Flood,Moderate,6.2,11160,5431.2,1,Heavy rain,[IMD] East Singhbhum. Damage to 3 bridges reported
+UEI-IMD-FL-2016-0075,2016-12-13,LOC-02,Flood,Moderate,5.5,9900,4818.0,1,Heavy rain,"[IMD] Hassan , Kodagu, Mysore. Coffee & Paddy harvest affected badly"
+UEI-DFO-FL-2017-0001,2017-02-06,LOC-14,Flood,Moderate,5.5,9900,4818.0,29,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2017-0002,2017-06-01,LOC-03,Flood,Moderate,5.6,10080,4905.6,2,Monsoonal heavy rainfall,[EM-DAT] Gujarat
+UEI-EM-DAT-FL-2017-0001,2017-06-04,LOC-04,Flood,Moderate,5.6,10080,4905.6,2,Monsoonal heavy rainfall,"[EM-DAT] Lakhimpur, Karimganj, Darrang districts (Assam), Nagaland, Manipur, Jharkhand"
+UEI-EM-DAT-FL-2017-0005,2017-06-15,LOC-03,Flood,Moderate,6.2,11160,5431.2,45,Monsoonal heavy rainfall,"(Month-level historical date) [EM-DAT] Banaskantha, Valsad, Navsari, Surat, Sabarkantha, Patan (Gujarat), Barmer, Jalore, Udaipur, Sirohi, Pali (Rajasthan), Kolkata (West Bengal)"
+UEI-EM-DAT-FL-2017-0003,2017-06-25,LOC-04,Flood,Moderate,6.2,11160,5431.2,29,Riverine flood,"[EM-DAT] Lakhimpur, Bangaigaon, Jorhat, Golaghat, Cachar, Dhemjai, Biswanath, Karimganj, Barpeta, Karbi Anglong, Sonitpur, Darrang, Hojai (Sub Division), Bhuragaon (Sub Division), Majuli, Nagaon, Nalbari, Sivasagar, Morigaon, Chirang, Dibrugarh, Dhubri, Kokrajhar, South Salmara, "
+UEI-DFO-FL-2017-0002,2017-07-15,LOC-03,Flood,Moderate,6.3,23500,8194.0,5,Monsoonal rain,[DFO]
+UEI-DFO-FL-2017-0003,2017-07-27,LOC-13,Flood,Moderate,5.8,47000,13124.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2017-0005,2017-08-11,LOC-01,Flood,High,7.0,12600,6132.0,45,Heavy Rain,[DFO]
+UEI-EM-DAT-FL-2017-0006,2017-08-11,LOC-08,Flood,Moderate,6.2,11160,5431.2,20,Monsoonal heavy rainfall,"[EM-DAT] Araria, Jogbani (Bihar); Uttar Pradesh, West Bengal"
+UEI-EM-DAT-FL-2017-0009,2017-08-16,LOC-11,Flood,Moderate,6.0,10800,5256.0,7,Monsoonal heavy rainfall,"[EM-DAT] Uttar Pradesh (Siddharthnagar, Balarampur, Bahraich, Shravasti, Maharajganj, Barabanki, Lakhimpur Kheri, Gorakhpur, Muzaffarnagar, Gonda, Basti, Mirzapur, Khiri, Deoria, Sitapur, Bijnore, Faizabad, Pilibhit, Farrukhabad, Mau, Kushinagar, Badaun, Ambedkar nagar, Azamgarh,"
+UEI-DFO-FL-2017-0004,2017-08-26,LOC-11,Flood,Critical,9.8,422106,97567.3,44,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2017-0007,2017-08-29,LOC-03,Flood,Moderate,5.5,9900,4818.0,1,Flash flood,"[EM-DAT] Mumbai (Dadar, Khar, Bandra, Lalbaug, Kalina, Sion, Byculla, Matunga, Wadala, Parel, Khar-Danda, Pali Hill, Carter Road, Bandra, Ghatkopar, Bhandup, Mulund, and Santacruz), Thane (Maharashtra)"
+UEI-EM-DAT-FL-2017-0008,2017-10-30,LOC-01,Flood,Moderate,6.1,10980,5343.6,9,Flash flood,[EM-DAT] Chenai (Tamil Nadu)
+UEI-DFO-FL-2018-0009,2018-01-09,LOC-11,Flood,High,7.2,12960,6307.2,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2018-0004,2018-02-07,LOC-03,Flood,Moderate,5.7,10260,4993.2,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2018-0008,2018-02-08,LOC-14,Flood,High,7.0,25000,8860.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2018-0011,2018-02-10,LOC-05,Flood,Moderate,5.7,10260,4993.2,45,Torrential rain,[DFO]
+UEI-DFO-FL-2018-0001,2018-05-29,LOC-02,Flood,High,7.0,12600,6132.0,1,Torrential rain,[DFO]
+UEI-DFO-FL-2018-0005,2018-06-07,LOC-03,Flood,High,7.0,12600,6132.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2018-0002,2018-06-20,LOC-14,Flood,High,7.2,800000,179456.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2018-0001,2018-06-22,LOC-03,Flood,Moderate,6.2,11160,5431.2,11,Monsoonal heavy rainfall,"[EM-DAT] Assam, Maharashtra, Gujarat"
+UEI-DFO-FL-2018-0003,2018-06-25,LOC-06,Flood,Moderate,5.5,9900,4818.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2018-0007,2018-07-08,LOC-01,Flood,High,7.2,12960,6307.2,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2018-0010,2018-07-09,LOC-14,Flood,High,7.1,12780,6219.6,38,Monsoonal rain,[DFO]
+UEI-DFO-FL-2018-0006,2018-07-19,LOC-02,Flood,High,7.1,34000,10888.0,45,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2018-0005,2018-07-20,LOC-10,Flood,Moderate,5.6,10080,4905.6,3,Monsoonal heavy rainfall,[EM-DAT] Odisha state
+UEI-EM-DAT-FL-2018-0004,2018-07-26,LOC-11,Flood,Moderate,5.6,10080,4905.6,2,Monsoonal heavy rainfall,"[EM-DAT] Uttar Pradesh, Rajasthan"
+UEI-EM-DAT-FL-2018-0007,2018-08-02,LOC-04,Flood,Moderate,5.7,10260,4993.2,4,Monsoonal heavy rainfall,"[EM-DAT] Biswanath, Udalguri, Golaghat, Sivassagar/Charaideo, Barpeta, Lakhimpu, Dhemaji, Darrang (Assam, West Bengal)"
+UEI-EM-DAT-FL-2018-0006,2018-08-07,LOC-01,Flood,Moderate,6.2,11160,5431.2,13,Flash flood,"[EM-DAT] Thrissur, Chengannur (Kerala state); West Bengal, Odisha, Assam, Nagaland, Uttar Pradesh, Himachal Pradesh, Maharashtra states"
+UEI-EM-DAT-FL-2018-0008,2018-09-01,LOC-11,Flood,Moderate,6.2,11160,5431.2,35,Monsoonal heavy rainfall,[EM-DAT] Uttar Pradesh
+UEI-EM-DAT-FL-2018-0009,2018-09-23,LOC-06,Flood,Moderate,5.5,9900,4818.0,1,Monsoonal heavy rainfall,"[EM-DAT] Punjab, Haryana states"
+UEI-DFO-FL-2018-0012,2018-11-10,LOC-09,Cyclone,High,7.1,300000,69408.0,30,Tropical cyclone,[DFO]
+UEI-DFO-FL-2019-0004,2019-01-07,LOC-03,Flood,High,7.3,13140,6394.8,45,Torrential rain,[DFO]
+UEI-DFO-FL-2019-0001,2019-03-05,LOC-13,Cyclone,High,7.4,1400000,311552.0,45,Tropical cyclone,[DFO]
+UEI-DFO-FL-2019-0006,2019-05-08,LOC-10,Flood,High,7.2,112500,28206.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2019-0002,2019-05-24,LOC-04,Flood,High,7.0,12600,6132.0,3,Heavy Rain,[DFO]
+UEI-DFO-FL-2019-0005,2019-06-08,LOC-01,Flood,High,7.0,22000,8200.0,45,Monsoonal rain,[DFO]
+UEI-DFO-FL-2019-0009,2019-06-11,LOC-14,Flood,Moderate,5.5,9900,4818.0,45,Heavy Rain,[DFO]
+UEI-DFO-FL-2019-0010,2019-06-12,LOC-07,Flood,High,7.2,12960,6307.2,45,Heavy Rain,[DFO]
+UEI-DFO-FL-2019-0003,2019-06-27,LOC-14,Flood,Moderate,5.5,50000,13640.0,16,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2019-0001,2019-06-28,LOC-03,Flood,Moderate,5.9,10620,5168.4,6,Monsoonal heavy rainfall,"[EM-DAT] Mumbai, Pune, Ratnagiri Districts (Maharashtra State)"
+UEI-EM-DAT-FL-2019-0002,2019-07-14,LOC-01,Flood,Moderate,6.2,11160,5431.2,45,Monsoonal heavy rainfall,"[EM-DAT] Sitamarhi, Sheohar, East Champaran, Muzaffarpur, Madhubani, Darbhanga, Supaul, Araria, Sahersa , Katihar, Purnia, Kishanganj districts (Bihar); Dhemaji, Lakhimpur, Biswanath, Barpeta, Chirang, Golaghat Jorhat, Sonitpur, Darrang, Nalbari, Bongaigaon, Morigaon, Nagaon, Maj"
+UEI-EM-DAT-FL-2019-0003,2019-08-12,LOC-01,Flood,Moderate,5.6,10080,4905.6,3,Monsoonal heavy rainfall,"[EM-DAT] West Bengal, Kerala, Odisha, Maharashtra"
+UEI-DFO-FL-2019-0007,2019-09-13,LOC-12,Flood,High,7.0,12600,6132.0,9,Monsoonal rain,[DFO]
+UEI-DFO-FL-2019-0008,2019-09-15,LOC-12,Flood,High,7.0,45000,13260.0,7,Monsoonal rain,[DFO]
+UEI-EM-DAT-FL-2019-0004,2019-10-19,LOC-01,Flood,Moderate,5.7,10260,4993.2,4,Monsoonal heavy rainfall,"[EM-DAT] Belagavi, Gadag, Koppal districts (Karnataka); Kerala, Tamil Nadu states"
+UEI-EM-DAT-FL-2019-0005,2019-11-29,LOC-07,Flood,Moderate,5.8,10440,5080.8,5,Monsoonal heavy rainfall,"[EM-DAT] Coimbatore, Cuddalore, Nagapattinam, Thoothukkudi Districts (Tamil Nadu); Pudducherry"

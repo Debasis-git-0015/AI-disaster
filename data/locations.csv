@@ -1,0 +1,15 @@
+location_id,location_name,region,terrain_type,latitude,longitude,elevation_m,coastal_distance_km,population_density_per_km2,floodplain_exposure_index,drainage_capacity_index,housing_vulnerability_index,shelter_capacity_per_1000,vulnerable_population_pct,monitoring_status
+LOC-01,Kerala (Kochi & Coastal Basin),Kerala,coastal_delta,9.9312,76.2673,6.0,2.5,5800,0.87,0.41,0.56,30.0,25.0,full
+LOC-02,Karnataka (Malnad & Coastal),Karnataka,coastal_delta,13.9299,75.5681,45.0,38.0,3200,0.74,0.47,0.55,28.0,23.0,full
+LOC-03,Maharashtra (Mumbai & Konkan),Maharashtra,urban_basin,19.076,72.8777,9.0,3.5,18200,0.82,0.32,0.57,16.0,21.8,full
+LOC-04,Assam (Brahmaputra Valley),Assam,river_floodplain,26.1445,91.7362,55.0,410.0,4600,0.92,0.34,0.68,21.0,25.4,full
+LOC-05,Himachal Pradesh (Beas & Shimla),Himachal Pradesh,mountain_slope,31.1048,77.1734,1950.0,1150.0,2200,0.24,0.52,0.63,24.0,22.5,full
+LOC-06,Jammu & Kashmir (Jhelum Basin),Jammu & Kashmir,mountain_slope,34.0837,74.7973,1585.0,1280.0,2500,0.42,0.45,0.64,20.0,23.2,full
+LOC-07,Tamil Nadu (Chennai & Coromandel),Tamil Nadu,coastal_delta,13.0827,80.2707,7.0,2.0,12400,0.8,0.37,0.56,27.0,24.0,full
+LOC-08,Bihar (Patna & Kosi Plain),Bihar,river_floodplain,25.5941,85.1376,53.0,480.0,7200,0.9,0.31,0.69,18.0,27.5,full
+LOC-09,Andhra Pradesh (Godavari & Coast),Andhra Pradesh,coastal_delta,16.5062,80.648,18.0,28.0,4300,0.81,0.44,0.61,32.0,24.8,full
+LOC-10,Odisha (Puri & Mahanadi Delta),Odisha,coastal_delta,19.8135,85.8312,6.5,1.5,4100,0.85,0.42,0.66,44.0,26.2,full
+LOC-11,Uttar Pradesh (Ganga-Yamuna Plain),Uttar Pradesh,river_floodplain,26.8467,80.9462,123.0,780.0,6800,0.78,0.39,0.63,21.0,26.0,full
+LOC-12,Rajasthan (Jaipur & Arid Basin),Rajasthan,semi_arid_plain,26.9124,75.7873,431.0,680.0,5900,0.25,0.54,0.47,29.0,22.8,full
+LOC-13,West Bengal (Sundarban Delta),West Bengal,estuarine_island,22.15,88.85,3.0,5.0,2900,0.94,,0.8,,29.5,partial_sensors
+LOC-14,Arunachal Pradesh (Siang Hills),Arunachal Pradesh,mountain_slope,27.1004,93.6167,1240.0,580.0,650,0.28,0.56,0.6,17.0,26.8,sparse_station
